@@ -86,7 +86,7 @@ If disagreements arise, the team will first attempt to resolve the issue through
 
 | Member | Communicative | Analytical | Creative | Synergistic |
 |---|---|---|---|---|
-| Agnes Tseng| - | - | - | - |
+| Agnes Tseng| 4 | 4 | 4 | 4 |
 | Lillian Ting| 4 | 4 | 3 | 5 |
 | Infinity Fu | 4 | 3 | 5 | 4 |
 | Vincent Yi| 4 | 4 | 4 | 4 |
