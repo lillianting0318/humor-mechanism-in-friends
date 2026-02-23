@@ -1,6 +1,6 @@
 # CLOX_523_Project: Humor Mechanism in the TV Sitcom Friends
 
-** Team Members: ** Agnes Tseng, Lillian Ting, Infinity Fu, Vincent Yi
+**Team Members:** Agnes Tseng, Lillian Ting, Infinity Fu, Vincent Yi
 University of British Columbia
 
 ## Introduction ##	
@@ -18,6 +18,20 @@ Humor mechanisms<sup>[1][2]</sup> refer to the discourse and pragmatic strategie
 They are of particular interest because a single line may rely on more than one strategy, and mechanisms can be treated as potentially multi-label categories, grounded in both the utterance and the surrounding conversational context (e.g., prior turns, character relationships, and stage directions).
 
 The main goal of this corpus is to support computational and corpus-based analysis of humor in dialogue. Humor in sitcoms is often context-dependent and relies on interpersonal pragmatic cues. Compared with datasets that focus on isolated jokes, sitcom transcripts provide recurring characters and sustained conversational interactions, which makes them well-suited for studying how humor functions in discourse. We plan to annotate humor mechanisms at the utterance level, which will make the corpus useful for exploratory linguistic analysis as well as for training and evaluating humor detection models.
+
+## Repo Structure ##
+
+The project repository is organized as follows:
+- `data`
+	- `friends_transcripts.tsv`
+- `documentation/`: Project documentation, including the proposal and Teamwork Contract.
+ - `Project_Proposal.md`
+ - `Teamwork_Contract.md`
+- `src/`: Core source code for the project.
+  - `poc_extract_episode.py`
+  - `Scraper.py`
+- `README.md`: Project overview, setup instructions
+
 
 ## Data Source ##
 Our corpus is constructed from multiple sources of Friends television transcripts.
