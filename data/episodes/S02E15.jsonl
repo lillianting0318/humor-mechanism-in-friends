@@ -8,7 +8,7 @@
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Joey", "line": "Uh-huh.", "prev_speaker": "Joey", "next_speaker": "Chandler"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Chandler", "line": "So uh, which one is mine?", "prev_speaker": "Joey", "next_speaker": "Joey"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Joey", "line": "Whichever one you want, man. Whichever one you want. [Chandler starts to sit in one", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Chandler", "line": "[sits down] Ohh yes.", "prev_speaker": "Joey", "next_speaker": "Joey"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Chandler", "line": "[sits down]", "prev_speaker": "Joey", "next_speaker": "Joey"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Joey", "line": "[sits down] Ohh yeah, that's the stuff.", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Chandler", "line": "[reaches for the footrest lever] Do we dare?", "prev_speaker": "Joey", "next_speaker": "Joey"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Joey", "line": "We dare.", "prev_speaker": "Chandler", "next_speaker": "Both"}
@@ -20,57 +20,58 @@
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Rachel", "line": "Hi you guys.", "prev_speaker": "Monica", "next_speaker": "All"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "All", "line": "Hey.", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Rachel", "line": "Hey you.", "prev_speaker": "All", "next_speaker": "Ross"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Ross", "line": "Hey you. [they stand together in front of the TV.]", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Rachel", "line": "So, uh, how was your day?", "prev_speaker": "Ross", "next_speaker": "Ross"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Ross", "line": "Hey you. [they stand together in front of the TV.]", "prev_speaker": "Rachel", "next_speaker": "CHANDLER and JOEY"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "CHANDLER and JOEY", "line": "Woah, hey, yo. [Rachel and Ross move]", "prev_speaker": "Ross", "next_speaker": "Rachel"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Rachel", "line": "So, uh, how was your day?", "prev_speaker": "CHANDLER and JOEY", "next_speaker": "Ross"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Ross", "line": "Oh you know, pretty much the usual, uh, sun shining, birds chirping.", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Rachel", "line": "Really? Mine too.", "prev_speaker": "Ross", "next_speaker": "Phoebe"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Rachel", "line": "Really?", "prev_speaker": "Ross", "next_speaker": "Phoebe"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Phoebe", "line": "Hey cool, mine too.", "prev_speaker": "Rachel", "next_speaker": "Ross"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Ross", "line": "[beeper goes off] Yeah, yeah, yeah. I got to get to the museum. So um, I'll see you", "prev_speaker": "Phoebe", "next_speaker": "Rachel"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Rachel", "line": "OK. [they go to kiss but everyone's watching so Ross just kisses her on the top of", "prev_speaker": "Ross", "next_speaker": "Ross"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Ross", "line": "Bye guys.", "prev_speaker": "Rachel", "next_speaker": "All"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "All", "line": "Bye.", "prev_speaker": "Ross", "next_speaker": "Monica"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "[walks up to Rachel in front of the TV] Tonight?", "prev_speaker": "All", "next_speaker": "Monica"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "What's tonight?", "prev_speaker": "Monica", "next_speaker": "Rachel"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Rachel", "line": "It is our first official date. Our first date.", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "[walks up to Rachel in front of the TV] Tonight?", "prev_speaker": "All", "next_speaker": "CHANDLER and JOEY"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "CHANDLER and JOEY", "line": "Hey, yo. [they move from out of in front of the TV]", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "What's tonight?", "prev_speaker": "CHANDLER and JOEY", "next_speaker": "Rachel"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Rachel", "line": "It is our first official date.", "prev_speaker": "Monica", "next_speaker": "Monica"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Uh, hello.", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Rachel", "line": "Hi.", "prev_speaker": "Monica", "next_speaker": "Monica"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Tonight you're supposed to waitress for me, my catering thing, any of those words", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Rachel", "line": "God, oh God Monica, I forgot. This is our first date.", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Rachel", "line": "God, oh God Monica, I forgot.", "prev_speaker": "Monica", "next_speaker": "Monica"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Yes but my mom got me this job.", "prev_speaker": "Rachel", "next_speaker": "Phoebe"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Phoebe", "line": "OK, I can be a waitress, I can be a waitress.", "prev_speaker": "Monica", "next_speaker": "Rachel"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Rachel", "line": "Oh, thank you, thank you, thank you, thank you. See Phoebe, Phoebe.", "prev_speaker": "Phoebe", "next_speaker": "Monica"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Really Phoebs? Because, you know, you'd have to be an actual waitress. This can't", "prev_speaker": "Rachel", "next_speaker": "Phoebe"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Really Phoebs? Because, you know, you'd have to be an actual waitress.", "prev_speaker": "Rachel", "next_speaker": "Phoebe"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Phoebe", "line": "It's James Bond.", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Sorry we're late.", "prev_speaker": "Phoebe", "next_speaker": "Dr. Burke"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Dr. Burke", "line": "Ah, that's OK, come on in. Um, I'm sorry, is Monica Geller coming? I was told", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Dr. Burke, it, it's me.", "prev_speaker": "Dr. Burke", "next_speaker": "Dr. Burke"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Dr. Burke", "line": "Monica? My God you used to be so. . . I mean you, you, you, you must have lost", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Thank you. This is my friend Phoebe. She's gonna be helping me tonight.", "prev_speaker": "Dr. Burke", "next_speaker": "Dr. Burke"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Dr. Burke", "line": "Hi Phoebe, nice to meet you. [Phoebe just giggles when they shake] So, how ya", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "I've been great, just great. How have you been? [tilting her head]", "prev_speaker": "Dr. Burke", "next_speaker": "Dr. Burke"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Dr. Burke", "line": "Oh, well obviously you know Barbara and I split up, otherwise you wouldn't have", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "The head tilt?", "prev_speaker": "Dr. Burke", "next_speaker": "Dr. Burke"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Dr. Burke", "line": "Yeah, since the divorce, when anybody asks me how I am, it's always with a", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "I'm sorry.", "prev_speaker": "Dr. Burke", "next_speaker": "Dr. Burke"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Dr. Burke", "line": "No no, it, it's fine, believe me. I do it too. I always answer with the 'I'm", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "[her and Phoebe tilt their heads] Oh, that's too bad.", "prev_speaker": "Dr. Burke", "next_speaker": "Dr. Burke"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Dr. Burke", "line": "[bobbing his head] I'll survive.", "prev_speaker": "Monica", "next_speaker": "Chandler"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Chandler", "line": "Uh, two larges, extra cheese on both. But listen, don't ring the buzzer for 19,", "prev_speaker": "Dr. Burke", "next_speaker": "Joey"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Sorry we're late.", "prev_speaker": "Phoebe", "next_speaker": "Burke"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Burke", "line": "Ah, that's OK, come on in. Um, I'm sorry, is Monica Geller coming? I was told", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Dr. Burke, it, it's me.", "prev_speaker": "Burke", "next_speaker": "Burke"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Burke", "line": "Monica? My God you used to be so. . . I mean you, you, you, you must have lost", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Thank you.", "prev_speaker": "Burke", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "I've been great, just great. How have you been? [tilting her head]", "prev_speaker": "Monica", "next_speaker": "Burke"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Burke", "line": "Oh, well obviously you know Barbara and I split up, otherwise you wouldn't have", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "The head tilt?", "prev_speaker": "Burke", "next_speaker": "Burke"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Burke", "line": "Yeah, since the divorce, when anybody asks me how I am, it's always with a", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "I'm sorry.", "prev_speaker": "Burke", "next_speaker": "Burke"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Burke", "line": "No no, it, it's fine, believe me. I do it too. I always answer with the 'I'm", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "[her and Phoebe tilt their heads] Oh, that's too bad.", "prev_speaker": "Burke", "next_speaker": "Burke"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Burke", "line": "[bobbing his head] I'll survive.", "prev_speaker": "Monica", "next_speaker": "Chandler"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Chandler", "line": "Uh, two larges, extra cheese on both. But listen, don't ring the buzzer for 19,", "prev_speaker": "Burke", "next_speaker": "Joey"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Joey", "line": "What if we have to pee?", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Chandler", "line": "I'll cancel the sodas.", "prev_speaker": "Joey", "next_speaker": "Monica"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "You've got to get back out there, it's your party.", "prev_speaker": "Chandler", "next_speaker": "Dr. Burke"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Dr. Burke", "line": "But they're so dull, they're all opthamologists.", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "You're an opthamologist.", "prev_speaker": "Dr. Burke", "next_speaker": "Dr. Burke"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Dr. Burke", "line": "Only because my parents wanted me to be, I wanted to be a sherrif.", "prev_speaker": "Monica", "next_speaker": "Phoebe"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Phoebe", "line": "[entering the kitchen from the party] That's funny, no. Cadillac, cataract, I get", "prev_speaker": "Dr. Burke", "next_speaker": "Dr. Burke"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Dr. Burke", "line": "See.", "prev_speaker": "Phoebe", "next_speaker": "Monica"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Alright, I'll tell you what. I'll come get you in 5 minutes with some sort of um,", "prev_speaker": "Dr. Burke", "next_speaker": "Dr. Burke"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Dr. Burke", "line": "OK. You better. Oh God, here we go. Hey wanna see 'em go nuts? Watch this.", "prev_speaker": "Monica", "next_speaker": "Phoebe"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Phoebe", "line": "You are so smitten.", "prev_speaker": "Dr. Burke", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "You've got to get back out there, it's your party.", "prev_speaker": "Chandler", "next_speaker": "Burke"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Burke", "line": "But they're so dull, they're all opthamologists.", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "You're an opthamologist.", "prev_speaker": "Burke", "next_speaker": "Burke"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Burke", "line": "Only because my parents wanted me to be, I wanted to be a sherrif.", "prev_speaker": "Monica", "next_speaker": "Phoebe"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Phoebe", "line": "[entering the kitchen from the party] That's funny, no. Cadillac, cataract, I get", "prev_speaker": "Burke", "next_speaker": "Burke"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Burke", "line": "See.", "prev_speaker": "Phoebe", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Alright, I'll tell you what. I'll come get you in 5 minutes with some sort of um,", "prev_speaker": "Burke", "next_speaker": "Burke"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Burke", "line": "OK. You better. Oh God, here we go. Hey wanna see 'em go nuts? Watch this.", "prev_speaker": "Monica", "next_speaker": "Phoebe"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Phoebe", "line": "You are so smitten.", "prev_speaker": "Burke", "next_speaker": "Monica"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "I am not.", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Phoebe", "line": "Oh, you are so much the smitten kitten. You should ask him out.", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Phoebe", "line": "Oh, you are so much the smitten kitten.", "prev_speaker": "Monica", "next_speaker": "Monica"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Dr. Burke? I don't think so. I mean, like, he's a grown up.", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Phoebe", "line": "So. You two are totally into each other.", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Phoebe", "line": "So.", "prev_speaker": "Monica", "next_speaker": "Monica"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Phoebe, he's a friend of my parents. He's like 20 years older than me.", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Phoebe", "line": "OK, so what, you're just never gonna see him again?", "prev_speaker": "Monica", "next_speaker": "Monica"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Not never. I mean, I'm gonna see him tomorrow at my eye appointment.", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
@@ -109,8 +110,9 @@
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Rachel", "line": "Oh, come on, would you just grab my ass.", "prev_speaker": "Ross", "next_speaker": "Joey"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Joey", "line": "Wow, look at that. The car is on fire, yet somehow it's expensive paint job is", "prev_speaker": "Rachel", "next_speaker": "Chandler"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Chandler", "line": "You got a Cheeto on your face man.[Joey removes the Cheeto and eats it]", "prev_speaker": "Joey", "next_speaker": "Joey"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Joey", "line": "Hi.", "prev_speaker": "Chandler", "next_speaker": "Joey"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Joey", "line": "What're you doin' here? Aren't you supposed to be out with Rachel?", "prev_speaker": "Joey", "next_speaker": "Ross"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Joey", "line": "Hi.", "prev_speaker": "Chandler", "next_speaker": "CHANDLER and JOEY"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "CHANDLER and JOEY", "line": "Hey.", "prev_speaker": "Joey", "next_speaker": "Joey"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Joey", "line": "What're you doin' here? Aren't you supposed to be out with Rachel?", "prev_speaker": "CHANDLER and JOEY", "next_speaker": "Ross"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Ross", "line": "That was 14 hours ago.", "prev_speaker": "Joey", "next_speaker": "Chandler"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Chandler", "line": "So how'd it go?", "prev_speaker": "Ross", "next_speaker": "Ross"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Ross", "line": "Oh. Listen, have you ever been uh, you know, foolin' around with a girl and uh, she", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
@@ -119,8 +121,9 @@
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Ross", "line": "Yeah. I don't know, I've been wanting this since like ninth grade typing, ya know.", "prev_speaker": "Joey", "next_speaker": "Chandler"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Chandler", "line": "It's the Miracle Wax.", "prev_speaker": "Ross", "next_speaker": "Joey"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Joey", "line": "It certainly is a miracle.", "prev_speaker": "Chandler", "next_speaker": "Rachel"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Rachel", "line": "Hi you guys.", "prev_speaker": "Joey", "next_speaker": "Ross"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Ross", "line": "Hey.", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Rachel", "line": "Hi you guys.", "prev_speaker": "Joey", "next_speaker": "CHANDLER and JOEY"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "CHANDLER and JOEY", "line": "Hey.", "prev_speaker": "Rachel", "next_speaker": "Ross"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Ross", "line": "Hey.", "prev_speaker": "CHANDLER and JOEY", "next_speaker": "Rachel"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Rachel", "line": "Hi. Listen, I was um, thinkin' about. . .", "prev_speaker": "Ross", "next_speaker": "Chandler"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Chandler", "line": "Listen can you guys uh, speak up, it's harder for us to hear you when you lower", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Rachel", "line": "OK, listen, I'm sorry about last night and I really want to make it up to you.", "prev_speaker": "Chandler", "next_speaker": "Ross"}
@@ -128,23 +131,24 @@
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Rachel", "line": "Well, I was thinking maybe a um, a romantic dinner with um, candles and wine and", "prev_speaker": "Ross", "next_speaker": "Ross"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Ross", "line": "Humm, that sounds, I don't, perfect.", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Rachel", "line": "What's this.", "prev_speaker": "Ross", "next_speaker": "Chandler"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Chandler", "line": "Could you get us a couple of beers?", "prev_speaker": "Rachel", "next_speaker": "Dr. Burke"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Dr. Burke", "line": "I'm going to look into your eyes now.", "prev_speaker": "Chandler", "next_speaker": "Monica"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Really.", "prev_speaker": "Dr. Burke", "next_speaker": "Dr. Burke"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Dr. Burke", "line": "Yeah, that's my job. Alright, look up. . . look down, now open your eyes, now", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Good, they feel good, in my head.", "prev_speaker": "Dr. Burke", "next_speaker": "Dr. Burke"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Dr. Burke", "line": "So, it's great to see ya.", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "You too.", "prev_speaker": "Dr. Burke", "next_speaker": "Dr. Burke"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Dr. Burke", "line": "You too.", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "OK, um. Goodbye.", "prev_speaker": "Dr. Burke", "next_speaker": "Dr. Burke"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Dr. Burke", "line": "Drops!", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "What?", "prev_speaker": "Dr. Burke", "next_speaker": "Dr. Burke"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Dr. Burke", "line": "Drops. Here, they're free.", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Thanks. So, I guess I better be going.", "prev_speaker": "Dr. Burke", "next_speaker": "Dr. Burke"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Dr. Burke", "line": "Oh, OK, yeah. I'll see ya later.", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Thanks again.", "prev_speaker": "Dr. Burke", "next_speaker": "Phoebe"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Phoebe", "line": "We have got to get you lazy boys out of these chairs.", "prev_speaker": "Monica", "next_speaker": "Phoebe"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Phoebe", "line": "You know you should go outside and be with the three-dimensional people.", "prev_speaker": "Phoebe", "next_speaker": "Joey"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Chandler", "line": "Could you get us a couple of beers?", "prev_speaker": "Rachel", "next_speaker": "Burke"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Burke", "line": "I'm going to look into your eyes now.", "prev_speaker": "Chandler", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Really.", "prev_speaker": "Burke", "next_speaker": "Burke"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Burke", "line": "Yeah, that's my job. Alright, look up. . . look down, now open your eyes, now", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Good, they feel good, in my head.", "prev_speaker": "Burke", "next_speaker": "Burke"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Burke", "line": "So, it's great to see ya.", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "You too.", "prev_speaker": "Burke", "next_speaker": "Burke"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Burke", "line": "You too.", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "OK, um. Goodbye.", "prev_speaker": "Burke", "next_speaker": "Burke"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Burke", "line": "Drops!", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "What?", "prev_speaker": "Burke", "next_speaker": "Burke"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Burke", "line": "Drops. Here, they're free.", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Thanks. So, I guess I better be going.", "prev_speaker": "Burke", "next_speaker": "Burke"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Burke", "line": "Oh, OK, yeah.", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Thanks again.", "prev_speaker": "Burke", "next_speaker": "Phoebe"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Phoebe", "line": "We have got to get you lazy boys out of these chairs.", "prev_speaker": "Monica", "next_speaker": "CHANDLER and JOEY"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "CHANDLER and JOEY", "line": "Hey, woah, hey, woah.", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Phoebe", "line": "You know you should go outside and be with the three-dimensional people.", "prev_speaker": "CHANDLER and JOEY", "next_speaker": "Joey"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Joey", "line": "No, inside good, outside bad.", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Phoebe", "line": "You guys are so pathetic, I, oh, OH, XANADU! OH.", "prev_speaker": "Joey", "next_speaker": "Chandler"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Chandler", "line": "She's one of us now.", "prev_speaker": "Phoebe", "next_speaker": "Rachel"}
@@ -167,9 +171,10 @@
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "It's Richard Burke.", "prev_speaker": "Ross", "next_speaker": "Ross"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Ross", "line": "Who's Richard Burke? Doc, Doctor Burke? You have a date with Doctor Burke? Why, why,", "prev_speaker": "Monica", "next_speaker": "Monica"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Well for your information he happens to be one of the brightest, most", "prev_speaker": "Ross", "next_speaker": "Ross"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Ross", "line": "Doctor Burke is sexy?", "prev_speaker": "Monica", "next_speaker": "Ross"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Ross", "line": "[his beeper goes off] It's the museum again, can I, oh.", "prev_speaker": "Ross", "next_speaker": "Rachel"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Rachel", "line": "Ya know, Dr. Burke kissed me once.", "prev_speaker": "Ross", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Ross", "line": "Doctor Burke is sexy?", "prev_speaker": "Monica", "next_speaker": "RACHEL and PHOEBE"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "RACHEL and PHOEBE", "line": "Oh God, absolutely.", "prev_speaker": "Ross", "next_speaker": "Ross"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Ross", "line": "[his beeper goes off] It's the museum again, can I, oh.", "prev_speaker": "RACHEL and PHOEBE", "next_speaker": "Rachel"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Rachel", "line": "Ya know, Dr.", "prev_speaker": "Ross", "next_speaker": "Monica"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "When?", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Rachel", "line": "When I was um, 7, I crashed my bike right out in front of his house and to stop me", "prev_speaker": "Monica", "next_speaker": "Phoebe"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Phoebe", "line": "Oh you are so lucky.", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
@@ -179,25 +184,25 @@
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Ross", "line": "Oh look, I can't believe this. Look, homo-habilus hasn't even learned how to use", "prev_speaker": "Chandler", "next_speaker": "Rachel"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Rachel", "line": "It's OK, it's fine.", "prev_speaker": "Ross", "next_speaker": "Ross"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Ross", "line": "KARL!", "prev_speaker": "Rachel", "next_speaker": "Monica"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Wow, is that Michelle?", "prev_speaker": "Ross", "next_speaker": "Dr. Burke"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Dr. Burke", "line": "Yep.", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "I've not seen her since high school graduation. Oh my God, that night she got so", "prev_speaker": "Dr. Burke", "next_speaker": "Dr. Burke"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Dr. Burke", "line": "Ya know, she's having another baby.", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "I thought she just had one.", "prev_speaker": "Dr. Burke", "next_speaker": "Dr. Burke"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Dr. Burke", "line": "No no. Henry's almost two and he's talking and everyting. Here. You know, the", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Oh, you're a grandpa.", "prev_speaker": "Dr. Burke", "next_speaker": "Dr. Burke"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Dr. Burke", "line": "Yeah. Are we nuts here?", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "I don't know, maybe. I mean I'm dating a man who's pool I once peed in.", "prev_speaker": "Dr. Burke", "next_speaker": "Dr. Burke"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Dr. Burke", "line": "I didn't need to know that. I guess 21 years is a lot. I mean, hell, I'm a", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Yeah.", "prev_speaker": "Dr. Burke", "next_speaker": "Dr. Burke"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Dr. Burke", "line": "So.", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "So maybe we should just. . .", "prev_speaker": "Dr. Burke", "next_speaker": "Dr. Burke"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Dr. Burke", "line": "Yeah, yeah, maybe.", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Wow, this really sucks.", "prev_speaker": "Dr. Burke", "next_speaker": "Dr. Burke"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Dr. Burke", "line": "Yeah, it sure does. [they hug and it turns into a passionate kiss]", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Well, we don't really have to decide anything right now, do we?", "prev_speaker": "Dr. Burke", "next_speaker": "Dr. Burke"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Dr. Burke", "line": "No, no, there's no rush or anything.", "prev_speaker": "Monica", "next_speaker": "Delivery Guy"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Delivery Guy", "line": "Pizza delivery.", "prev_speaker": "Dr. Burke", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Wow, is that Michelle?", "prev_speaker": "Ross", "next_speaker": "Burke"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Burke", "line": "Yep.", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "I've not seen her since high school graduation. Oh my God, that night she got so", "prev_speaker": "Burke", "next_speaker": "Burke"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Burke", "line": "Ya know, she's having another baby.", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "I thought she just had one.", "prev_speaker": "Burke", "next_speaker": "Burke"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Burke", "line": "No no. Henry's almost two and he's talking and everyting. Here. You know, the", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Oh, you're a grandpa.", "prev_speaker": "Burke", "next_speaker": "Burke"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Burke", "line": "Yeah. Are we nuts here?", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "I don't know, maybe. I mean I'm dating a man who's pool I once peed in.", "prev_speaker": "Burke", "next_speaker": "Burke"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Burke", "line": "I didn't need to know that. I guess 21 years is a lot. I mean, hell, I'm a", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Yeah.", "prev_speaker": "Burke", "next_speaker": "Burke"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Burke", "line": "So.", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "So maybe we should just. . .", "prev_speaker": "Burke", "next_speaker": "Burke"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Burke", "line": "Yeah, yeah, maybe.", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Wow, this really sucks.", "prev_speaker": "Burke", "next_speaker": "Burke"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Burke", "line": "Yeah, it sure does. [they hug and it turns into a passionate kiss]", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Well, we don't really have to decide anything right now, do we?", "prev_speaker": "Burke", "next_speaker": "Burke"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Burke", "line": "No, no, there's no rush or anything.", "prev_speaker": "Monica", "next_speaker": "Delivery Guy"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Delivery Guy", "line": "Pizza delivery.", "prev_speaker": "Burke", "next_speaker": "Monica"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Monica", "line": "Oh, I'm gonna kill those guys.", "prev_speaker": "Delivery Guy", "next_speaker": "Ross"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Ross", "line": "Rach.", "prev_speaker": "Monica", "next_speaker": "Rachel"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Rachel", "line": "Oh.", "prev_speaker": "Ross", "next_speaker": "Ross"}
@@ -216,7 +221,7 @@
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Rachel", "line": "Oh, God.", "prev_speaker": "Ross", "next_speaker": "Ross"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Ross", "line": "Sorry.", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Rachel", "line": "Ah, so what are we looking at?", "prev_speaker": "Ross", "next_speaker": "Ross"}
-{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Ross", "line": "Well uh, you see that, that little cluster of stars next to the big one? That is", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
+{"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Ross", "line": "Well uh, you see that, that little cluster of stars next to the big one?", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Rachel", "line": "Really?", "prev_speaker": "Ross", "next_speaker": "Ross"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Ross", "line": "I've no idea, could be. Listen, I'm sorry I had to work tonight.", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
 {"season": 2, "episode": 15, "title": "Ross And Rachel... You Know", "speaker": "Rachel", "line": "Oh it's OK. You were worth the wait, and I don't just mean tonight. [they kiss]", "prev_speaker": "Ross", "next_speaker": "Ross"}

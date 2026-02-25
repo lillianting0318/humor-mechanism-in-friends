@@ -23,8 +23,9 @@
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Ross", "line": "Hi honey, how did it go?", "prev_speaker": "Joey", "next_speaker": "Rachel"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Rachel", "line": "Agh, it was the graduation from hell.", "prev_speaker": "Ross", "next_speaker": "Chandler"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Chandler", "line": "Ya know, my cousin went to hell on a football scholarship.", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Rachel", "line": "Ya know, I mean this is supposed to be a joyous occasion. My", "prev_speaker": "Chandler", "next_speaker": "Rachel"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Rachel", "line": "My parents happened. All they had to do was sit in the same stadium, smile", "prev_speaker": "Rachel", "next_speaker": "Phoebe"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Rachel", "line": "Ya know, I mean this is supposed to be a joyous occasion. My", "prev_speaker": "Chandler", "next_speaker": "Monica"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "So what happened?", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Rachel", "line": "My parents happened. All they had to do was sit in the same stadium, smile", "prev_speaker": "Monica", "next_speaker": "Phoebe"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Phoebe", "line": "Ok, so I guess we don't invite her parents.", "prev_speaker": "Rachel", "next_speaker": "Monica"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "Well, how bout just her mom?", "prev_speaker": "Phoebe", "next_speaker": "Chandler"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Chandler", "line": "Why her mom?", "prev_speaker": "Monica", "next_speaker": "Monica"}
@@ -38,15 +39,14 @@
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Joey", "line": "Oh that's nice. Happy birthday Rachel, here's some goo.", "prev_speaker": "Monica", "next_speaker": "Monica"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "[answers the door] Dr. Greene. Oh my God it's Rachel's dad. What're you doing", "prev_speaker": "Joey", "next_speaker": "Greene"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Greene", "line": "What? The father can't drop by to see the daughter on her birthday?", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "No no, the father can, but um, since I am the roommate I can tell you that she's", "prev_speaker": "Greene", "next_speaker": "So bye-bye.\n\n\n\nMR. GREENE"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "So bye-bye.\n\n\n\nMR. GREENE", "line": "Ohhh, you're having a parteee.", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "No, no, not a party. Just a surprise gathering of some people Rachel knows. Um,", "prev_speaker": "So bye-bye.\n\n\n\nMR. GREENE", "next_speaker": "Greene"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "No no, the father can, but um, since I am the roommate I can tell you that she's", "prev_speaker": "Greene", "next_speaker": "Monica"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "No, no, not a party. Just a surprise gathering of some people Rachel knows. Um,", "prev_speaker": "Monica", "next_speaker": "Greene"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Greene", "line": "I'll never remember all of that. So uh, what's the deal?", "prev_speaker": "Monica", "next_speaker": "Chandler"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Chandler", "line": "This isn't your first surprise party, is it sir?", "prev_speaker": "Greene", "next_speaker": "Greene"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Greene", "line": "Hi Monica.", "prev_speaker": "Chandler", "next_speaker": "Monica"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "Chinese menu guy.", "prev_speaker": "Greene", "next_speaker": "Forgot the menus.\n\n\n\nCHANDLER"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Forgot the menus.\n\n\n\nCHANDLER", "line": "So, basically just a Chinese guy.", "prev_speaker": "Monica", "next_speaker": "Joey"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Joey", "line": "Uh, hey, Dr. Greene, why don't you come with me, we'll put your jacket on Rachel's", "prev_speaker": "Forgot the menus.\n\n\n\nCHANDLER", "next_speaker": "Greene"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "Chinese menu guy.", "prev_speaker": "Greene", "next_speaker": "Chandler"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Chandler", "line": "So, basically just a Chinese guy.", "prev_speaker": "Monica", "next_speaker": "Joey"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Joey", "line": "Uh, hey, Dr. Greene, why don't you come with me, we'll put your jacket on Rachel's", "prev_speaker": "Chandler", "next_speaker": "Greene"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Greene", "line": "Alright, that sounds like a two person job. [they walk into Rachel's bedroom]", "prev_speaker": "Joey", "next_speaker": "Greene"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Greene", "line": "Well, my goodness, what was that?", "prev_speaker": "Greene", "next_speaker": "Monica"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "Sandra, I am so sorry, I thought you were Rachel and we just weren't ready for you", "prev_speaker": "Greene", "next_speaker": "Greene"}
@@ -60,15 +60,16 @@
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "Oh my God, oh my God, oh my God.", "prev_speaker": "Phoebe", "next_speaker": "Chandler"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Chandler", "line": "Ok, think, what would Jack and Chrissy do?", "prev_speaker": "Monica", "next_speaker": "Joey"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Joey", "line": "[peeks back out] Ok, now that your coat is safely in the bedr-, [sees that the coast", "prev_speaker": "Chandler", "next_speaker": "Monica"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "So uh, Joey and Chanlder, I, I think it's time that you take Dr.", "prev_speaker": "Joey", "next_speaker": "Greene over to\nyour place.\n\n\n\nCHANDLER"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Greene over to\nyour place.\n\n\n\nCHANDLER", "line": "Uhh, yes, absdolutely, um. Why again?", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "Because that's where the party is you goon.", "prev_speaker": "Greene over to\nyour place.\n\n\n\nCHANDLER", "next_speaker": "Chandler"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Chandler", "line": "Yeah, this more than anything else, is the staging area.", "prev_speaker": "Monica", "next_speaker": "Joey"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "So uh, Joey and Chanlder, I, I think it's time that you take Dr.", "prev_speaker": "Joey", "next_speaker": "Chandler"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Chandler", "line": "Uhh, yes, absdolutely, um. Why again?", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "Because that's where the party is you goon.", "prev_speaker": "Chandler", "next_speaker": "Joey"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Joey", "line": "Right this is staging.", "prev_speaker": "Monica", "next_speaker": "Chandler"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Chandler", "line": "Yeah, this more than anything else, is the staging area.", "prev_speaker": "Joey", "next_speaker": "Joey"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Joey", "line": "[as they're walking out, Dr. Greene questioningly gestures at the Happy Birthday", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Chandler", "line": "Alright you guys are off to party number one [ushers 3 guys into Monica's", "prev_speaker": "Joey", "next_speaker": "Monica"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "Chandler could you at least send some women to my party? [buzzer goes off]", "prev_speaker": "Chandler", "next_speaker": "Alright\nthat's Ross.\n\n\n\nCHANDLER"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Alright\nthat's Ross.\n\n\n\nCHANDLER", "line": "Ok, they're coming, shhh. [Runs into Monica's apartment and grabs one last girl", "prev_speaker": "Monica", "next_speaker": "Rachel"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Rachel", "line": "Ohh, thank you for the wonderful dinner.", "prev_speaker": "Alright\nthat's Ross.\n\n\n\nCHANDLER", "next_speaker": "Ross"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "Chandler could you at least send some women to my party? [buzzer goes off]", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Chandler", "line": "Ok, they're coming, shhh. [Runs into Monica's apartment and grabs one last girl", "prev_speaker": "Monica", "next_speaker": "Rachel"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Rachel", "line": "Ohh, thank you for the wonderful dinner.", "prev_speaker": "Chandler", "next_speaker": "Ross"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Ross", "line": "Thanks for being born.", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Rachel", "line": "Ohh, thank you for my beautiul earrings, they're perfect. I", "prev_speaker": "Ross", "next_speaker": "Ross"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Ross", "line": "Oh, now you can exchange them if you want, ok.", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
@@ -79,9 +80,9 @@
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Ross", "line": "Really?", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Rachel", "line": "No, I knew.", "prev_speaker": "Ross", "next_speaker": "Ross"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Ross", "line": "All right.", "prev_speaker": "Rachel", "next_speaker": "Monica"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "Ok, everybody, there's food and drinks on the table.", "prev_speaker": "Ross", "next_speaker": "Go across the hall.\n\n\n\nROSS"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Go across the hall.\n\n\n\nROSS", "line": "What?", "prev_speaker": "Monica", "next_speaker": "Rachel"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Rachel", "line": "What?", "prev_speaker": "Go across the hall.\n\n\n\nROSS", "next_speaker": "Monica"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "Ok, everybody, there's food and drinks on the table.", "prev_speaker": "Ross", "next_speaker": "Ross"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Ross", "line": "What?", "prev_speaker": "Monica", "next_speaker": "Rachel"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Rachel", "line": "What?", "prev_speaker": "Ross", "next_speaker": "Monica"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "Right now, Joey and Chandler's, go now.", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Rachel", "line": "Why.", "prev_speaker": "Monica", "next_speaker": "Monica"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "Just go.", "prev_speaker": "Rachel", "next_speaker": "All"}
@@ -138,9 +139,8 @@
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Ross", "line": "No, um, see 'cause that, that is, that is the staging area. If you go in there,", "prev_speaker": "Greene", "next_speaker": "Greene"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Greene", "line": "Get my glasses too.", "prev_speaker": "Ross", "next_speaker": "Ross"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Ross", "line": "All righty roo. [closes the door] What a great moment to say that for the first", "prev_speaker": "Greene", "next_speaker": "Monica"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "Ok, the first person's most embarassing memory is, 'Monica, your party sucks.'", "prev_speaker": "Ross", "next_speaker": "Very funny.\n\n\n\n\n PHOEBE"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Very funny.\n\n\n\n\n PHOEBE", "line": "Oh no, ooh, ooh, did somebody forget to use a coaster?", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "What? [she runs over to where Phoebe is, Phoebe signals for Gunther to go] I don't", "prev_speaker": "Very funny.\n\n\n\n\n PHOEBE", "next_speaker": "Phoebe"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "Ok, the first person's most embarassing memory is, 'Monica, your party sucks.'", "prev_speaker": "Ross", "next_speaker": "Monica"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "What? [she runs over to where Phoebe is, Phoebe signals for Gunther to go] I don't", "prev_speaker": "Monica", "next_speaker": "Phoebe"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Phoebe", "line": "Great, I'm seeing water rings again.", "prev_speaker": "Monica", "next_speaker": "Geller"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Geller", "line": "Ross, whose glasses are those?", "prev_speaker": "Phoebe", "next_speaker": "Ross"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Ross", "line": "Mine.", "prev_speaker": "Geller", "next_speaker": "Greene"}
@@ -169,10 +169,11 @@
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Phoebe", "line": "Alright, I'm sorry but these people needed me. They work hard all week, it's", "prev_speaker": "Monica", "next_speaker": "Monica"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "Ya know, my party is fun. I mean, maybe it's a little quieter, less obvious sorta", "prev_speaker": "Phoebe", "next_speaker": "Rachel"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Rachel", "line": "You want me to see a therapist?", "prev_speaker": "Monica", "next_speaker": "Greene"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Greene", "line": "Sweetheart, you obviously have a problem.", "prev_speaker": "Rachel", "next_speaker": "Greene"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Greene", "line": "Did you know your mother spent $1200 dollars on bansai trees. I felt like", "prev_speaker": "Greene", "next_speaker": "Gulliver around that place.\nRACHEL"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Gulliver around that place.\nRACHEL", "line": "Daddy, daddy, you know what, I really wanna hear more about this, I really do, but", "prev_speaker": "Greene", "next_speaker": "Greene"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Greene", "line": "You work and you work and you work at a marriage but all he cares about is", "prev_speaker": "Gulliver around that place.\nRACHEL", "next_speaker": "Greene"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Greene", "line": "Sweetheart, you obviously have a problem.", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Rachel", "line": "Ok mom, you know what, fine, I'll make an appointment ok, but you know what, right", "prev_speaker": "Greene", "next_speaker": "Greene"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Greene", "line": "Did you know your mother spent $1200 dollars on bansai trees. I felt like", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Rachel", "line": "Daddy, daddy, you know what, I really wanna hear more about this, I really do, but", "prev_speaker": "Greene", "next_speaker": "Greene"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Greene", "line": "You work and you work and you work at a marriage but all he cares about is", "prev_speaker": "Rachel", "next_speaker": "Greene"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Greene", "line": "You work and you work and you work on a boat...", "prev_speaker": "Greene", "next_speaker": "Greene"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Greene", "line": "He always ridiculed my pottery classs...", "prev_speaker": "Greene", "next_speaker": "Greene"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Greene", "line": "...and you sand it and you varnish it...", "prev_speaker": "Greene", "next_speaker": "Greene"}
@@ -187,12 +188,14 @@
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Chandler", "line": "Well, I relied on a carefully regimented program of denial and, and wetting the", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Rachel", "line": "Ya know, I just, so weird. I mean I was in there just", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Chandler", "line": "Becasue it reminded you of the way our forefathers used to bitch at each other?", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Rachel", "line": "It's just this thing. Every year we would go out on my dad's boat and watch the", "prev_speaker": "Chandler", "next_speaker": "Monica"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "Ok, thanks for coming, I hope you guys had fun.", "prev_speaker": "Rachel", "next_speaker": "Greene"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Greene", "line": "Alright, Monica dear, I'm gonna hit the road. Now I've left my 10 verbs on", "prev_speaker": "Monica", "next_speaker": "So glad you came.\n\n\n\nMRS. GREENE"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "So glad you came.\n\n\n\nMRS. GREENE", "line": "I think I saw Rachel out in the hall.", "prev_speaker": "Greene", "next_speaker": "Monica"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "Ok, let me go check.", "prev_speaker": "So glad you came.\n\n\n\nMRS. GREENE", "next_speaker": "Greene"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Greene", "line": "Happy birthday sweetie.", "prev_speaker": "Monica", "next_speaker": "Rachel"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Rachel", "line": "It's just this thing. Every year we would go out on my dad's boat and watch the", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Chandler", "line": "I, I know. [Hugs her. Ross walks out and Chandler puts her in his arms.]", "prev_speaker": "Rachel", "next_speaker": "Monica"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "Ok, thanks for coming, I hope you guys had fun.", "prev_speaker": "Chandler", "next_speaker": "Greene"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Greene", "line": "Alright, Monica dear, I'm gonna hit the road. Now I've left my 10 verbs on", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "Ok will do.", "prev_speaker": "Greene", "next_speaker": "Monica"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "Ok, let me go check.", "prev_speaker": "Monica", "next_speaker": "Rachel"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Rachel", "line": "Oh ok.", "prev_speaker": "Monica", "next_speaker": "Greene"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Greene", "line": "Happy birthday sweetie.", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Rachel", "line": "Ok.", "prev_speaker": "Greene", "next_speaker": "Joey"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Joey", "line": "Ahh, you drive safe.", "prev_speaker": "Rachel", "next_speaker": "Greene"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Greene", "line": "Ross, what're you doing.", "prev_speaker": "Joey", "next_speaker": "Ross"}
@@ -205,9 +208,9 @@
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Phoebe", "line": "Oh no, you're not supposed to be here. This is the staging area, you should, it's", "prev_speaker": "Chandler", "next_speaker": "Phoebe"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Phoebe", "line": "Oh all right, then I guess we're going back into the hallway.", "prev_speaker": "Phoebe", "next_speaker": "Joey"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Joey", "line": "Thanks for coming Mrs. Greene. [grabs her and kisses her to distract her. She goes", "prev_speaker": "Phoebe", "next_speaker": "Greene"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Greene", "line": "Oh, you kids [she caresses his face and chest] Well, this is the best party", "prev_speaker": "Joey", "next_speaker": "I've been to in years.\nMONICA"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "I've been to in years.\nMONICA", "line": "Thank you.", "prev_speaker": "Greene", "next_speaker": "Monica"}
-{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "Ok everybody, it's time for flan.", "prev_speaker": "I've been to in years.\nMONICA", "next_speaker": "Chandler"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Greene", "line": "Oh, you kids [she caresses his face and chest] Well, this is the best party", "prev_speaker": "Joey", "next_speaker": "Monica"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "Thank you.", "prev_speaker": "Greene", "next_speaker": "Monica"}
+{"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "Ok everybody, it's time for flan.", "prev_speaker": "Monica", "next_speaker": "Chandler"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Chandler", "line": "Yup, get ready for the gelatenous fun.", "prev_speaker": "Monica", "next_speaker": "Joey"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Joey", "line": "Kinda looks like that stuff you get when you get a bad infection.", "prev_speaker": "Chandler", "next_speaker": "Monica"}
 {"season": 2, "episode": 22, "title": "The Two Parties", "speaker": "Monica", "line": "Ok, that's enough.", "prev_speaker": "Joey", "next_speaker": "Phoebe"}

@@ -8,7 +8,8 @@
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Remore", "line": "There's something I never told you Amber. I'm actually your half- brother.", "prev_speaker": "Amber", "next_speaker": "Rachel"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Rachel", "line": "So what happens next?", "prev_speaker": "Remore", "next_speaker": "Joey"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Joey", "line": "Well, I get the medical award for separating the siamese", "prev_speaker": "Rachel", "next_speaker": "Chandler"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Chandler", "line": "Phoebs, play with meeee.", "prev_speaker": "Joey", "next_speaker": "Phoebe"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Chandler", "line": "God that is good TV.", "prev_speaker": "Joey", "next_speaker": "Chandler"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Chandler", "line": "Phoebs, play with meeee.", "prev_speaker": "Chandler", "next_speaker": "Phoebe"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Phoebe", "line": "No. This game is grotesque. Twenty armless guys joined at the waist by a steel", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Chandler", "line": "Ya know Phoebs, don't feel so bad for 'em. After they're", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Phoebe", "line": "Why don't you play with your roommate?", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
@@ -21,12 +22,14 @@
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Eddie", "line": "What was that?", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Phoebe", "line": "Hi, um, I just thought that it would be fun if the three of", "prev_speaker": "Eddie", "next_speaker": "Eddie"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Eddie", "line": "Yeah alright, that sounds alright.", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Phoebe", "line": "Oh good, ok. Oh nooo, I have to go because I'm late for my um, Green Eggs and Ham", "prev_speaker": "Eddie", "next_speaker": "Phoebe"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Phoebe", "line": "I know, yeah. Ok, talk to him. [leaves]", "prev_speaker": "Phoebe", "next_speaker": "Chandler"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Phoebe", "line": "Oh good, ok. Oh nooo, I have to go because I'm late for my um, Green Eggs and Ham", "prev_speaker": "Eddie", "next_speaker": "Chandler"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Chandler", "line": "That was so lame.", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Phoebe", "line": "I know, yeah. Ok, talk to him. [leaves]", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Chandler", "line": "So, you uh, you think that Speed Racer guy gets a lot of tickets er?", "prev_speaker": "Phoebe", "next_speaker": "Eddie"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Eddie", "line": "That's good, that's good. So, so, so who broke up with who?", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Chandler", "line": "What're you kidding? I broke up with her.", "prev_speaker": "Eddie", "next_speaker": "Chandler"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Chandler", "line": "Well it's not Sean Penn.", "prev_speaker": "Chandler", "next_speaker": "Eddie"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Chandler", "line": "What're you kidding? I broke up with her.", "prev_speaker": "Eddie", "next_speaker": "Eddie"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Eddie", "line": "That's good man, when everybody knows that the uh, the capital of Cambodia is uh...", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Chandler", "line": "Well it's not Sean Penn.", "prev_speaker": "Eddie", "next_speaker": "Eddie"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Eddie", "line": "Not Sean Penn. Alright, I, I've got a funny one, alright. My", "prev_speaker": "Chandler", "next_speaker": "Phoebe"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Phoebe", "line": "And a crusty old man said I'll do what I can and the rest", "prev_speaker": "Eddie", "next_speaker": "Richard"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Richard", "line": "Phoebe's got another job, right?", "prev_speaker": "Phoebe", "next_speaker": "Rachel"}
@@ -40,9 +43,9 @@
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Ross", "line": "My baby sister, ladies and gentlemen.", "prev_speaker": "Monica", "next_speaker": "Monica"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Monica", "line": "Shut up, I'm happy.", "prev_speaker": "Ross", "next_speaker": "Phoebe"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Phoebe", "line": "Oh, this is so nice. Alright I have to make a speech. I just wanna say that of all", "prev_speaker": "Monica", "next_speaker": "Richard"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Richard", "line": "Oh, thank you Phoebs.", "prev_speaker": "Phoebe", "next_speaker": "That's very sweet.\n\n\n\nPHOEBE"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "That's very sweet.\n\n\n\nPHOEBE", "line": "Ok.", "prev_speaker": "Richard", "next_speaker": "Richard"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Richard", "line": "Hear that? She likes me best, and apparently there've been", "prev_speaker": "That's very sweet.\n\n\n\nPHOEBE", "next_speaker": "Monica"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Richard", "line": "Oh, thank you Phoebs.", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Phoebe", "line": "Ok.", "prev_speaker": "Richard", "next_speaker": "Richard"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Richard", "line": "Hear that? She likes me best, and apparently there've been", "prev_speaker": "Phoebe", "next_speaker": "Monica"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Monica", "line": "Not a lot, Phoebe's kidding, Phoebe's crazy.", "prev_speaker": "Richard", "next_speaker": "Rachel"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Rachel", "line": "Phoebe's dead.", "prev_speaker": "Monica", "next_speaker": "Tilly"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Tilly", "line": "Hi.", "prev_speaker": "Rachel", "next_speaker": "Chandler"}
@@ -58,13 +61,13 @@
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Tilly", "line": "He's kind of intense huh?", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Chandler", "line": "Yes. Hey, can I ask you, is Eddie a little...", "prev_speaker": "Tilly", "next_speaker": "Eddie"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Eddie", "line": "[walks around corner] A little what?", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Chandler", "line": "Bit country?", "prev_speaker": "Eddie", "next_speaker": "C'mon in here you roomie.\n\n\n\nEDDIE"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "C'mon in here you roomie.\n\n\n\nEDDIE", "line": "Hello Tilly.", "prev_speaker": "Chandler", "next_speaker": "Tilly"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Tilly", "line": "Eddie, I just came by to drop off your tank.", "prev_speaker": "C'mon in here you roomie.\n\n\n\nEDDIE", "next_speaker": "Eddie"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Eddie", "line": "That's very thoughtful of you.", "prev_speaker": "Tilly", "next_speaker": "It's very thougtful.\n\n\n\nTILLY"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "It's very thougtful.\n\n\n\nTILLY", "line": "Well, ok then.", "prev_speaker": "Eddie", "next_speaker": "I'm gonna go. Bye.\n\n\n\nEDDIE"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "I'm gonna go. Bye.\n\n\n\nEDDIE", "line": "Bye-bye.", "prev_speaker": "It's very thougtful.\n\n\n\nTILLY", "next_speaker": "Chandler"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Chandler", "line": "Bye.", "prev_speaker": "I'm gonna go. Bye.\n\n\n\nEDDIE", "next_speaker": "Chandler"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Chandler", "line": "Bit country?", "prev_speaker": "Eddie", "next_speaker": "Eddie"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Eddie", "line": "Hello Tilly.", "prev_speaker": "Chandler", "next_speaker": "Tilly"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Tilly", "line": "Eddie, I just came by to drop off your tank.", "prev_speaker": "Eddie", "next_speaker": "Eddie"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Eddie", "line": "That's very thoughtful of you.", "prev_speaker": "Tilly", "next_speaker": "Tilly"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Tilly", "line": "Well, ok then.", "prev_speaker": "Eddie", "next_speaker": "Eddie"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Eddie", "line": "Bye-bye.", "prev_speaker": "Tilly", "next_speaker": "Chandler"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Chandler", "line": "Bye.", "prev_speaker": "Eddie", "next_speaker": "Chandler"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Chandler", "line": "So, we gettin' a fish?", "prev_speaker": "Chandler", "next_speaker": "Eddie"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Eddie", "line": "You had sex with her didn't you?", "prev_speaker": "Chandler", "next_speaker": "Joey"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Joey", "line": "Phoebs, check it out, check it out, check it out, check it out.", "prev_speaker": "Eddie", "next_speaker": "Phoebe"}
@@ -88,9 +91,8 @@
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Monica", "line": "Well it wasn't that many guys. I mean, if you consider how", "prev_speaker": "Delivery Guy", "next_speaker": "Rachel"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Rachel", "line": "Hey, it's not that big a deal, I was just curious.", "prev_speaker": "Monica", "next_speaker": "Ross"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Ross", "line": "G'night.", "prev_speaker": "Rachel", "next_speaker": "Richard"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Richard", "line": "Night Richard.", "prev_speaker": "Ross", "next_speaker": "Good luck Mon.\n\n\n\n\n MONICA"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Good luck Mon.\n\n\n\n\n MONICA", "line": "Alright, before I tell you, uh, why don't you tell me how", "prev_speaker": "Richard", "next_speaker": "Richard"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Richard", "line": "Two.", "prev_speaker": "Good luck Mon.\n\n\n\n\n MONICA", "next_speaker": "Monica"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Richard", "line": "Night Richard.", "prev_speaker": "Ross", "next_speaker": "Richard"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Richard", "line": "Two.", "prev_speaker": "Richard", "next_speaker": "Monica"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Monica", "line": "Two? TWO? How is that possible? I mean, have you seen you?", "prev_speaker": "Richard", "next_speaker": "Richard"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Richard", "line": "Well, I mean what can I say? I, I was married to Barbara for 30 years. She was my", "prev_speaker": "Monica", "next_speaker": "Monica"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Monica", "line": "Two it is. Ok, time for bed, I'm gonna go brush my teeth. [goes in the bathroom]", "prev_speaker": "Richard", "next_speaker": "Richard"}
@@ -121,13 +123,14 @@
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Richard", "line": "Well, that's not bad at all. I mean, you had me thinkin it was like a fleet.", "prev_speaker": "Monica", "next_speaker": "Monica"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Monica", "line": "You really ok with it?", "prev_speaker": "Richard", "next_speaker": "Richard"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Richard", "line": "Oh honey, I'm fine.", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Monica", "line": "Oh, yay.", "prev_speaker": "Richard", "next_speaker": "Ok about that two.\n\n\n\nRICHARD"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Ok about that two.\n\n\n\nRICHARD", "line": "What? Alright, what about my two?", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Monica", "line": "Well, it just seems like a really small number.", "prev_speaker": "Ok about that two.\n\n\n\nRICHARD", "next_speaker": "Richard"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Monica", "line": "Oh, yay.", "prev_speaker": "Richard", "next_speaker": "Richard"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Richard", "line": "What? Alright, what about my two?", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Monica", "line": "Well, it just seems like a really small number.", "prev_speaker": "Richard", "next_speaker": "Richard"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Richard", "line": "Right, and...", "prev_speaker": "Monica", "next_speaker": "Monica"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Monica", "line": "And, well, don't you have a lot of wild oats to sew? Or is that what you're doing", "prev_speaker": "Richard", "next_speaker": "Richard"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Richard", "line": "Honey, you are not an oat. I, I mean I don't know, I, I guess I'm just not an oat", "prev_speaker": "Monica", "next_speaker": "Richard"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Richard", "line": "Right.", "prev_speaker": "Richard", "next_speaker": "Monica"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Richard", "line": "Honey, you are not an oat. I, I mean I don't know, I, I guess I'm just not an oat", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Monica", "line": "But you've only slept with two people.", "prev_speaker": "Richard", "next_speaker": "Richard"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Richard", "line": "Right.", "prev_speaker": "Monica", "next_speaker": "Monica"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Monica", "line": "Wow. Oh wow. You know I love you too, right.", "prev_speaker": "Richard", "next_speaker": "Richard"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Richard", "line": "Now I do. [they kiss and fall to the bed]", "prev_speaker": "Monica", "next_speaker": "Rachel"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Rachel", "line": "Ross, Ross, please listen to me. Ross, you are so much", "prev_speaker": "Richard", "next_speaker": "Ross"}
@@ -139,8 +142,9 @@
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Rachel", "line": "But, what you and I have is so much better. Ok, we have tenderness, we have", "prev_speaker": "Ross", "next_speaker": "Ross"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Ross", "line": "Until now. [jumps on Rachel on the bed]", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Rachel", "line": "Oh, hi.", "prev_speaker": "Ross", "next_speaker": "Monica"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Monica", "line": "Hi.", "prev_speaker": "Rachel", "next_speaker": "Monica"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Monica", "line": "I know. I just can't find...", "prev_speaker": "Monica", "next_speaker": "Rachel"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Monica", "line": "Hi.", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Rachel", "line": "Oh my God, honey that's great.", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Monica", "line": "I know. I just can't find...", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Rachel", "line": "Oh they're in the top drawer. Hurry.", "prev_speaker": "Monica", "next_speaker": "Monica"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Monica", "line": "You need one too?", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Rachel", "line": "Ooooh yeah.", "prev_speaker": "Monica", "next_speaker": "Monica"}
@@ -148,8 +152,9 @@
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Richard", "line": "Monica.", "prev_speaker": "Monica", "next_speaker": "Monica"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Monica", "line": "Hi. Uh, we'll be right there, we're just trying to decide something. [shuts the", "prev_speaker": "Richard", "next_speaker": "Ross"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Ross", "line": "[comes out of the bedroom] Rachel. [growls then sees Richard standing there] Hey.", "prev_speaker": "Monica", "next_speaker": "Richard"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Richard", "line": "Hey.", "prev_speaker": "Ross", "next_speaker": "Richard"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Richard", "line": "No.", "prev_speaker": "Richard", "next_speaker": "Ross"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Richard", "line": "Hey.", "prev_speaker": "Ross", "next_speaker": "Ross"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Ross", "line": "Good, good, good. So, is uh, was your moustache, did, used to be different?", "prev_speaker": "Richard", "next_speaker": "Richard"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Richard", "line": "No.", "prev_speaker": "Ross", "next_speaker": "Ross"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Ross", "line": "Oh. How do you uh, ya know, keep it so neat?", "prev_speaker": "Richard", "next_speaker": "Richard"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Richard", "line": "I have a little comb.", "prev_speaker": "Ross", "next_speaker": "Ross"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Ross", "line": "Oh. And what do you call that?", "prev_speaker": "Richard", "next_speaker": "Richard"}
@@ -166,8 +171,9 @@
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Rachel", "line": "Yeesss.", "prev_speaker": "RACHEL and MONICA", "next_speaker": "Monica"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Monica", "line": "Fine, go have sex.", "prev_speaker": "Rachel", "next_speaker": "Richard"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Richard", "line": "No. You have got it completely wrong. John Savage was deerhunter, no legs, John", "prev_speaker": "Monica", "next_speaker": "Ross"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Ross", "line": "No, no way.", "prev_speaker": "Richard", "next_speaker": "Ross"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Ross", "line": "What, what oh....[Ross and Rachel go into her room]", "prev_speaker": "Ross", "next_speaker": "Richard"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Ross", "line": "No, no way.", "prev_speaker": "Richard", "next_speaker": "Rachel"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Rachel", "line": "Honey.", "prev_speaker": "Ross", "next_speaker": "Ross"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Ross", "line": "What, what oh....[Ross and Rachel go into her room]", "prev_speaker": "Rachel", "next_speaker": "Richard"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Richard", "line": "Shall we?", "prev_speaker": "Ross", "next_speaker": "Monica"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Monica", "line": "It's not gonna happen. They're doing it tonight, we can do", "prev_speaker": "Richard", "next_speaker": "Richard"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Richard", "line": "Uh, in the future, if I could see the schedule beforehand...", "prev_speaker": "Monica", "next_speaker": "Chandler"}
@@ -193,16 +199,16 @@
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Horton", "line": "No, no, they only said you.", "prev_speaker": "Remore", "next_speaker": "Remore"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Remore", "line": "Oh, ok. Alright.", "prev_speaker": "Horton", "next_speaker": "Amger"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Amger", "line": "I love you Drake.", "prev_speaker": "Remore", "next_speaker": "Remore"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Remore", "line": "Yeah, whatever.", "prev_speaker": "Amger", "next_speaker": "Oh no.\n\n\n\nAMBER"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Oh no.\n\n\n\nAMBER", "line": "Drake, look out.", "prev_speaker": "Remore", "next_speaker": "Remore"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Remore", "line": "Ahhhhhhhhhhhhhhhhhhhhhhhhh.", "prev_speaker": "Oh no.\n\n\n\nAMBER", "next_speaker": "Monica"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Remore", "line": "Yeah, whatever.", "prev_speaker": "Amger", "next_speaker": "Amber"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Amber", "line": "Drake, look out.", "prev_speaker": "Remore", "next_speaker": "Remore"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Remore", "line": "Ahhhhhhhhhhhhhhhhhhhhhhhhh.", "prev_speaker": "Amber", "next_speaker": "Monica"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Monica", "line": "Did they just kill off Joey?", "prev_speaker": "Remore", "next_speaker": "Ross"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Ross", "line": "No. [sound of Dr. Remore's body hitting the bottom of the shaft] Now maybe.", "prev_speaker": "Monica", "next_speaker": "Ross"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Ross", "line": "C'mon.", "prev_speaker": "Ross", "next_speaker": "Rachel"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Rachel", "line": "Joey.", "prev_speaker": "Ross", "next_speaker": "Ross"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Ross", "line": "Open up.", "prev_speaker": "Rachel", "next_speaker": "We want to talk to you.\n\n\n\nJOEY"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "We want to talk to you.\n\n\n\nJOEY", "line": "I don't feel like talkin.", "prev_speaker": "Ross", "next_speaker": "Rachel"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Rachel", "line": "Oh c'mon Joey, we care about you.", "prev_speaker": "We want to talk to you.\n\n\n\nJOEY", "next_speaker": "Chandler"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Ross", "line": "Open up.", "prev_speaker": "Rachel", "next_speaker": "Joey"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Joey", "line": "I don't feel like talkin.", "prev_speaker": "Ross", "next_speaker": "Rachel"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Rachel", "line": "Oh c'mon Joey, we care about you.", "prev_speaker": "Joey", "next_speaker": "Chandler"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Chandler", "line": "We're worried about you.", "prev_speaker": "Rachel", "next_speaker": "Monica"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Monica", "line": "And some of us really have to pee.", "prev_speaker": "Chandler", "next_speaker": "Monica"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Monica", "line": "Sorry Joey [runs to the bathroom]", "prev_speaker": "Monica", "next_speaker": "Joey"}
@@ -215,10 +221,11 @@
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Joey", "line": "Naa, they said that when they found my body, my brain was so", "prev_speaker": "Rachel", "next_speaker": "Joey"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Joey", "line": "Phoebe, this was the greatest thing that ever happened to me.", "prev_speaker": "Joey", "next_speaker": "Phoebe"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Phoebe", "line": "Yes, I was going to incorporate that. Oh good, here's Monica, she'll have", "prev_speaker": "Joey", "next_speaker": "Monica"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Monica", "line": "Um, I straightened out your shower curtain so you won't get mildew. What?", "prev_speaker": "Phoebe", "next_speaker": "To me\nthat's nice.\n\n\n\nCHANDLER"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "To me\nthat's nice.\n\n\n\nCHANDLER", "line": "It's gonna be ok. You know that?", "prev_speaker": "Monica", "next_speaker": "Joey"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Joey", "line": "No, I don't. It's like, ya know, you work your whole life for somethin' and you", "prev_speaker": "To me\nthat's nice.\n\n\n\nCHANDLER", "next_speaker": "Rachel"}
-{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Rachel", "line": "Yeah, Joey honey, I don't know if this'll mean anything to", "prev_speaker": "Joey", "next_speaker": "Joey"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Monica", "line": "Um, I straightened out your shower curtain so you won't get mildew. What?", "prev_speaker": "Phoebe", "next_speaker": "Chandler"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Chandler", "line": "It's gonna be ok. You know that?", "prev_speaker": "Monica", "next_speaker": "Joey"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Joey", "line": "No, I don't. It's like, ya know, you work your whole life for somethin' and you", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Chandler", "line": "I'm sorry man.", "prev_speaker": "Joey", "next_speaker": "Rachel"}
+{"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Rachel", "line": "Yeah, Joey honey, I don't know if this'll mean anything to", "prev_speaker": "Chandler", "next_speaker": "Joey"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Joey", "line": "No, that means nothin to me.", "prev_speaker": "Rachel", "next_speaker": "Chandler"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Chandler", "line": "Uhhhaahh.", "prev_speaker": "Joey", "next_speaker": "Eddie"}
 {"season": 2, "episode": 18, "title": "Dr. Ramoray Dies", "speaker": "Eddie", "line": "Pecan sandy, just made em.", "prev_speaker": "Chandler", "next_speaker": "Chandler"}

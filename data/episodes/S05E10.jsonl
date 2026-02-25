@@ -11,21 +11,24 @@
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Ross", "line": "So what, we just sit?", "prev_speaker": "Joey", "next_speaker": "Joey"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "Ohh, no, no. We're not going to just sit. (Joey sits down and", "prev_speaker": "Ross", "next_speaker": "Chandler"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Chandler", "line": "(Answering the phone at work) Hello, Chandler Bing.", "prev_speaker": "Joey", "next_speaker": "Joey"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "(In a high pitched female voice)", "prev_speaker": "Chandler", "next_speaker": "Joey"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "But,", "prev_speaker": "Joey", "next_speaker": "Chandler"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "(In a high pitched female voice)", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Chandler", "line": "(Angrily) Alright, whoever this is, stop calling me! (Ross and", "prev_speaker": "Joey", "next_speaker": "Joey"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "But,", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Chandler", "line": "Leave me alone! For the love of", "prev_speaker": "Joey", "next_speaker": "Joey"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "And that's Wednesday. (He reclines in his chair.) Ohh.", "prev_speaker": "Chandler", "next_speaker": "Phoebe"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Phoebe", "line": "Hey you guys, guess what?", "prev_speaker": "Joey", "next_speaker": "Chandler"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Chandler", "line": "The British are coming?", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Phoebe", "line": "Ohh, you and your ways. (She shakes the bell at him and sits down.)", "prev_speaker": "Chandler", "next_speaker": "Phoebe"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Phoebe", "line": "(Excitedly) Yeah, I already have my bell and later on...I get my", "prev_speaker": "Phoebe", "next_speaker": "Chandler"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Phoebe", "line": "Ohh, you and your ways. (She shakes the bell at him and sits down.)", "prev_speaker": "Chandler", "next_speaker": "All"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "All", "line": "Ohh.", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Phoebe", "line": "(Excitedly) Yeah, I already have my bell and later on...I get my", "prev_speaker": "All", "next_speaker": "Chandler"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Chandler", "line": "Ohh.", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Phoebe", "line": "Yeah, yeah, I'm going to be out there spreading joy to the", "prev_speaker": "Chandler", "next_speaker": "I'm going to do the whole city.\nMonica"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "I'm going to do the whole city.\nMonica", "line": "You know, I knew a girl in high school who did that. She was", "prev_speaker": "Phoebe", "next_speaker": "Joey"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "So Pheebs, where are you doing all, your bell ringing?", "prev_speaker": "I'm going to do the whole city.\nMonica", "next_speaker": "Phoebe"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Phoebe", "line": "Yeah, yeah, I'm going to be out there spreading joy to the", "prev_speaker": "Chandler", "next_speaker": "Monica"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Monica", "line": "You know, I knew a girl in high school who did that. She was", "prev_speaker": "Phoebe", "next_speaker": "Joey"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "So Pheebs, where are you doing all, your bell ringing?", "prev_speaker": "Monica", "next_speaker": "Phoebe"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Phoebe", "line": "Ohh, they gave me a great spot. Right by", "prev_speaker": "Joey", "next_speaker": "Rachel"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Rachel", "line": "Oh my god. Ok you guys, there's Danny. Watch. Just watch this.", "prev_speaker": "Phoebe", "next_speaker": "All"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "All", "line": "Hey Danny.", "prev_speaker": "Rachel", "next_speaker": "Monica"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Rachel", "line": "Oh my god. Ok you guys, there's Danny. Watch. Just watch this.", "prev_speaker": "Phoebe", "next_speaker": "Danny"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Danny", "line": "Hey guys.", "prev_speaker": "Rachel", "next_speaker": "All"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "All", "line": "Hey Danny.", "prev_speaker": "Danny", "next_speaker": "Monica"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Monica", "line": "Danny? You know Rachel? She's nice. She's not bad to look", "prev_speaker": "All", "next_speaker": "Rachel"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Rachel", "line": "Thanks, Mon.", "prev_speaker": "Monica", "next_speaker": "Danny"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Danny", "line": "Well, of course.", "prev_speaker": "Rachel", "next_speaker": "Monica"}
@@ -38,9 +41,9 @@
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "How could I not get the part? The play was about a 29-year-old Italian", "prev_speaker": "Rachel", "next_speaker": "Estelle"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Estelle", "line": "Well, Telia Shire suddenly became available.", "prev_speaker": "Joey", "next_speaker": "Joey"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "She's a woman!", "prev_speaker": "Estelle", "next_speaker": "Estelle"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Estelle", "line": "What can I say?", "prev_speaker": "Joey", "next_speaker": "She nailed it.\n\n\n\n\nJoey"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "She nailed it.\n\n\n\n\nJoey", "line": "(Very discouraged) Okay, is there anything else?", "prev_speaker": "Estelle", "next_speaker": "Estelle"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Estelle", "line": "Well, you're just going to say no again but...gay porn.", "prev_speaker": "She nailed it.\n\n\n\n\nJoey", "next_speaker": "Phoebe"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Estelle", "line": "What can I say?", "prev_speaker": "Joey", "next_speaker": "Joey"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "(Very discouraged) Okay, is there anything else?", "prev_speaker": "Estelle", "next_speaker": "Estelle"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Estelle", "line": "Well, you're just going to say no again but...gay porn.", "prev_speaker": "Joey", "next_speaker": "Phoebe"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Phoebe", "line": "Happy Holidays. Feliz Navidad. Allo, and Merry Christmas. (A man put", "prev_speaker": "Estelle", "next_speaker": "Monica"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Monica", "line": "(Walking in from off screen.) Phoebe!", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Phoebe", "line": "Hey!", "prev_speaker": "Monica", "next_speaker": "Monica"}
@@ -50,17 +53,17 @@
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Phoebe", "line": "Oh, thanks!", "prev_speaker": "Monica", "next_speaker": "Monica"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Monica", "line": "Yeah!", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Phoebe", "line": "Wow!", "prev_speaker": "Monica", "next_speaker": "Phoebe"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Phoebe", "line": "Is that a new Swede jacket?", "prev_speaker": "Phoebe", "next_speaker": "It looks really expensive.\n\n\nMonica"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "It looks really expensive.\n\n\nMonica", "line": "Yeah. I guess. (She puts more money in the bucket.)", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Phoebe", "line": "Just get your nails done?", "prev_speaker": "It looks really expensive.\n\n\nMonica", "next_speaker": "Monica"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Phoebe", "line": "Is that a new Swede jacket?", "prev_speaker": "Phoebe", "next_speaker": "Monica"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Monica", "line": "Yeah. I guess. (She puts more money in the bucket.)", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Phoebe", "line": "Just get your nails done?", "prev_speaker": "Monica", "next_speaker": "Monica"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Monica", "line": "Yes Phoebe, but this is all I have. Okay? (She pours out the rest of her", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Phoebe", "line": "Okay! Thanks! Happy Holidays, here's your joy. (She waves her arm and", "prev_speaker": "Monica", "next_speaker": "Phoebe"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Phoebe", "line": "Thank you! And Happy Holidays.", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Phoebe", "line": "Wait, you can't take the money out.", "prev_speaker": "Phoebe", "next_speaker": "The Man"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "The Man", "line": "I'm making change. I need change for the bus.", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Phoebe", "line": "But, can't you leave the dollar?", "prev_speaker": "The Man", "next_speaker": "This money is for the poor.\n\n\nThe Man"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "This money is for the poor.\n\n\nThe Man", "line": "I'm poor! I gotta take the bus!", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Phoebe", "line": "Okay, Seasons Greetings and everything, but still…", "prev_speaker": "This money is for the poor.\n\n\nThe Man", "next_speaker": "The Man"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Phoebe", "line": "But, can't you leave the dollar?", "prev_speaker": "The Man", "next_speaker": "The Man"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "The Man", "line": "I'm poor! I gotta take the bus!", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Phoebe", "line": "Okay, Seasons Greetings and everything, but still…", "prev_speaker": "The Man", "next_speaker": "The Man"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "The Man", "line": "Bite me, blondie! (The man storms off.)", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Phoebe", "line": "Oh, I'm going to give him something else besides joy, just… (She", "prev_speaker": "The Man", "next_speaker": "Joey"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "That part was perfect for me! I can't believe I didn't get it!", "prev_speaker": "Phoebe", "next_speaker": "Ross"}
@@ -73,8 +76,9 @@
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "Really? You'd-you'd do that for me?!", "prev_speaker": "Ross", "next_speaker": "Ross"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Ross", "line": "Yeah!", "prev_speaker": "Joey", "next_speaker": "Joey"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "Thanks!", "prev_speaker": "Ross", "next_speaker": "Ross"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Ross", "line": "(grabbing a notepad and sitting down) All right, we'll start off slow.", "prev_speaker": "Joey", "next_speaker": "Ross"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Ross", "line": "And it can't be Joey.", "prev_speaker": "Ross", "next_speaker": "Joey"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Ross", "line": "(grabbing a notepad and sitting down) All right, we'll start off slow.", "prev_speaker": "Joey", "next_speaker": "Joey"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "Done!", "prev_speaker": "Ross", "next_speaker": "Ross"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Ross", "line": "And it can't be Joey.", "prev_speaker": "Joey", "next_speaker": "Joey"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "It's not.", "prev_speaker": "Ross", "next_speaker": "Ross"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Ross", "line": "Or Joseph.", "prev_speaker": "Joey", "next_speaker": "Joey"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "(disappointed) Oh.", "prev_speaker": "Ross", "next_speaker": "Monica"}
@@ -84,8 +88,9 @@
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Rachel", "line": "Well, you should be, this is all your fault! You meddled in our", "prev_speaker": "Monica", "next_speaker": "Monica"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Monica", "line": "You had no relationship!!", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Rachel", "line": "No, but I was doing my thing and everything was going according to the", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Monica", "line": "Oh God, stop with the plan! So what, so what you saw him with a girl?", "prev_speaker": "Rachel", "next_speaker": "Monica"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Monica", "line": "Come on, hurry!", "prev_speaker": "Monica", "next_speaker": "Joey"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Monica", "line": "Oh God, stop with the plan! So what, so what you saw him with a girl?", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Rachel", "line": "She was kinda stupid. You're right. All right, I'm just gonna go on the", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Monica", "line": "Come on, hurry!", "prev_speaker": "Rachel", "next_speaker": "Joey"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "Hey, how do you spell suspicious?", "prev_speaker": "Monica", "next_speaker": "Chandler"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Chandler", "line": "Why?", "prev_speaker": "Joey", "next_speaker": "Joey"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "Because I think this character is going to be suspicious about stuff.", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
@@ -93,9 +98,11 @@
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "You're driving me crazy with that!", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Chandler", "line": "Okay, I'll stop.", "prev_speaker": "Joey", "next_speaker": "Joey"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "Don't stop! Move the bowl further away! Ross could make that shot!", "prev_speaker": "Chandler", "next_speaker": "Joey"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "Well, you suck!", "prev_speaker": "Joey", "next_speaker": "Joey"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "Chandler, I can't be playing games, Ross is gonna be home soon.", "prev_speaker": "Joey", "next_speaker": "Joey"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "(jumping up) All right! But uh, listen, what do you say we crank it up a", "prev_speaker": "Joey", "next_speaker": "Chandler"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "Well, you suck!", "prev_speaker": "Joey", "next_speaker": "Chandler"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Chandler", "line": "You wanna play?", "prev_speaker": "Joey", "next_speaker": "Joey"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "Chandler, I can't be playing games, Ross is gonna be home soon.", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Chandler", "line": "Well, so, play for the next 30 minutes and then write until he gets", "prev_speaker": "Joey", "next_speaker": "Joey"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "(jumping up) All right! But uh, listen, what do you say we crank it up a", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Chandler", "line": "I'm intrigued.", "prev_speaker": "Joey", "next_speaker": "Joey"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "All right, all we need is a little lighter fluid.", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Chandler", "line": "Okay, but be careful okay, because I wanna get our security deposit", "prev_speaker": "Joey", "next_speaker": "Joey"}
@@ -105,8 +112,9 @@
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Phoebe", "line": "Thank you, Happy Holidays.", "prev_speaker": "Joey", "next_speaker": "Phoebe"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Phoebe", "line": "Now, that's trash. Young lady, you can't… (The lady ignores her and", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Phoebe", "line": "Hey!! (The bucket starts smoking.) The charity's on fire! Help! (Yet", "prev_speaker": "Phoebe", "next_speaker": "Ross"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Ross", "line": "All right. (Reading.) A room. A man enters, he looks suspicious. (Stops", "prev_speaker": "Phoebe", "next_speaker": "Chandler"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Chandler", "line": "(entering from his room carrying a fire extinguisher and wearing oven", "prev_speaker": "Ross", "next_speaker": "Ross"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Ross", "line": "All right. (Reading.) A room. A man enters, he looks suspicious. (Stops", "prev_speaker": "Phoebe", "next_speaker": "Joey"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "Yeah, that's the uh, game we were playing.", "prev_speaker": "Ross", "next_speaker": "Chandler"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Chandler", "line": "(entering from his room carrying a fire extinguisher and wearing oven", "prev_speaker": "Joey", "next_speaker": "Ross"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Ross", "line": "This is helping your career?! Huh? I thought you wanted to be an actor not", "prev_speaker": "Chandler", "next_speaker": "Joey"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "You're right, you're right, I'll get back to work.", "prev_speaker": "Ross", "next_speaker": "Ross"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Ross", "line": "(To Chandler) And shame on you! You should know better, Joey needs to", "prev_speaker": "Joey", "next_speaker": "Joey"}
@@ -142,9 +150,9 @@
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Phoebe", "line": "Yeah, I'm gonna go back to being Street Phoebe. Yeah! Oh but, y'know", "prev_speaker": "Monica", "next_speaker": "Rachel"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Rachel", "line": "(entering from her room) Hey!", "prev_speaker": "Phoebe", "next_speaker": "Monica"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Monica", "line": "Hey!", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Rachel", "line": "Hey, umm, can I ask you guys something?", "prev_speaker": "Monica", "next_speaker": "Monica and \nRoss"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Monica and \nRoss", "line": "Sure.", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Rachel", "line": "Uh, I don't have any brothers so I don't know, but uh, did you guys", "prev_speaker": "Monica and \nRoss", "next_speaker": "Ross"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Rachel", "line": "Hey, umm, can I ask you guys something?", "prev_speaker": "Monica", "next_speaker": "Monica and Ross"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Monica and Ross", "line": "Sure.", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Rachel", "line": "Uh, I don't have any brothers so I don't know, but uh, did you guys", "prev_speaker": "Monica and Ross", "next_speaker": "Ross"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Ross", "line": "Oh-oh, yeah.", "prev_speaker": "Rachel", "next_speaker": "Monica"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Monica", "line": "All the time. In fact, I was undefeated.", "prev_speaker": "Ross", "next_speaker": "Ross"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Ross", "line": "Uh, you weighted 200 pounds.", "prev_speaker": "Monica", "next_speaker": "Monica"}
@@ -174,8 +182,9 @@
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "Come on look guys, don't fight.", "prev_speaker": "Ross", "next_speaker": "Ross"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Ross", "line": "And the reason I'm doing this is because", "prev_speaker": "Joey", "next_speaker": "Chandler"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Chandler", "line": "Oh, so being a good friend means acting like a total jerk?", "prev_speaker": "Ross", "next_speaker": "Ross"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Ross", "line": "If it does?", "prev_speaker": "Chandler", "next_speaker": "Ross"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Ross", "line": "How about we settle this right now! (He rips up the tickets.) There! Now,", "prev_speaker": "Ross", "next_speaker": "Chandler"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Ross", "line": "If it does?", "prev_speaker": "Chandler", "next_speaker": "Joey"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "Hey-hey guys, hey! How about we settle this over a friendly game of", "prev_speaker": "Ross", "next_speaker": "Ross"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Ross", "line": "How about we settle this right now! (He rips up the tickets.) There! Now,", "prev_speaker": "Joey", "next_speaker": "Chandler"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Chandler", "line": "I paid for those tickets!", "prev_speaker": "Ross", "next_speaker": "Ross"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Ross", "line": "No you didn't. You said you would, but you never did!", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Chandler", "line": "Oh yeah! (Makes an unintelligible taunting sound.)", "prev_speaker": "Ross", "next_speaker": "Danny"}
@@ -188,8 +197,9 @@
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Danny", "line": "Oh, damn! I got it on my pants.", "prev_speaker": "Krista", "next_speaker": "Krista"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Krista", "line": "Here, I'll get it. (She grabs a napkin and tries to wipe it up. The", "prev_speaker": "Danny", "next_speaker": "Krista"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Krista", "line": "We'd better take these pants off upstairs or that stain's gonna set.", "prev_speaker": "Krista", "next_speaker": "Danny"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Danny", "line": "Yep. (To Rachel)", "prev_speaker": "Krista", "next_speaker": "Chandler"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Chandler", "line": "Okay, bye! (To the gang.) Oh my God!!", "prev_speaker": "Danny", "next_speaker": "Monica"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Danny", "line": "Yep. (To Rachel)", "prev_speaker": "Krista", "next_speaker": "Rachel"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Rachel", "line": "Oh, great!", "prev_speaker": "Danny", "next_speaker": "Chandler"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Chandler", "line": "Okay, bye! (To the gang.) Oh my God!!", "prev_speaker": "Rachel", "next_speaker": "Monica"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Monica", "line": "That was unbelievable!", "prev_speaker": "Chandler", "next_speaker": "Rachel"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Rachel", "line": "Okay, see? I told you!", "prev_speaker": "Monica", "next_speaker": "Joey"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "Yeah, wow, sorry Rach.", "prev_speaker": "Rachel", "next_speaker": "Chandler"}
@@ -210,8 +220,9 @@
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Danny", "line": "Oh great! That", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Rachel", "line": "Well, okay, look. I don't know, listen, I don't know what's going on", "prev_speaker": "Danny", "next_speaker": "Danny"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Danny", "line": "Do-do you, do you have brothers?", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Rachel", "line": "No, I have two sisters.", "prev_speaker": "Danny", "next_speaker": "Rachel"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Rachel", "line": "No-no, they're not very nice people.", "prev_speaker": "Rachel", "next_speaker": "Danny"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Rachel", "line": "No, I have two sisters.", "prev_speaker": "Danny", "next_speaker": "Danny"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Danny", "line": "Are you close with them?", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Rachel", "line": "No-no, they're not very nice people.", "prev_speaker": "Danny", "next_speaker": "Danny"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Danny", "line": "Okay, listen, I really like you. Okay? I think this can go somewhere. So", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Rachel", "line": "Well, uh, I-I don't know. See when-when you put it that way y'know it", "prev_speaker": "Danny", "next_speaker": "Krista"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Krista", "line": "(calling from the bathroom) Danny! Hurry up! The bath is getting cold!", "prev_speaker": "Rachel", "next_speaker": "Danny"}
@@ -232,14 +243,17 @@
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Ross", "line": "Hey man.", "prev_speaker": "Joey", "next_speaker": "Chandler"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Chandler", "line": "What is up?", "prev_speaker": "Ross", "next_speaker": "Ross"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Ross", "line": "About yesterday, I was really wrong. I am sorry.", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Chandler", "line": "No, it was me.", "prev_speaker": "Ross", "next_speaker": "I'm sorry. \nI\n over reacted.\n\n\nRoss"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "I'm sorry. \nI\n over reacted.\n\n\nRoss", "line": "Maybe it was both of us, but we had our best friend's interest…", "prev_speaker": "Chandler", "next_speaker": "Ross"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Ross", "line": "I don't know, I'm one sorry polentologist. (Stops reading.) All right", "prev_speaker": "I'm sorry. \nI\n over reacted.\n\n\nRoss", "next_speaker": "I'm sorry.\n\n\nChandler"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "I'm sorry.\n\n\nChandler", "line": "(To Ross)", "prev_speaker": "Ross", "next_speaker": "I'm sorry too.\n\n\nJoey"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "I'm sorry too.\n\n\nJoey", "line": "Oh no! No-no, keep reading!", "prev_speaker": "I'm sorry.\n\n\nChandler", "next_speaker": "Chandler"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Chandler", "line": "I am sorry, Ross.", "prev_speaker": "I'm sorry too.\n\n\nJoey", "next_speaker": "Joey"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "A handsome man enters. (Playing the part of the handsome man.) Hey! How's", "prev_speaker": "Chandler", "next_speaker": "Joey"}
-{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "No-no, this only took five minutes. I spent the rest of the day coming up", "prev_speaker": "Joey", "next_speaker": "Joey"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Chandler", "line": "No, it was me.", "prev_speaker": "Ross", "next_speaker": "Ross"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Ross", "line": "Maybe it was both of us, but we had our best friend's interest…", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Chandler", "line": "Could I", "prev_speaker": "Ross", "next_speaker": "Ross"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Ross", "line": "I don't know, I'm one sorry polentologist. (Stops reading.) All right", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Chandler", "line": "(To Ross)", "prev_speaker": "Ross", "next_speaker": "Joey"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "Oh no! No-no, keep reading!", "prev_speaker": "Chandler", "next_speaker": "Ross"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Ross", "line": "(reading from the script.) I am sorry, Chandler.", "prev_speaker": "Joey", "next_speaker": "Chandler"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Chandler", "line": "I am sorry, Ross.", "prev_speaker": "Ross", "next_speaker": "Joey"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "A handsome man enters. (Playing the part of the handsome man.) Hey! How's", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Chandler", "line": "This took you all day?!", "prev_speaker": "Joey", "next_speaker": "Joey"}
+{"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "No-no, this only took five minutes. I spent the rest of the day coming up", "prev_speaker": "Chandler", "next_speaker": "Joey"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Joey", "line": "(Reading the scene set up.) Okay, it's a typical New York City apartment.", "prev_speaker": "Joey", "next_speaker": "Monica"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Monica", "line": "Hi, how are you doing Kelly?", "prev_speaker": "Joey", "next_speaker": "Rachel"}
 {"season": 5, "episode": 10, "title": "The Inappropriate Sister", "speaker": "Rachel", "line": "I'm doing just fine! God, Tiffany, you smell so great!", "prev_speaker": "Monica", "next_speaker": "Monica"}

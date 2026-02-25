@@ -9,8 +9,9 @@
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Rachel", "line": "So did they call you to tell you your name's gonna be in this?", "prev_speaker": "Monica", "next_speaker": "Joey"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "No. They really like me over there. They want to do a big profile on me,", "prev_speaker": "Rachel", "next_speaker": "Ross"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Ross", "line": "Why'd you say no?", "prev_speaker": "Joey", "next_speaker": "Joey"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Remember what happened the last time I did an interview for them? I said I", "prev_speaker": "Ross", "next_speaker": "Rachel"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Rachel", "line": "Oh, come on Joey! You will totally keep it in check this time, and plus", "prev_speaker": "Joey", "next_speaker": "Chandler"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Remember what happened the last time I did an interview for them? I said I", "prev_speaker": "Ross", "next_speaker": "Chandler"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Chandler", "line": "If", "prev_speaker": "Joey", "next_speaker": "Rachel"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Rachel", "line": "Oh, come on Joey! You will totally keep it in check this time, and plus", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Chandler", "line": "Is that gal pal spelled L-O-S-E-R?", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Rachel", "line": "Okay, don't listen to him. Please?", "prev_speaker": "Chandler", "next_speaker": "Joey"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Fine! All right, I'll do it. But hey! You guys have to be at the next", "prev_speaker": "Rachel", "next_speaker": "Ross"}
@@ -21,20 +22,22 @@
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Oh, not at all. Happy to do it.", "prev_speaker": "The Interviewer", "next_speaker": "Monica"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Monica", "line": "(To Chandler) You think we're being obvious?", "prev_speaker": "Joey", "next_speaker": "Chandler"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Chandler", "line": "No, we're just four people with neck problems. You talk like", "prev_speaker": "Monica", "next_speaker": "The Interviewer"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "The Interviewer", "line": "(To Joey)", "prev_speaker": "Chandler", "next_speaker": "Gunther"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Gunther", "line": "Can I get you anything?", "prev_speaker": "The Interviewer", "next_speaker": "The Interviewer"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "The Interviewer", "line": "(To Joey)", "prev_speaker": "Chandler", "next_speaker": "Joey"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "(laughs) Actually, I didn't know the magazine was paying for it.", "prev_speaker": "The Interviewer", "next_speaker": "Gunther"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Gunther", "line": "Can I get you anything?", "prev_speaker": "Joey", "next_speaker": "The Interviewer"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "The Interviewer", "line": "Umm, I'll have a cup of coffee.", "prev_speaker": "Gunther", "next_speaker": "Joey"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "And I'll have all the muffins.", "prev_speaker": "The Interviewer", "next_speaker": "Phoebe"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Phoebe", "line": "(entering) Hey!", "prev_speaker": "Joey", "next_speaker": "Ross"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Ross", "line": "Shhh!", "prev_speaker": "Phoebe", "next_speaker": "We're not talking.\n\n\nPhoebe"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "We're not talking.\n\n\nPhoebe", "line": "Oh. Finally! Oh. (Sits back in relief.)", "prev_speaker": "Ross", "next_speaker": "The Interviewer"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "The Interviewer", "line": "So, according to your bio, you've done quite a bit of work", "prev_speaker": "We're not talking.\n\n\nPhoebe", "next_speaker": "Joey"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Ross", "line": "Shhh!", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Phoebe", "line": "Oh. Finally! Oh. (Sits back in relief.)", "prev_speaker": "Ross", "next_speaker": "The Interviewer"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "The Interviewer", "line": "So, according to your bio, you've done quite a bit of work", "prev_speaker": "Phoebe", "next_speaker": "Joey"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "(He goes into a song and dance number)", "prev_speaker": "The Interviewer", "next_speaker": "Host"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Host", "line": "Folks, has this ever happened to you. You go to the refrigerator to get a", "prev_speaker": "Joey", "next_speaker": "Joey"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Oh, you said it Mike. (Rips open the carton and spills milk on the", "prev_speaker": "Host", "next_speaker": "Mike"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Mike", "line": "And there is Kevin.", "prev_speaker": "Joey", "next_speaker": "Mike"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Mike", "line": "This is the first time he's ever used this product, he's never used this", "prev_speaker": "Mike", "next_speaker": "Lauren"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Lauren", "line": "So this is it? Victor?", "prev_speaker": "Mike", "next_speaker": "Joey"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Mike", "line": "This is the first time he's ever used this product, he's never used this", "prev_speaker": "Mike", "next_speaker": "Joey"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "(finishing installing the Milk Master 2000) Wow, it is easy. (Starts", "prev_speaker": "Mike", "next_speaker": "Lauren"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Lauren", "line": "So this is it? Victor?", "prev_speaker": "Joey", "next_speaker": "Joey"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Yeah, I guess it is. And so… I'm gonna get on this", "prev_speaker": "Lauren", "next_speaker": "Joey"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Shh, OK, here I come, here I come. See I'm comin' to fix the copier, I", "prev_speaker": "Joey", "next_speaker": "Chandler"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Chandler", "line": "Nice work my friend.", "prev_speaker": "Joey", "next_speaker": "Joey"}
@@ -102,15 +105,16 @@
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "(pulls out a fork) All right, what are we havin'? (Starts digging", "prev_speaker": "Rachel", "next_speaker": "Joey"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Uhh, I don't believe in these crazy diets y'know, just", "prev_speaker": "Joey", "next_speaker": "Gunther"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Gunther", "line": "Your muffins. (Sets down a huge plate of muffins in front of", "prev_speaker": "Joey", "next_speaker": "Joey"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "I'll take those to go. (To the interviewer)", "prev_speaker": "Gunther", "next_speaker": "For the kids.\n\n\nThe Interviewer"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "For the kids.\n\n\nThe Interviewer", "line": "Oh, I know what I wanted to ask you. You were on the show years", "prev_speaker": "Joey", "next_speaker": "Joey"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "It was so stupid, I said some stuff in an interview that I shouldn't", "prev_speaker": "For the kids.\n\n\nThe Interviewer", "next_speaker": "The Interviewer"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "I'll take those to go. (To the interviewer)", "prev_speaker": "Gunther", "next_speaker": "The Interviewer"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "The Interviewer", "line": "Oh, I know what I wanted to ask you. You were on the show years", "prev_speaker": "Joey", "next_speaker": "Joey"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "It was so stupid, I said some stuff in an interview that I shouldn't", "prev_speaker": "The Interviewer", "next_speaker": "The Interviewer"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "The Interviewer", "line": "Understood. So, what'd you say back then?", "prev_speaker": "Joey", "next_speaker": "Joey"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Well, I said that I… (The gang jumps up and interrupts him.)", "prev_speaker": "The Interviewer", "next_speaker": "Joey"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "You guys, this is Shelley, she's interviewing me for", "prev_speaker": "Joey", "next_speaker": "Rachel"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Rachel", "line": "(interrupting him) Hi! I'm gal pal Rachel Green, and if you want", "prev_speaker": "Joey", "next_speaker": "Ross"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Ross", "line": "(leaning into the recorder as well)", "prev_speaker": "Rachel", "next_speaker": "Joey"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Okay.", "prev_speaker": "Ross", "next_speaker": "Monica"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Ross", "line": "(leaning into the recorder as well)", "prev_speaker": "Rachel", "next_speaker": "The Interviewer"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "The Interviewer", "line": "Umm, I'm gonna just go get this warmed up. (She takes her", "prev_speaker": "Ross", "next_speaker": "Joey"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Okay.", "prev_speaker": "The Interviewer", "next_speaker": "Monica"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Monica", "line": "Joey! You're doing great!", "prev_speaker": "Joey", "next_speaker": "Ross"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Ross", "line": "Yeah, so far nothing stupid.", "prev_speaker": "Monica", "next_speaker": "Chandler"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Chandler", "line": "Mento?", "prev_speaker": "Ross", "next_speaker": "Joey"}
@@ -121,9 +125,9 @@
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Phoebe", "line": "Umm, I…I just think you don't expect someone so hot to be so", "prev_speaker": "Rachel", "next_speaker": "The Interviewer"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "The Interviewer", "line": "Oh! I like that. What's your name?", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Phoebe", "line": "Umm, Phoebe Buffay.", "prev_speaker": "The Interviewer", "next_speaker": "The Interviewer"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "The Interviewer", "line": "How do you spell that?", "prev_speaker": "Phoebe", "next_speaker": "So we can get it right.\n\n\nPhoebe"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "So we can get it right.\n\n\nPhoebe", "line": "Oh okay, it's P as in Phoebe, H as in hoebe, O as in oebe, E as in", "prev_speaker": "The Interviewer", "next_speaker": "The Interviewer"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "The Interviewer", "line": "Great! Well, it was nice meeting all of you.", "prev_speaker": "So we can get it right.\n\n\nPhoebe", "next_speaker": "Ross"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "The Interviewer", "line": "How do you spell that?", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Phoebe", "line": "Oh okay, it's P as in Phoebe, H as in hoebe, O as in oebe, E as in", "prev_speaker": "The Interviewer", "next_speaker": "The Interviewer"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "The Interviewer", "line": "Great! Well, it was nice meeting all of you.", "prev_speaker": "Phoebe", "next_speaker": "Ross"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Ross", "line": "Yeah, you too.", "prev_speaker": "The Interviewer", "next_speaker": "Rachel"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Rachel", "line": "You too!", "prev_speaker": "Ross", "next_speaker": "Chandler"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Chandler", "line": "Thanks.", "prev_speaker": "Rachel", "next_speaker": "Monica"}
@@ -136,9 +140,9 @@
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Wow, is this friendship? I think so. Check it out, we're bracelet buddies.", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Chandler", "line": "That's what they'll call us.", "prev_speaker": "Joey", "next_speaker": "Rachel"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Rachel", "line": "Oh, Joey! Sorry!", "prev_speaker": "Chandler", "next_speaker": "Joey"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "No that's all right.", "prev_speaker": "Rachel", "next_speaker": "Don't worry about it.\n\n\nRachel"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Don't worry about it.\n\n\nRachel", "line": "Oh but look! That's gonna leave a stain!", "prev_speaker": "Joey", "next_speaker": "Joey"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Rach! Hey! It's fine! You're at Joey's!", "prev_speaker": "Don't worry about it.\n\n\nRachel", "next_speaker": "Rachel"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "No that's all right.", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Rachel", "line": "Oh but look! That's gonna leave a stain!", "prev_speaker": "Joey", "next_speaker": "Joey"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Rach! Hey! It's fine! You're at Joey's!", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Rachel", "line": "Really?", "prev_speaker": "Joey", "next_speaker": "Joey"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Yeah! Look! (He throws some of his spaghetti on the floor.)", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Rachel", "line": "I've never lived like this before.", "prev_speaker": "Joey", "next_speaker": "Joey"}
@@ -155,20 +159,22 @@
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Judge rules, Nutter-Butter.", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Phoebe", "line": "Ohh, tough call.", "prev_speaker": "Joey", "next_speaker": "Joey"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Yeah.", "prev_speaker": "Phoebe", "next_speaker": "Joey"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "I'd seen this thing on", "prev_speaker": "Joey", "next_speaker": "The Discovery Channel\n...\nRoss"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "The Discovery Channel\n...\nRoss", "line": "Wait a minute! I saw that! On", "prev_speaker": "Joey", "next_speaker": "Phoebe and \nRachel"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Phoebe and \nRachel", "line": "Ewwww!!", "prev_speaker": "The Discovery Channel\n...\nRoss", "next_speaker": "Monica"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Monica", "line": "You can't say that!! You-you don't know!! I mean I thought", "prev_speaker": "Phoebe and \nRachel", "next_speaker": "Rachel"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "I'd seen this thing on", "prev_speaker": "Joey", "next_speaker": "Ross"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Ross", "line": "Wait a minute! I saw that! On", "prev_speaker": "Joey", "next_speaker": "Phoebe and Rachel"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Phoebe and Rachel", "line": "Ewwww!!", "prev_speaker": "Ross", "next_speaker": "Monica"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Monica", "line": "You can't say that!! You-you don't know!! I mean I thought", "prev_speaker": "Phoebe and Rachel", "next_speaker": "Rachel"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Rachel", "line": "(turning to look at Joey) Ewwww!!", "prev_speaker": "Monica", "next_speaker": "Joey"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "That's right I stepped up! She's my friend and she needed", "prev_speaker": "Rachel", "next_speaker": "Joey"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Umm, no. No best friend, no.", "prev_speaker": "Joey", "next_speaker": "Joey"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Really? Me? Wow! I don't even know any huge gay people!", "prev_speaker": "Joey", "next_speaker": "Chandler"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Umm, no. No best friend, no.", "prev_speaker": "Joey", "next_speaker": "The Interviewer"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "The Interviewer", "line": "So umm, now back to the show. How does it feel to have a huge", "prev_speaker": "Joey", "next_speaker": "Joey"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Really? Me? Wow! I don't even know any huge gay people!", "prev_speaker": "The Interviewer", "next_speaker": "Chandler"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Chandler", "line": "It hurts me. It physically hurts me.", "prev_speaker": "Joey", "next_speaker": "The Interviewer"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "The Interviewer", "line": "Now, off the record, you're not…", "prev_speaker": "Chandler", "next_speaker": "Joey"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "What? Are you referring to my man's bag? At first, I thought it just", "prev_speaker": "The Interviewer", "next_speaker": "Ross"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Ross", "line": "Your make-up!", "prev_speaker": "Joey", "next_speaker": "Ross"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Ross", "line": "Okay.", "prev_speaker": "Ross", "next_speaker": "Ross"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Ross", "line": "I would say that.", "prev_speaker": "Ross", "next_speaker": "Joey"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Ross", "line": "Okay.", "prev_speaker": "Ross", "next_speaker": "Joey"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "I think face to face.", "prev_speaker": "Ross", "next_speaker": "Ross"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Ross", "line": "I would say that.", "prev_speaker": "Joey", "next_speaker": "Joey"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Face to face, yeah!", "prev_speaker": "Ross", "next_speaker": "Ross"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Ross", "line": "Okay, here I go.", "prev_speaker": "Joey", "next_speaker": "Joey"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "All right.", "prev_speaker": "Ross", "next_speaker": "Joey"}
@@ -180,9 +186,9 @@
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Check it out. (He turns around, pulls down his pants, and shows Phoebe", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Phoebe", "line": "Wow! Nice! Manly and also kind of a slut.", "prev_speaker": "Joey", "next_speaker": "Chandler"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Chandler", "line": "You're turning into a woman.", "prev_speaker": "Phoebe", "next_speaker": "Joey"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "No I'm not. Why would you say that?", "prev_speaker": "Chandler", "next_speaker": "That's just mean.\n\n\n\n\nChandler"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "That's just mean.\n\n\n\n\nChandler", "line": "Now I've upset you? What did I say?", "prev_speaker": "Joey", "next_speaker": "Joey"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "It's not what you said. It's the way you said it… Oh My", "prev_speaker": "That's just mean.\n\n\n\n\nChandler", "next_speaker": "Joey"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "No I'm not. Why would you say that?", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Chandler", "line": "Now I've upset you? What did I say?", "prev_speaker": "Joey", "next_speaker": "Joey"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "It's not what you said. It's the way you said it… Oh My", "prev_speaker": "Chandler", "next_speaker": "Joey"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Great nap.", "prev_speaker": "Joey", "next_speaker": "Ross"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Ross", "line": "It really was.", "prev_speaker": "Joey", "next_speaker": "Joey"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Uh me? Gay? No! No. No, but I have a number of close friends who are.", "prev_speaker": "Ross", "next_speaker": "The Interviewer"}
@@ -193,9 +199,9 @@
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Hey! How you doin'?", "prev_speaker": "Joey", "next_speaker": "Woman"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Woman", "line": "(to her friend) He has the most amazing Porsche under there!", "prev_speaker": "Joey", "next_speaker": "Joey"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "I'd love to show ya, but I just tucked her in. She's sleeping.", "prev_speaker": "Woman", "next_speaker": "Woman"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Woman", "line": "Hi, is Rachel here?", "prev_speaker": "Joey", "next_speaker": "I'm her sister.\n\n\nRachel"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "I'm her sister.\n\n\nRachel", "line": "Oh my God, Jill!", "prev_speaker": "Woman", "next_speaker": "Jill"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Jill", "line": "Oh my God, Rachel!", "prev_speaker": "I'm her sister.\n\n\nRachel", "next_speaker": "Chandler"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Woman", "line": "Hi, is Rachel here?", "prev_speaker": "Joey", "next_speaker": "Rachel"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Rachel", "line": "Oh my God, Jill!", "prev_speaker": "Woman", "next_speaker": "Jill"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Jill", "line": "Oh my God, Rachel!", "prev_speaker": "Rachel", "next_speaker": "Chandler"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Chandler", "line": "Oh my God, introduce us!", "prev_speaker": "Jill", "next_speaker": "Rachel"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Rachel", "line": "This is Chandler. (Points at him.)", "prev_speaker": "Chandler", "next_speaker": "Jill"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Jill", "line": "Hi!", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
@@ -211,18 +217,21 @@
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Janine", "line": "I'm okay.", "prev_speaker": "Joey", "next_speaker": "Joey"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "What?!?! Oh dear God!", "prev_speaker": "Janine", "next_speaker": "Joey"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Not much to tell there I'm really shy.", "prev_speaker": "Joey", "next_speaker": "The Interviewer"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "The Interviewer", "line": "So, that's it. I guess that's all I need.", "prev_speaker": "Joey", "next_speaker": "The Interviewer"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "The Interviewer", "line": "Bye.", "prev_speaker": "The Interviewer", "next_speaker": "Joey"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "The Interviewer", "line": "So, that's it. I guess that's all I need.", "prev_speaker": "Joey", "next_speaker": "Joey"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Oh great! Great! Thank you. (They shake hands.)", "prev_speaker": "The Interviewer", "next_speaker": "The Interviewer"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "The Interviewer", "line": "Bye.", "prev_speaker": "Joey", "next_speaker": "Joey"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Bye-bye. (The interviewer leaves and he sits down with the rest of the", "prev_speaker": "The Interviewer", "next_speaker": "Rachel"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Rachel", "line": "Yeah!", "prev_speaker": "Joey", "next_speaker": "Ross"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Ross", "line": "Amazing! Amazing!", "prev_speaker": "Rachel", "next_speaker": "The Interviewer"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "The Interviewer", "line": "(returning) Oh wait! I almost forgot. We have to ask everybody", "prev_speaker": "Ross", "next_speaker": "Joey"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Oh, I don't watch soap operas. Excuse me, I have a life, y'know?", "prev_speaker": "The Interviewer", "next_speaker": "The Interviewer"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "The Interviewer", "line": "Thank you.", "prev_speaker": "Joey", "next_speaker": "Rachel"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Rachel", "line": "Wow! I can't believe they didn't put it in the part where you", "prev_speaker": "The Interviewer", "next_speaker": "Joey"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Yeah, I called the lady about that. I told her I was just joking.", "prev_speaker": "Rachel", "next_speaker": "She was\npretty nice about that.\n\n\nMonica"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "She was\npretty nice about that.\n\n\nMonica", "line": "You slept with her didn't you?", "prev_speaker": "Joey", "next_speaker": "Joey"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Little bit, yeah.", "prev_speaker": "She was\npretty nice about that.\n\n\nMonica", "next_speaker": "Ross"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Ross", "line": "Wow!", "prev_speaker": "Joey", "next_speaker": "Ross"}
-{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Ross", "line": "Did you just wink at me?", "prev_speaker": "Ross", "next_speaker": "Joey"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "The Interviewer", "line": "Thank you.", "prev_speaker": "Joey", "next_speaker": "Joey"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Oh, good to know. (The interviewer leaves.) So close!", "prev_speaker": "The Interviewer", "next_speaker": "Rachel"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Rachel", "line": "Wow! I can't believe they didn't put it in the part where you", "prev_speaker": "Joey", "next_speaker": "Joey"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Yeah, I called the lady about that. I told her I was just joking.", "prev_speaker": "Rachel", "next_speaker": "Monica"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Monica", "line": "You slept with her didn't you?", "prev_speaker": "Joey", "next_speaker": "Joey"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Little bit, yeah.", "prev_speaker": "Monica", "next_speaker": "Ross"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Ross", "line": "Wow!", "prev_speaker": "Joey", "next_speaker": "Joey"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Oh yeah, that's just a little something for my huge gay fan base.", "prev_speaker": "Ross", "next_speaker": "Ross"}
+{"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Ross", "line": "Did you just wink at me?", "prev_speaker": "Joey", "next_speaker": "Joey"}
 {"season": 8, "episode": 19, "title": "Joey's Interview", "speaker": "Joey", "line": "Hey, you're the one that loves the picture.", "prev_speaker": "Ross", "next_speaker": null}
