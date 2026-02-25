@@ -515,10 +515,6 @@ def scrape_all(
             continue
 
         utterances = parse_transcript(html)
-        utterances = add_context(utterances)
-
-        # clean + filter FIRST
-        utterances = parse_transcript(html)
 
         # 1) clean + filter first
         cleaned_utterances = []
