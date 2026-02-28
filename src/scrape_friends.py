@@ -171,7 +171,7 @@ def get_episode_html(url: str, raw_path: Path, force: bool, retries: int = 2) ->
 # ── Step 2B: Episode transcript parsing (HTML -> utterances) ─────────────────
 def normalize_speaker(name: str) -> str:
     """Clean up and normalize a speaker name."""
-    name = name.strip()
+    name = re.sub(r"\s+", " ", name).strip()
     upper = name.upper()
     if upper in CAST_ALIASES:
         return CAST_ALIASES[upper]
@@ -182,7 +182,6 @@ def should_skip_speaker(name: str) -> bool:
     """Return True if this 'speaker' is actually metadata."""
     upper = name.upper()
     return any(kw in upper for kw in SKIP_SPEAKERS)
-
 
 def parse_bold(soup: BeautifulSoup) -> list[dict]:
     """
@@ -197,18 +196,32 @@ def parse_bold(soup: BeautifulSoup) -> list[dict]:
     utterances = []
 
     # First, try the original <p>-based approach (works for most episodes)
+def parse_bold(soup: BeautifulSoup) -> list[dict]:
+    utterances = []
+    last_speaker = None
+
     for p in soup.find_all("p"):
         bold = p.find("b") or p.find("strong")
         if not bold:
+            text = p.get_text(" ", strip=True).strip()
+            if last_speaker and text:
+                # optional: ignore obvious scene markers
+                # (you already remove [...] later, so this is just extra safety)
+                if re.match(r"^\[.*\]$", text):
+                    continue
+
+                utterances.append({"speaker": last_speaker, "line": text})
             continue
+
+        # Case B: normal "Speaker:" line
         speaker_text = bold.get_text(strip=True)
 
-        # Try format 1a: colon inside bold — <b>Speaker:</b>
+        # <b>Speaker:</b>
         m = re.match(r"^(.+?):\s*$", speaker_text)
         if m:
             speaker = m.group(1).strip()
         else:
-            # Try format 1b: colon outside bold — <b>Speaker</b>: text
+            # <b>Speaker</b>: text
             next_sib = bold.next_sibling
             if next_sib and isinstance(next_sib, str) and next_sib.lstrip().startswith(":"):
                 speaker = speaker_text.strip()
@@ -216,11 +229,16 @@ def parse_bold(soup: BeautifulSoup) -> list[dict]:
                 continue
 
         if should_skip_speaker(speaker):
+            last_speaker = None
             continue
+
         speaker = normalize_speaker(speaker)
+        last_speaker = speaker
+
         bold.decompose()
-        line = p.get_text(strip=True).strip()
+        line = p.get_text(" ", strip=True).strip()
         line = re.sub(r"^:\s*", "", line)
+
         if line:
             utterances.append({"speaker": speaker, "line": line})
 
@@ -324,19 +342,20 @@ def parse_plain(text: str) -> list[dict]:
     text = re.sub(
         r"""  +("""
         r"""[A-Z][A-Za-z']+"""
-        r"""(?:[\s\-]+(?:and\s+)?[A-Za-z'.]+)*?"""
+        r"""(?:[\s\-]+(?:and\s+)?[A-Za-z']+)*?"""
         r"""\s*(?:\([^)]*\)\s*)?"""
         r""":)""",
         r"\n\1",
         text,
     )
 
+    
     # Now parse with start-of-line anchor
     pattern = re.compile(
-        r"^([A-Z][A-Za-z']+(?:[\s\-]+(?:and\s+)?[A-Za-z'.]+)*?)"  # name(s)
-        r"(?:\s*\([^)]*\))?"                                        # optional (stage dir)
-        r":\s*(.+)",                                                 # colon + line
-        re.MULTILINE,
+    r"^([A-Z][A-Za-z']+(?:[\s\-]+(?:and\s+)?[A-Za-z']+)*?)"
+    r"(?:\s*\([^)]*\))?"
+    r":\s*(.+)",
+    re.MULTILINE,
     )
     utterances = []
     for m in pattern.finditer(text):
@@ -377,6 +396,19 @@ def parse_transcript(html: str) -> list[dict]:
     # Pick the parser that found the most lines
     best = max(results, key=lambda k: len(results[k]))
     return results[best]
+
+def clean_line(text: str) -> str:
+    """
+    Clean an utterance line:
+      - remove newlines / collapse whitespace
+      - strip
+    """
+    if not text:
+        return ""
+
+    text = text.replace("\n", " ").replace("\r", " ").replace("\t", " ")
+
+    return text
 
 
 # ── Step 3: Add prev/next speaker context ────────────────────────────────────
@@ -483,10 +515,20 @@ def scrape_all(
             continue
 
         utterances = parse_transcript(html)
-        utterances = add_context(utterances)
 
-        rows = []
+        # 1) clean + filter first
+        cleaned_utterances = []
         for u in utterances:
+            line = clean_line(u["line"])
+            if line:
+                cleaned_utterances.append({"speaker": u["speaker"], "line": line})
+
+        # 2) add context based on cleaned sequence
+        cleaned_utterances = add_context(cleaned_utterances)
+
+        # 3) build rows from cleaned_utterances (NOT from utterances)
+        rows = []
+        for u in cleaned_utterances:
             rows.append({
                 "season": season,
                 "episode": episode,

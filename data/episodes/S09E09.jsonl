@@ -135,16 +135,17 @@
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Rachel", "line": "That's my bubby!", "prev_speaker": "Bill", "next_speaker": "Kevin"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Kevin", "line": "So, we're on our way to a couple of parties.� Um. . . maybe we can get", "prev_speaker": "Rachel", "next_speaker": "Phoebe"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Phoebe", "line": "Yeah. . . I'm sorry.� We weren't really looking for anything to happen", "prev_speaker": "Kevin", "next_speaker": "Kevin"}
-{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Kevin", "line": "All right.", "prev_speaker": "Phoebe", "next_speaker": "It's no big deal.\n\n\n\n\nBILL"}
-{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "It's no big deal.\n\n\n\n\nBILL", "line": "So, she has a boyfriend. What is your situation?", "prev_speaker": "Kevin", "next_speaker": "Rachel"}
-{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Rachel", "line": "Oh, well, it's complicated. I don't actually have a boyfriend.� But", "prev_speaker": "It's no big deal.\n\n\n\n\nBILL", "next_speaker": "Bill"}
+{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Kevin", "line": "All right.", "prev_speaker": "Phoebe", "next_speaker": "Bill"}
+{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Bill", "line": "So, she has a boyfriend. What is your situation?", "prev_speaker": "Kevin", "next_speaker": "Rachel"}
+{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Rachel", "line": "Oh, well, it's complicated. I don't actually have a boyfriend.� But", "prev_speaker": "Bill", "next_speaker": "Bill"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Bill", "line": "Then, can I have your number?", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Rachel", "line": "(pause) I'm sorry, no.", "prev_speaker": "Bill", "next_speaker": "Bill"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Bill", "line": "Okay. (They start to walk away.)", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Rachel", "line": "Oh sure.� (She pulls a business card from her purse and writes on it.)", "prev_speaker": "Bill", "next_speaker": "Phoebe"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Phoebe", "line": "(Reading the card.) Oh my God, you're giving your real number.", "prev_speaker": "Rachel", "next_speaker": "Bill"}
-{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Bill", "line": "Okay, thanks.", "prev_speaker": "Phoebe", "next_speaker": "Bill"}
-{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Bill", "line": "Bye", "prev_speaker": "Bill", "next_speaker": "Phoebe"}
+{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Bill", "line": "Okay, thanks.", "prev_speaker": "Phoebe", "next_speaker": "Rachel"}
+{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Rachel", "line": "Great.", "prev_speaker": "Bill", "next_speaker": "Bill"}
+{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Bill", "line": "Bye", "prev_speaker": "Rachel", "next_speaker": "Phoebe"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Phoebe", "line": "Bye. (The guys leave.) Wow. So, that's great. You, Bill, Ross, and Emma", "prev_speaker": "Bill", "next_speaker": "Rachel"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Rachel", "line": "I don't know.� He was cute, and he liked me.� It was an impulse.", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Phoebe", "line": "What about Ross?� What about your moment?� Don't you want to talk to", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
@@ -162,9 +163,10 @@
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Rachel", "line": "Well, the point is, maybe I should just stop waiting around for moments", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Phoebe", "line": "Really?� You're moving on from Ross?", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Rachel", "line": "I don't know.� Do I have to decide right now?", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
-{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Phoebe", "line": "Well, you kind of just did.� That guy is going to call you tonight.�", "prev_speaker": "Rachel", "next_speaker": "He's gone.\nPHOEBE"}
-{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "He's gone.\nPHOEBE", "line": "(imitating Rachel) \"Oh, I have to get my number back.� Oh my God.�", "prev_speaker": "Phoebe", "next_speaker": "Mike"}
-{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Mike", "line": "(releases a whoosh of air) Ya know, I'm going to take off.", "prev_speaker": "He's gone.\nPHOEBE", "next_speaker": "Ross"}
+{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Phoebe", "line": "Well, you kind of just did.� That guy is going to call you tonight.�", "prev_speaker": "Rachel", "next_speaker": "Rachel"}
+{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Rachel", "line": "Oh God, Ross.� Ross is going to pick up the phone.� Oh, I have to get", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
+{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Phoebe", "line": "(imitating Rachel) \"Oh, I have to get my number back.� Oh my God.�", "prev_speaker": "Rachel", "next_speaker": "Mike"}
+{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Mike", "line": "(releases a whoosh of air) Ya know, I'm going to take off.", "prev_speaker": "Phoebe", "next_speaker": "Ross"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Ross", "line": "So soon?", "prev_speaker": "Mike", "next_speaker": "Mike"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Mike", "line": "Well, yeah.", "prev_speaker": "Ross", "next_speaker": "Ross"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Ross", "line": "Okay.� Well, thanks, ah, thanks for the beer.", "prev_speaker": "Mike", "next_speaker": "Mike"}
@@ -178,9 +180,9 @@
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Mike", "line": "Wha . . .?� Go back?� To the \"land where time stands still\"?", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Phoebe", "line": "I'm so sorry honey, but, okay, Rachel gave this guy her number and,", "prev_speaker": "Mike", "next_speaker": "Mike"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Mike", "line": "I can't do that!", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
-{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Phoebe", "line": "(to Rachel)", "prev_speaker": "Mike", "next_speaker": "He says he can't do that.\n\n\nRACHEL"}
-{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "He says he can't do that.\n\n\nRACHEL", "line": "Oh give me , , ,� (Phoebe gives Rachel the phone.)� Hi, Mike?� Hi.�", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
-{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Phoebe", "line": "All right. (She takes the phone from Rachel.)� Hello?� Hi.� I'm sorry", "prev_speaker": "He says he can't do that.\n\n\nRACHEL", "next_speaker": "Mike"}
+{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Phoebe", "line": "(to Rachel)", "prev_speaker": "Mike", "next_speaker": "Rachel"}
+{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Rachel", "line": "Oh give me , , ,� (Phoebe gives Rachel the phone.)� Hi, Mike?� Hi.�", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
+{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Phoebe", "line": "All right. (She takes the phone from Rachel.)� Hello?� Hi.� I'm sorry", "prev_speaker": "Rachel", "next_speaker": "Mike"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Mike", "line": "All right.� I'll do it.� (Phoebe gives the thumbs-up sign to Rachel.)�", "prev_speaker": "Phoebe", "next_speaker": "Phoebe"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Phoebe", "line": "(knowingly chuckles) Oh, Mike.� Bye.", "prev_speaker": "Mike", "next_speaker": "Mike"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Mike", "line": "Hey buddy.", "prev_speaker": "Phoebe", "next_speaker": "Ross"}
@@ -206,9 +208,9 @@
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Joey", "line": "(sniffs his shirt.)� Oh yeah.� I rubbed a magazine on myself earlier.", "prev_speaker": "Monica", "next_speaker": "Chandler"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Chandler", "line": "There's nobody here Joe.", "prev_speaker": "Joey", "next_speaker": "Joey"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Joey", "line": "I guess not.", "prev_speaker": "Chandler", "next_speaker": "Monica"}
-{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Monica", "line": "I can't believe you thought I was cheating.� (pointing at Joey)", "prev_speaker": "Joey", "next_speaker": "You \n  own me an apology.\n\n\nJOEY"}
-{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "You \n  own me an apology.\n\n\nJOEY", "line": "Yeah, right Monica.� I'm so sorry.", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Monica", "line": "(suddenly starts issuing him out) Ah, it's an honest mistake.� It could", "prev_speaker": "You \n  own me an apology.\n\n\nJOEY", "next_speaker": "Joey"}
+{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Monica", "line": "I can't believe you thought I was cheating.� (pointing at Joey)", "prev_speaker": "Joey", "next_speaker": "Joey"}
+{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Joey", "line": "Yeah, right Monica.� I'm so sorry.", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Monica", "line": "(suddenly starts issuing him out) Ah, it's an honest mistake.� It could", "prev_speaker": "Joey", "next_speaker": "Joey"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Joey", "line": "(spots the suitcase just inside the door where Chandler left it) Whoa,", "prev_speaker": "Monica", "next_speaker": "Chandler"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Chandler", "line": "(thinks, then turns to Monica) I climb down the fire escape and you", "prev_speaker": "Joey", "next_speaker": "Mike"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Mike", "line": "So, except for the fermentation process, beer and ale are basically the", "prev_speaker": "Chandler", "next_speaker": "Ross"}
@@ -225,9 +227,9 @@
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Joey", "line": "(pause) Yeah, you could go to the game with me, ah, even though I know", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Chandler", "line": "I'm sorry. �That's the one thing I can't do.� I promised I'd be with", "prev_speaker": "Joey", "next_speaker": "Joey"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Joey", "line": "All right.", "prev_speaker": "Chandler", "next_speaker": "Monica"}
-{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Monica", "line": "(taps chandler on the arm)", "prev_speaker": "Joey", "next_speaker": "You can go.\n\n\nCHANDLER"}
-{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "You can go.\n\n\nCHANDLER", "line": "What?", "prev_speaker": "Monica", "next_speaker": "Monica"}
-{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Monica", "line": "You should go to the game.� It's okay.� I want you to.", "prev_speaker": "You can go.\n\n\nCHANDLER", "next_speaker": "Chandler"}
+{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Monica", "line": "(taps chandler on the arm)", "prev_speaker": "Joey", "next_speaker": "Chandler"}
+{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Chandler", "line": "What?", "prev_speaker": "Monica", "next_speaker": "Monica"}
+{"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Monica", "line": "You should go to the game.� It's okay.� I want you to.", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Chandler", "line": "Really?� You're gonna be okay?", "prev_speaker": "Monica", "next_speaker": "Monica"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Monica", "line": "Yeah, I'll be fine.� You know, maybe I'll stay here and practice the", "prev_speaker": "Chandler", "next_speaker": "Chandler"}
 {"season": 9, "episode": 9, "title": "Rachel's Phone Number", "speaker": "Chandler", "line": "You're gonna put on sweats and clean, aren't you?", "prev_speaker": "Monica", "next_speaker": "Monica"}
