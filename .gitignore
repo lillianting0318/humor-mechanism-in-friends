@@ -4,3 +4,4 @@ __pycache__/
 .env
 .ipynb_checkpoints/
 scraper_v2.py
+poc_extract_episode.py
