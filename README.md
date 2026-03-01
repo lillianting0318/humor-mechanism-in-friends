@@ -39,7 +39,9 @@ The project repository is organized as follows:
     - `Annotation_Guideline.md`
     - `Annotation_Plan.md`
 - `src/`: Core source code for the project.
-    - `LICENSE`
+	- `scrape_friends.py`
+	- `scraper.py`
+- `LICENSE`
 - `friends_corpus.json`
 - `README.md`: Project overview, setup instructions
 - `.gitignore`
