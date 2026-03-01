@@ -27,7 +27,7 @@ The project repository is organized as follows:
     - `pilot_annotations`
     	- `friends_s1_annotated.json`
     - `raw`
-	- `friends_transcripts.tsv`
+	    - `friends_transcripts.tsv`
 - `Annotatioin_Tool`: Tools to be used in annotation
     - `annotation_tool.jsx`
     - `user_manual.pdf`
