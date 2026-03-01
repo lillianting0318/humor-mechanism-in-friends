@@ -33,7 +33,7 @@ Each transcript record contains the following fields:
 - `prev_speaker`  
 - `next_speaker`  
 - `humor` (to be annotated, not yet included in the corpus)  
-- `contextual_info` (to be annotated, not yet included in the corpus)
+- `note` (to be annotated, not yet included in the corpus)
 
 The corpus is stored in JSON format, which preserves hierarchical metadata and supports computational analysis. Intermediate TSV files may be used during preprocessing and validation. Raw transcripts are stored separately to maintain transparency and allow full reproduction of the processing pipeline.
 
