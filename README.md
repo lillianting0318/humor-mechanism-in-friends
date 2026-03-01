@@ -23,14 +23,26 @@ The main goal of this corpus is to support computational and corpus-based analys
 
 The project repository is organized as follows:
 - `data`
+    - `episodes`
+    - `pilot_annotations`
+    	- `friends_s1_annotated.json`
+    - `raw`
 	- `friends_transcripts.tsv`
+- `Annotatioin_Tool`: Tools to be used in annotation
+    - `annotation_tool.jsx`
+    - `user_manual.pdf`
 - `documentation/`: Project documentation, including the proposal and Teamwork Contract.
- - `Project_Proposal.md`
- - `Teamwork_Contract.md`
+    - `Project_Proposal.md`
+    - `Teamwork_Contract.md`
+    - `corpus_README.md`
+    - `corpus_algorithm.md`
+    - `Annotation_Guideline.md`
+    - `Annotation_Plan.md`
 - `src/`: Core source code for the project.
-  - `poc_extract_episode.py`
-  - `Scraper.py`
-- `README.md`: Project overview, setup instructions
+    - `LICENSE`
+    - `friends_corpus.json`
+    - `README.md`: Project overview, setup instructions
+    - `.gitignore`
 
 
 ## Data Source ##
