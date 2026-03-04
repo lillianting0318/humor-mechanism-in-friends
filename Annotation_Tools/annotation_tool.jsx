@@ -26,6 +26,7 @@ export default function FriendsAnnotator() {
   const [seasonFilter, setSeasonFilter] = useState("all");
   const [episodeFilter, setEpisodeFilter] = useState("all");
   const [speakerFilter, setSpeakerFilter] = useState("all");
+  const [tagFilter, setTagFilter] = useState("all");
   const [searchQuery, setSearchQuery] = useState("");
   const [editingCell, setEditingCell] = useState(null);
   const [editValue, setEditValue] = useState("");
@@ -60,6 +61,9 @@ export default function FriendsAnnotator() {
     if (seasonFilter !== "all") result = result.filter((d) => d.season === parseInt(seasonFilter));
     if (episodeFilter !== "all") result = result.filter((d) => d.episode === parseInt(episodeFilter));
     if (speakerFilter !== "all") result = result.filter((d) => d.speaker === speakerFilter);
+    if (tagFilter === "untagged") result = result.filter((d) => !d.annotation_tag);
+    else if (tagFilter === "humor") result = result.filter((d) => d.annotation_tag && d.annotation_tag !== "none");
+    else if (tagFilter !== "all") result = result.filter((d) => d.annotation_tag === tagFilter);
     if (searchQuery) {
       const q = searchQuery.toLowerCase();
       result = result.filter((d) => d.line.toLowerCase().includes(q) || d.speaker.toLowerCase().includes(q) || (d.annotation_note || "").toLowerCase().includes(q));
@@ -73,12 +77,12 @@ export default function FriendsAnnotator() {
       });
     }
     setFilteredData(result);
-  }, [data, seasonFilter, episodeFilter, speakerFilter, searchQuery, sortCol, sortDir]);
+  }, [data, seasonFilter, episodeFilter, speakerFilter, tagFilter, searchQuery, sortCol, sortDir]);
 
   // Only reset page when filters change, not when data changes
   useEffect(() => {
     setPage(0);
-  }, [seasonFilter, episodeFilter, speakerFilter, searchQuery, sortCol, sortDir]);
+  }, [seasonFilter, episodeFilter, speakerFilter, tagFilter, searchQuery, sortCol, sortDir]);
 
   // Stats
   useEffect(() => {
@@ -239,6 +243,16 @@ export default function FriendsAnnotator() {
             value={speakerFilter}
             onChange={setSpeakerFilter}
             options={[{ value: "all", label: "All Speakers" }, ...speakers.map((s) => ({ value: s, label: s }))]}
+          />
+          <FilterDropdown
+            value={tagFilter}
+            onChange={setTagFilter}
+            options={[
+              { value: "all", label: "All Tags" },
+              { value: "untagged", label: "Untagged" },
+              { value: "humor", label: "Humor (excl. none)" },
+              ...ANNOTATION_TAGS.map((t) => ({ value: t, label: t })),
+            ]}
           />
           <input placeholder="Search lines, speakers, notes..." value={searchQuery} onChange={(e) => setSearchQuery(e.target.value)}
             style={{ ...selectStyle, borderRadius: 0, width: 280, flex: "none" }} />
