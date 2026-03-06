@@ -23,8 +23,10 @@ const SPEAKER_COLORS = {
 export default function FriendsAnnotator() {
   const [data, setData] = useState([]);
   const [filteredData, setFilteredData] = useState([]);
+  const [seasonFilter, setSeasonFilter] = useState("all");
   const [episodeFilter, setEpisodeFilter] = useState("all");
   const [speakerFilter, setSpeakerFilter] = useState("all");
+  const [tagFilter, setTagFilter] = useState("all");
   const [searchQuery, setSearchQuery] = useState("");
   const [editingCell, setEditingCell] = useState(null);
   const [editValue, setEditValue] = useState("");
@@ -42,7 +44,7 @@ export default function FriendsAnnotator() {
   // Load from localStorage on mount
   useEffect(() => {
     try {
-      const saved = localStorage.getItem("friends-s3-corpus");
+      const saved = localStorage.getItem("friends-corpus");
       if (saved) {
         const parsed = JSON.parse(saved);
         setData(parsed);
@@ -56,8 +58,12 @@ export default function FriendsAnnotator() {
   // Filter + sort
   useEffect(() => {
     let result = [...data];
+    if (seasonFilter !== "all") result = result.filter((d) => d.season === parseInt(seasonFilter));
     if (episodeFilter !== "all") result = result.filter((d) => d.episode === parseInt(episodeFilter));
     if (speakerFilter !== "all") result = result.filter((d) => d.speaker === speakerFilter);
+    if (tagFilter === "untagged") result = result.filter((d) => !d.annotation_tag);
+    else if (tagFilter === "humor") result = result.filter((d) => d.annotation_tag && d.annotation_tag !== "none");
+    else if (tagFilter !== "all") result = result.filter((d) => d.annotation_tag === tagFilter);
     if (searchQuery) {
       const q = searchQuery.toLowerCase();
       result = result.filter((d) => d.line.toLowerCase().includes(q) || d.speaker.toLowerCase().includes(q) || (d.annotation_note || "").toLowerCase().includes(q));
@@ -71,12 +77,12 @@ export default function FriendsAnnotator() {
       });
     }
     setFilteredData(result);
-  }, [data, episodeFilter, speakerFilter, searchQuery, sortCol, sortDir]);
+  }, [data, seasonFilter, episodeFilter, speakerFilter, tagFilter, searchQuery, sortCol, sortDir]);
 
   // Only reset page when filters change, not when data changes
   useEffect(() => {
     setPage(0);
-  }, [episodeFilter, speakerFilter, searchQuery, sortCol, sortDir]);
+  }, [seasonFilter, episodeFilter, speakerFilter, tagFilter, searchQuery, sortCol, sortDir]);
 
   // Stats
   useEffect(() => {
@@ -85,7 +91,8 @@ export default function FriendsAnnotator() {
     data.forEach((d) => {
       if (d.annotation_tag) tagCounts[d.annotation_tag] = (tagCounts[d.annotation_tag] || 0) + 1;
     });
-    setStats({ total: data.length, annotated: annotated.length, tagCounts: { ...tagCounts } });
+    const humorCount = data.filter((d) => d.annotation_tag && d.annotation_tag !== "none").length;
+    setStats({ total: data.length, annotated: annotated.length, tagCounts: { ...tagCounts }, humorCount });
   }, [data]);
 
   const handleImport = (e) => {
@@ -95,7 +102,7 @@ export default function FriendsAnnotator() {
     reader.onload = (ev) => {
       try {
         const json = JSON.parse(ev.target.result);
-        const s3 = json.filter((d) => d.season === 3).map((d, i) => ({
+        const s3 = json.map((d, i) => ({
           ...d,
           _id: i,
           line: d.line.replace(/\n/g, " "),
@@ -114,7 +121,7 @@ export default function FriendsAnnotator() {
 
   const saveToStorage = (d) => {
     try {
-      localStorage.setItem("friends-s3-corpus", JSON.stringify(d));
+      localStorage.setItem("friends-corpus", JSON.stringify(d));
     } catch (e) { /* silent */ }
   };
 
@@ -142,7 +149,7 @@ export default function FriendsAnnotator() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = "friends_s3_annotated.json";
+    a.download = "friends_annotated.json";
     a.click();
     URL.revokeObjectURL(url);
   };
@@ -153,7 +160,7 @@ export default function FriendsAnnotator() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = "friends_s3_annotated_only.json";
+    a.download = "friends_annotated_only.json";
     a.click();
     URL.revokeObjectURL(url);
   };
@@ -170,11 +177,14 @@ export default function FriendsAnnotator() {
     if (window.confirm("Remove all data and start fresh?")) {
       setData([]);
       setShowImport(true);
-      try { localStorage.removeItem("friends-s3-corpus"); } catch (e) {}
+      try { localStorage.removeItem("friends-corpus"); } catch (e) {}
     }
   };
 
-  const episodes = [...new Set(data.map((d) => d.episode))].sort((a, b) => a - b);
+  const seasons = [...new Set(data.map((d) => d.season))].sort((a, b) => a - b);
+  const episodes = [...new Set(
+    (seasonFilter !== "all" ? data.filter((d) => d.season === parseInt(seasonFilter)) : data).map((d) => d.episode)
+  )].sort((a, b) => a - b);
   const speakers = [...new Set(data.map((d) => d.speaker))].sort();
   const pagedData = filteredData.slice(page * PAGE_SIZE, (page + 1) * PAGE_SIZE);
   const totalPages = Math.ceil(filteredData.length / PAGE_SIZE);
@@ -184,7 +194,7 @@ export default function FriendsAnnotator() {
       <div style={{ minHeight: "100vh", background: "#0f0f13", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "'JetBrains Mono', 'SF Mono', 'Fira Code', monospace" }}>
         <div style={{ textAlign: "center", padding: 48 }}>
           <div style={{ fontSize: 48, marginBottom: 8 }}>📺</div>
-          <h1 style={{ color: "#e2e8f0", fontSize: 28, fontWeight: 700, margin: "0 0 8px", letterSpacing: "-0.5px" }}>Friends S3 Annotator</h1>
+          <h1 style={{ color: "#e2e8f0", fontSize: 28, fontWeight: 700, margin: "0 0 8px", letterSpacing: "-0.5px" }}>Friends Annotator</h1>
           <p style={{ color: "#64748b", fontSize: 14, marginBottom: 32 }}>Import your <code style={{ background: "#1e1e2e", padding: "2px 8px", borderRadius: 4, color: "#a78bfa" }}>friends_corpus.json</code> to begin</p>
           <label style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "12px 28px", background: "#7c3aed", color: "#fff", borderRadius: 8, cursor: "pointer", fontSize: 14, fontWeight: 600, transition: "all 0.2s" }}
             onMouseEnter={(e) => (e.target.style.background = "#6d28d9")}
@@ -204,7 +214,7 @@ export default function FriendsAnnotator() {
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 12 }}>
           <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
             <span style={{ fontSize: 20 }}>📺</span>
-            <h1 style={{ fontSize: 16, fontWeight: 700, margin: 0, letterSpacing: "-0.5px" }}>Friends S3 Annotator</h1>
+            <h1 style={{ fontSize: 16, fontWeight: 700, margin: 0, letterSpacing: "-0.5px" }}>Friends Annotator</h1>
             <span style={{ background: "#1e1e2e", padding: "2px 10px", borderRadius: 99, fontSize: 11, color: "#a78bfa" }}>
               {stats.annotated || 0}/{stats.total || 0} annotated
             </span>
@@ -219,20 +229,41 @@ export default function FriendsAnnotator() {
 
         {/* Filters */}
         <div style={{ display: "flex", gap: 12, alignItems: "center", flexWrap: "wrap" }}>
-          <select value={episodeFilter} onChange={(e) => setEpisodeFilter(e.target.value)} style={selectStyle}>
-            <option value="all">All Episodes</option>
-            {episodes.map((ep) => <option key={ep} value={ep}>Ep {ep}</option>)}
-          </select>
-          <select value={speakerFilter} onChange={(e) => setSpeakerFilter(e.target.value)} style={selectStyle}>
-            <option value="all">All Speakers</option>
-            {speakers.map((s) => <option key={s} value={s}>{s}</option>)}
-          </select>
+          <FilterDropdown
+            value={seasonFilter}
+            onChange={(v) => { setSeasonFilter(v); setEpisodeFilter("all"); }}
+            options={[{ value: "all", label: "All Seasons" }, ...seasons.map((s) => ({ value: String(s), label: `Season ${s}` }))]}
+          />
+          <FilterDropdown
+            value={episodeFilter}
+            onChange={setEpisodeFilter}
+            options={[{ value: "all", label: "All Episodes" }, ...episodes.map((ep) => ({ value: String(ep), label: `Ep ${ep}` }))]}
+          />
+          <FilterDropdown
+            value={speakerFilter}
+            onChange={setSpeakerFilter}
+            options={[{ value: "all", label: "All Speakers" }, ...speakers.map((s) => ({ value: s, label: s }))]}
+          />
+          <FilterDropdown
+            value={tagFilter}
+            onChange={setTagFilter}
+            options={[
+              { value: "all", label: "All Tags" },
+              { value: "untagged", label: "Untagged" },
+              { value: "humor", label: "Humor (excl. none)" },
+              ...ANNOTATION_TAGS.map((t) => ({ value: t, label: t })),
+            ]}
+          />
           <input placeholder="Search lines, speakers, notes..." value={searchQuery} onChange={(e) => setSearchQuery(e.target.value)}
-            style={{ ...selectStyle, width: 280, flex: "none" }} />
+            style={{ ...selectStyle, borderRadius: 0, width: 280, flex: "none" }} />
           <span style={{ color: "#64748b", fontSize: 11 }}>{filteredData.length} rows</span>
 
           {/* Tag stats */}
-          <div style={{ display: "flex", gap: 6, marginLeft: "auto", flexWrap: "wrap" }}>
+          <div style={{ display: "flex", gap: 6, marginLeft: "auto", flexWrap: "wrap", alignItems: "center" }}>
+            <span style={{ background: "#1a2a1a", color: "#4ade80", padding: "2px 10px", borderRadius: 0, fontSize: 10, border: "1px solid #166534", fontWeight: 700, letterSpacing: "0.5px" }}>
+              humor total: {stats.humorCount || 0}
+            </span>
+            <span style={{ color: "#2a2a3e", fontSize: 10 }}>|</span>
             {Object.entries(stats.tagCounts || {}).map(([tag, count]) => (
               <span key={tag + count} style={{ background: "#2a2a3e", color: "#ffffff", padding: "2px 8px", borderRadius: 4, fontSize: 10, border: "1px solid #3a3a4e" }}>
                 {tag}: {count}
@@ -248,6 +279,7 @@ export default function FriendsAnnotator() {
           <thead>
             <tr>
               {[
+                { key: "season", label: "S", w: 36 },
                 { key: "episode", label: "Ep", w: 44 },
                 { key: "title", label: "Title", w: 180 },
                 { key: "speaker", label: "Speaker", w: 100 },
@@ -272,6 +304,7 @@ export default function FriendsAnnotator() {
                 <tr key={row._id} style={{ borderBottom: "1px solid #1a1a2e", transition: "background 0.1s" }}
                   onMouseEnter={(e) => (e.currentTarget.style.background = "#1a1a2e")}
                   onMouseLeave={(e) => (e.currentTarget.style.background = "transparent")}>
+                  <td style={{ ...tdStyle, color: "#64748b" }}>{row.season}</td>
                   <td style={tdStyle}>{row.episode}</td>
                   <td style={{ ...tdStyle, color: "#94a3b8", fontSize: 11 }}>{row.title}</td>
                   <td style={tdStyle}>
@@ -338,6 +371,87 @@ export default function FriendsAnnotator() {
           </span>
           <button onClick={() => setPage((p) => Math.min(totalPages - 1, p + 1))} disabled={page >= totalPages - 1} style={pageBtnStyle}>›</button>
           <button onClick={() => setPage(totalPages - 1)} disabled={page >= totalPages - 1} style={pageBtnStyle}>»</button>
+        </div>
+      )}
+    </div>
+  );
+}
+
+function FilterDropdown({ value, onChange, options }) {
+  const [open, setOpen] = useState(false);
+  const ref = useRef(null);
+  const selected = options.find((o) => o.value === value) || options[0];
+
+  useEffect(() => {
+    const handler = (e) => { if (ref.current && !ref.current.contains(e.target)) setOpen(false); };
+    document.addEventListener("mousedown", handler);
+    return () => document.removeEventListener("mousedown", handler);
+  }, []);
+
+  return (
+    <div ref={ref} style={{ position: "relative" }}>
+      <button
+        onClick={() => setOpen(!open)}
+        style={{
+          background: "#1e1e2e",
+          border: "1px solid #2a2a3e",
+          borderBottom: open ? "1px solid #7c3aed" : "1px solid #2a2a3e",
+          color: value !== "all" ? "#a78bfa" : "#94a3b8",
+          padding: "6px 28px 6px 12px",
+          borderRadius: 0,
+          cursor: "pointer",
+          fontSize: 11,
+          fontFamily: "inherit",
+          outline: "none",
+          position: "relative",
+          letterSpacing: "0.3px",
+          minWidth: 110,
+          textAlign: "left",
+          appearance: "none",
+        }}
+      >
+        {selected.label}
+        <span style={{
+          position: "absolute", right: 10, top: "50%", transform: "translateY(-50%)",
+          color: "#64748b", fontSize: 9, pointerEvents: "none",
+        }}>
+          {open ? "▲" : "▼"}
+        </span>
+      </button>
+      {open && (
+        <div style={{
+          position: "absolute", top: "100%", left: 0, zIndex: 100,
+          background: "#1a1a2e",
+          border: "1px solid #2a2a3e",
+          borderTop: "1px solid #7c3aed",
+          borderRadius: 0,
+          padding: "2px 0",
+          marginTop: 0,
+          boxShadow: "4px 4px 0px #000",
+          minWidth: "100%",
+          maxHeight: 240,
+          overflowY: "auto",
+        }}>
+          {options.map((opt) => (
+            <div
+              key={opt.value}
+              onClick={() => { onChange(opt.value); setOpen(false); }}
+              style={{
+                padding: "5px 12px",
+                cursor: "pointer",
+                fontSize: 11,
+                fontFamily: "inherit",
+                color: opt.value === value ? "#a78bfa" : "#94a3b8",
+                background: opt.value === value ? "#2a2a3e" : "transparent",
+                letterSpacing: "0.3px",
+                borderLeft: opt.value === value ? "2px solid #7c3aed" : "2px solid transparent",
+              }}
+              onMouseEnter={(e) => { if (opt.value !== value) e.currentTarget.style.background = "#16162a"; e.currentTarget.style.color = "#e2e8f0"; }}
+              onMouseLeave={(e) => { e.currentTarget.style.background = opt.value === value ? "#2a2a3e" : "transparent"; e.currentTarget.style.color = opt.value === value ? "#a78bfa" : "#94a3b8"; }}
+            >
+              {opt.label}
+            </div>
+          ))}
         </div>
       )}
     </div>
