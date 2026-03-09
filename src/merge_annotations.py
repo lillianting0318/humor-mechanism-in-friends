@@ -1,9 +1,9 @@
 """
 merge_annotations.py
-Merge annotated Friends corpus files into a single JSON file.
+Merge annotated diiderent annotated friends corpus files into a single JSON file.
 
-Usage:
-    python merge_annotations.py friends_s1_annotated.json friends_s2_annotated.json friends_s3_annotated.json friends_s4_annotated.json -o friends_corpus_merged.json
+How to use:
+    python merge_annotations.py friends_s1_annotated.json friends_s2_annotated.json... -o friends_corpus_merged.json
 """
 
 import json
@@ -27,7 +27,7 @@ def load_corpus_file(filepath: str) -> list[dict]:
 
 
 def merge_corpora(input_files: list, output_file: str):
-    """Merge multiple corpus files into one without modifying any fields."""
+    """Merge multiple corpus files into one without modification"""
     all_records = []
 
     for filepath in input_files:
