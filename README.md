@@ -23,12 +23,21 @@ The main goal of this corpus is to support computational and corpus-based analys
 
 The project repository is organized as follows:
 - `data`
-    - `episodes`
+    - `annotations`
+        - `annotation_infinity.json`
+        - `annotator_agnes.json`
+        - `annotator_lillian.json`
+        - `annotator_vincent.json`
+        - `friends_annotated_llm.json`: Combined annotation file with labels from LLM and human annotators.
+    - `corpus`
+        - `friends_corpus.json`
+    - `episodes`: raw data from each episode
     - `pilot_annotations`
-    	- `friends_s1_annotated.json`
+        - `friends_s1_annotated.json`
     - `raw`
-	    - `friends_transcripts.tsv`
-- `Annotatioin_Tool`: Tools to be used in annotation
+        - `friends_transcripts.tsv`
+    - `friends_transcript.csv`
+- `Annotation_Tool`: Tools to be used in annotation
     - `annotation_tool.jsx`
     - `user_manual.pdf`
 - `documentation/`: Project documentation, including the proposal and Teamwork Contract.
@@ -38,11 +47,17 @@ The project repository is organized as follows:
     - `corpus_algorithm.md`
     - `Annotation_Guideline.md`
     - `Annotation_Plan.md`
+    - `iaa_analysis.md`
+    - `Annotation Writeup.md`
 - `src/`: Core source code for the project.
-    - `LICENSE`
-    - `friends_corpus.json`
-    - `README.md`: Project overview, setup instructions
-    - `.gitignore`
+    - `iaa_human_llm.py`: code for Interannotator agreement analysis
+    - `merge_annotations.py`: merge annotations from 4 annotators
+    - `scrape_friends.py`
+    - `scraper.py`
+    - `demo_interface.html`: A demo of our proposed interface
+- `LICENSE`
+- `README.md`: Project overview, setup instructions
+- `.gitignore`
 
 
 ## Data Source ##
