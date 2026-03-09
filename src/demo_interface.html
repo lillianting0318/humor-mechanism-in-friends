@@ -1,0 +1,1260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Friends Corpus Explorer</title>
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Gabarito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #2C1F1A;
+    --perk-brown: #3E2723;
+    --perk-warm: #6D4C41;
+    --perk-cream: #FFF8E1;
+    --cream-dim: #D7CFC0;
+    --gold: #FFD54F;
+    --gold-dim: #C9A84C;
+    --perk-orange: #FF8F00;
+    --couch-purple: #7B1FA2;
+    --couch-highlight: #9C27B0;
+    --frame-gold: #C9A84C;
+    --bg-card: #3A2C25;
+    --bg-card-hover: #45342C;
+    --border: rgba(255,248,225,0.08);
+    --input-bg: rgba(255,248,225,0.06);
+    --input-border: rgba(255,248,225,0.12);
+    --ross: #5C6BC0;
+    --rachel: #EC407A;
+    --monica: #AB47BC;
+    --chandler: #42A5F5;
+    --joey: #FF7043;
+    --phoebe: #66BB6A;
+    --tag-irony: #7E57C2;
+    --tag-slapstick: #FF7043;
+    --tag-wordplay: #26A69A;
+    --tag-sarcasm: #42A5F5;
+    --tag-deadpan: #78909C;
+    --tag-absurd: #FFD54F;
+    --tag-self-deprecating: #EC407A;
+    --tag-none: #6D4C41;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--perk-brown);
+    color: var(--perk-cream);
+    font-family: 'Gabarito', sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* ==============================
+     PAGE TRANSITIONS
+     ============================== */
+  .page { display: none; }
+  .page.active { display: block; }
+
+  .page.fade-in { animation: pageFadeIn 0.4s ease-out; }
+  @keyframes pageFadeIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ==============================
+     HOMEPAGE
+     ============================== */
+  #homepage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+  }
+
+  .title-area {
+    margin-top: 40px;
+    text-align: center;
+    position: relative;
+    z-index: 10;
+  }
+
+  .title-area h1 {
+    font-family: 'Permanent Marker', cursive;
+    font-size: 3.2rem;
+    color: var(--gold);
+    text-shadow: 2px 3px 0 rgba(0,0,0,0.3);
+    letter-spacing: 2px;
+    animation: titleDrop 0.8s ease-out;
+  }
+
+  .title-area .subtitle {
+    color: var(--perk-cream);
+    opacity: 0.7;
+    font-size: 1rem;
+    margin-top: 6px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    animation: fadeUp 1s ease-out 0.3s both;
+  }
+
+  @keyframes titleDrop {
+    from { transform: translateY(-30px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+
+  @keyframes fadeUp {
+    from { transform: translateY(10px); opacity: 0; }
+    to { transform: translateY(0); opacity: 0.7; }
+  }
+
+  /* Scene */
+  .scene {
+    position: relative;
+    width: 960px;
+    max-width: 95vw;
+    height: 560px;
+    margin-top: 30px;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.5), inset 0 0 80px rgba(0,0,0,0.2);
+  }
+
+  .scene::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      repeating-linear-gradient(0deg, transparent, transparent 28px, #2E1B0E 28px, #2E1B0E 30px),
+      repeating-linear-gradient(90deg, #5D4037 0px, #5D4037 58px, #2E1B0E 58px, #2E1B0E 60px);
+    opacity: 0.4;
+    pointer-events: none;
+  }
+
+  .scene::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 50% 30%, rgba(255,200,100,0.15) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .ambient-light {
+    position: absolute;
+    top: -60px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 500px;
+    height: 300px;
+    background: radial-gradient(ellipse, rgba(255,183,77,0.25) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  /* Central Perk Sign */
+  .cp-sign {
+    position: absolute;
+    top: 22px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 5;
+    background: linear-gradient(135deg, #1B0E00, #2E1B0E);
+    border: 3px solid var(--frame-gold);
+    border-radius: 10px;
+    padding: 10px 32px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.05);
+  }
+
+  .cp-sign span {
+    font-family: 'Permanent Marker', cursive;
+    color: var(--gold);
+    font-size: 1.3rem;
+    letter-spacing: 3px;
+    text-shadow: 0 0 10px rgba(255,213,79,0.4);
+  }
+
+  /* Floor */
+  .floor {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 120px;
+    background: linear-gradient(180deg, #4E342E 0%, #3E2723 100%);
+    z-index: 2;
+  }
+
+  .floor::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, rgba(255,200,100,0.15), transparent);
+  }
+
+  /* Couch */
+  .couch {
+    position: absolute;
+    bottom: 90px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 520px;
+    height: 95px;
+    z-index: 3;
+  }
+
+  .couch-back {
+    position: absolute;
+    top: 0;
+    left: 10px;
+    right: 10px;
+    height: 40px;
+    background: linear-gradient(180deg, var(--couch-highlight), var(--couch-purple));
+    border-radius: 12px 12px 0 0;
+    box-shadow: inset 0 2px 4px rgba(255,255,255,0.15), 0 -2px 8px rgba(0,0,0,0.3);
+  }
+
+  .couch-seat {
+    position: absolute;
+    top: 38px;
+    left: 0;
+    right: 0;
+    height: 35px;
+    background: linear-gradient(180deg, var(--couch-purple), #6A1B9A);
+    border-radius: 6px;
+    box-shadow: inset 0 2px 3px rgba(255,255,255,0.1), 0 4px 10px rgba(0,0,0,0.4);
+  }
+
+  .couch-arm {
+    position: absolute;
+    top: 10px;
+    width: 35px;
+    height: 65px;
+    background: linear-gradient(180deg, var(--couch-highlight), #6A1B9A);
+    border-radius: 8px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+  }
+
+  .couch-arm.left { left: -12px; }
+  .couch-arm.right { right: -12px; }
+
+  .couch-legs { position: absolute; bottom: -18px; width: 100%; }
+
+  .couch-leg {
+    position: absolute;
+    bottom: 0;
+    width: 8px;
+    height: 18px;
+    background: #4E342E;
+    border-radius: 0 0 3px 3px;
+  }
+
+  .couch-leg:nth-child(1) { left: 30px; }
+  .couch-leg:nth-child(2) { left: 180px; }
+  .couch-leg:nth-child(3) { right: 180px; }
+  .couch-leg:nth-child(4) { right: 30px; }
+
+  /* Coffee Table */
+  .coffee-table {
+    position: absolute;
+    bottom: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 160px;
+    height: 18px;
+    background: linear-gradient(180deg, #8D6E63, #6D4C41);
+    border-radius: 4px;
+    z-index: 4;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.4);
+  }
+
+  .coffee-table::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 6px;
+    height: 14px;
+    background: #5D4037;
+  }
+
+  .coffee-cup {
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 16px;
+    height: 12px;
+    background: white;
+    border-radius: 0 0 4px 4px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+  }
+
+  .coffee-cup::before {
+    content: '';
+    position: absolute;
+    top: 2px;
+    right: -6px;
+    width: 8px;
+    height: 8px;
+    border: 2px solid white;
+    border-radius: 50%;
+    border-left-color: transparent;
+  }
+
+  .coffee-cup::after {
+    content: '';
+    position: absolute;
+    top: -8px;
+    left: 3px;
+    width: 2px;
+    height: 6px;
+    background: rgba(255,255,255,0.4);
+    border-radius: 2px;
+    animation: steam 1.5s ease-in-out infinite;
+  }
+
+  @keyframes steam {
+    0%, 100% { opacity: 0.3; transform: translateY(0) scaleX(1); }
+    50% { opacity: 0.7; transform: translateY(-4px) scaleX(1.5); }
+  }
+
+  /* Characters */
+  .character {
+    position: absolute;
+    z-index: 6;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: charEnter 0.6s ease-out both;
+  }
+
+  .character:hover { transform: translateY(-8px) scale(1.05); }
+  .character:hover .char-body { filter: brightness(1.2); }
+  .character:hover .speech-bubble { opacity: 1; transform: translateY(0) scale(1) translateX(-50%); }
+  .character:hover .char-name { opacity: 1; transform: translateY(0); }
+
+  .char-body {
+    width: 60px;
+    height: 100px;
+    border-radius: 30px 30px 20px 20px;
+    position: relative;
+    transition: filter 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  }
+
+  .char-head {
+    position: absolute;
+    top: -28px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  }
+
+  .char-hair {
+    position: absolute;
+    top: -32px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 50%;
+  }
+
+  .char-eyes {
+    position: absolute;
+    top: -18px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+  }
+
+  .eye {
+    width: 5px;
+    height: 5px;
+    background: #2E1B0E;
+    border-radius: 50%;
+    transition: transform 0.2s;
+  }
+
+  .character:hover .eye { transform: scaleY(0.3); }
+
+  .smile {
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 10px;
+    height: 5px;
+    border: 2px solid #2E1B0E;
+    border-top: none;
+    border-radius: 0 0 10px 10px;
+    opacity: 0;
+    transition: opacity 0.2s;
+  }
+
+  .character:hover .smile { opacity: 1; }
+
+  .char-name {
+    margin-top: 8px;
+    font-family: 'Gabarito', sans-serif;
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    opacity: 0;
+    transform: translateY(5px);
+    transition: all 0.3s ease;
+    text-shadow: 0 1px 4px rgba(0,0,0,0.5);
+  }
+
+  .speech-bubble {
+    position: absolute;
+    top: -80px;
+    left: 50%;
+    transform: translateY(10px) scale(0.8) translateX(-50%);
+    background: white;
+    color: #333;
+    padding: 8px 14px;
+    border-radius: 14px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    white-space: nowrap;
+    opacity: 0;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    pointer-events: none;
+  }
+
+  .speech-bubble::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-top: 10px solid white;
+  }
+
+  /* Individual characters */
+  #ross { bottom: 155px; left: 80px; animation-delay: 0.2s; }
+  #ross .char-body { background: linear-gradient(180deg, #7986CB, #5C6BC0); }
+  #ross .char-head { background: #FFCCBC; }
+  #ross .char-hair { width: 42px; height: 24px; background: #3E2723; top: -34px; }
+  #ross .char-name { color: var(--ross); }
+
+  #rachel { bottom: 170px; left: 210px; animation-delay: 0.35s; }
+  #rachel .char-body { background: linear-gradient(180deg, #F06292, #EC407A); }
+  #rachel .char-head { background: #FFCCBC; }
+  #rachel .char-hair { width: 46px; height: 30px; background: #5D4037; top: -36px; border-radius: 50% 50% 40% 40%; }
+  #rachel .char-name { color: var(--rachel); }
+
+  #monica { bottom: 170px; left: 340px; animation-delay: 0.5s; }
+  #monica .char-body { background: linear-gradient(180deg, #CE93D8, #AB47BC); }
+  #monica .char-head { background: #FFCCBC; }
+  #monica .char-hair { width: 44px; height: 26px; background: #1B0E00; top: -35px; }
+  #monica .char-name { color: var(--monica); }
+
+  #chandler { bottom: 155px; right: 310px; animation-delay: 0.65s; }
+  #chandler .char-body { background: linear-gradient(180deg, #64B5F6, #42A5F5); }
+  #chandler .char-head { background: #FFCCBC; }
+  #chandler .char-hair { width: 40px; height: 22px; background: #5D4037; top: -33px; }
+  #chandler .char-name { color: var(--chandler); }
+
+  #joey { bottom: 155px; right: 170px; animation-delay: 0.8s; }
+  #joey .char-body { background: linear-gradient(180deg, #FF8A65, #FF7043); }
+  #joey .char-head { background: #FFCCBC; }
+  #joey .char-hair { width: 42px; height: 22px; background: #2E1B0E; top: -33px; }
+  #joey .char-name { color: var(--joey); }
+
+  #phoebe { bottom: 155px; right: 40px; animation-delay: 0.95s; }
+  #phoebe .char-body { background: linear-gradient(180deg, #81C784, #66BB6A); }
+  #phoebe .char-head { background: #FFCCBC; }
+  #phoebe .char-hair { width: 50px; height: 34px; background: #FFD54F; top: -38px; border-radius: 50%; }
+  #phoebe .char-name { color: var(--phoebe); }
+
+  @keyframes charEnter {
+    from { transform: translateY(40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+
+  .click-flash {
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: rgba(255,255,255,0.4);
+    animation: flash 0.4s ease-out forwards;
+    pointer-events: none;
+  }
+
+  @keyframes flash {
+    to { opacity: 0; transform: scale(1.3); }
+  }
+
+  /* Wall decorations */
+  .wall-frame {
+    position: absolute;
+    z-index: 2;
+    border: 3px solid var(--frame-gold);
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3), inset 0 0 20px rgba(0,0,0,0.2);
+    background: linear-gradient(135deg, #4E342E, #3E2723);
+  }
+
+  .wall-frame.f1 { top: 80px; left: 60px; width: 70px; height: 55px; transform: rotate(-3deg); }
+  .wall-frame.f2 { top: 60px; right: 80px; width: 60px; height: 75px; transform: rotate(2deg); }
+  .wall-frame.f3 { top: 100px; left: 220px; width: 50px; height: 50px; }
+
+  .pendant { position: absolute; top: 0; z-index: 2; }
+  .pendant .cord { width: 2px; height: 40px; background: #333; margin: 0 auto; }
+  .pendant .shade {
+    width: 40px;
+    height: 22px;
+    background: linear-gradient(180deg, var(--perk-orange), #E65100);
+    border-radius: 0 0 20px 20px;
+    margin: 0 auto;
+    box-shadow: 0 8px 25px rgba(255,143,0,0.3);
+  }
+
+  .pendant.p1 { left: 180px; }
+  .pendant.p2 { left: 460px; }
+  .pendant.p3 { right: 180px; }
+
+  .instructions {
+    margin-top: 28px;
+    color: var(--perk-cream);
+    opacity: 0.5;
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    animation: pulse 3s ease-in-out infinite;
+    margin-bottom: 40px;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 0.3; }
+    50% { opacity: 0.6; }
+  }
+
+  /* ==============================
+     SEARCH PAGE
+     ============================== */
+  #searchpage { background: var(--bg); min-height: 100vh; }
+
+  .topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 32px;
+    border-bottom: 1px solid var(--border);
+    background: rgba(44,31,26,0.95);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(12px);
+  }
+
+  .topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .back-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--cream-dim);
+    text-decoration: none;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 8px;
+    border: 1px solid var(--input-border);
+    transition: all 0.2s;
+    cursor: pointer;
+    background: none;
+  }
+
+  .back-btn:hover {
+    background: var(--input-bg);
+    color: var(--perk-cream);
+    border-color: var(--gold-dim);
+  }
+
+  .topbar-title {
+    font-family: 'Permanent Marker', cursive;
+    font-size: 1.3rem;
+    color: var(--gold);
+    letter-spacing: 1px;
+  }
+
+  .topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .char-tab {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: all 0.2s;
+    opacity: 0.45;
+    color: var(--perk-cream);
+    background: transparent;
+  }
+
+  .char-tab:hover { opacity: 0.75; }
+  .char-tab.active { opacity: 1; border-color: currentColor; }
+
+  .char-tab[data-char="Ross"] { color: var(--ross); }
+  .char-tab[data-char="Rachel"] { color: var(--rachel); }
+  .char-tab[data-char="Monica"] { color: var(--monica); }
+  .char-tab[data-char="Chandler"] { color: var(--chandler); }
+  .char-tab[data-char="Joey"] { color: var(--joey); }
+  .char-tab[data-char="Phoebe"] { color: var(--phoebe); }
+
+  /* Character Header */
+  .char-header {
+    padding: 36px 32px 24px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .char-avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: white;
+    flex-shrink: 0;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+  }
+
+  .char-header-info h2 { font-size: 1.8rem; font-weight: 700; margin-bottom: 4px; }
+
+  .char-header-info .stats {
+    color: var(--cream-dim);
+    font-size: 0.88rem;
+    opacity: 0.7;
+  }
+
+  .char-header-info .stats span { margin-right: 18px; }
+
+  /* Controls */
+  .controls {
+    padding: 0 32px 24px;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .search-box {
+    flex: 1;
+    min-width: 240px;
+    position: relative;
+  }
+
+  .search-box input {
+    width: 100%;
+    padding: 11px 16px 11px 40px;
+    background: var(--input-bg);
+    border: 1px solid var(--input-border);
+    border-radius: 10px;
+    color: var(--perk-cream);
+    font-family: 'Gabarito', sans-serif;
+    font-size: 0.92rem;
+    outline: none;
+    transition: border-color 0.2s, background 0.2s;
+  }
+
+  .search-box input::placeholder { color: var(--cream-dim); opacity: 0.4; }
+  .search-box input:focus { border-color: var(--gold-dim); background: rgba(255,248,225,0.09); }
+
+  .search-icon {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--cream-dim);
+    opacity: 0.4;
+    font-size: 0.9rem;
+  }
+
+  .filter-select {
+    padding: 11px 14px;
+    background: var(--input-bg);
+    border: 1px solid var(--input-border);
+    border-radius: 10px;
+    color: var(--perk-cream);
+    font-family: 'Gabarito', sans-serif;
+    font-size: 0.88rem;
+    outline: none;
+    cursor: pointer;
+    transition: border-color 0.2s;
+    -webkit-appearance: none;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23D7CFC0' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    padding-right: 34px;
+  }
+
+  .filter-select:focus { border-color: var(--gold-dim); }
+  .filter-select option { background: var(--bg); color: var(--perk-cream); }
+
+  .result-count {
+    font-size: 0.82rem;
+    color: var(--cream-dim);
+    opacity: 0.5;
+    padding: 0 32px 16px;
+  }
+
+  /* Results */
+  .results {
+    padding: 0 32px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .utterance-card {
+    background: var(--bg-card);
+    border-radius: 12px;
+    padding: 16px 20px;
+    border: 1px solid var(--border);
+    transition: background 0.2s, border-color 0.2s;
+    animation: cardIn 0.3s ease-out both;
+  }
+
+  .utterance-card:hover {
+    background: var(--bg-card-hover);
+    border-color: rgba(255,248,225,0.14);
+  }
+
+  .card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px;
+  }
+
+  .card-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .card-episode {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--gold-dim);
+    background: rgba(201,168,76,0.12);
+    padding: 3px 10px;
+    border-radius: 6px;
+    letter-spacing: 0.5px;
+  }
+
+  .card-scene {
+    font-size: 0.75rem;
+    color: var(--cream-dim);
+    opacity: 0.5;
+  }
+
+  .card-tags {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  .tag {
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 2px 9px;
+    border-radius: 20px;
+    letter-spacing: 0.3px;
+    text-transform: lowercase;
+    opacity: 0.85;
+  }
+
+  .tag-irony { background: rgba(126,87,194,0.2); color: var(--tag-irony); }
+  .tag-slapstick { background: rgba(255,112,67,0.2); color: var(--tag-slapstick); }
+  .tag-wordplay { background: rgba(38,166,154,0.2); color: var(--tag-wordplay); }
+  .tag-sarcasm { background: rgba(66,165,245,0.2); color: var(--tag-sarcasm); }
+  .tag-deadpan { background: rgba(120,144,156,0.2); color: var(--tag-deadpan); }
+  .tag-absurd { background: rgba(255,213,79,0.2); color: var(--tag-absurd); }
+  .tag-self-deprecating { background: rgba(236,64,120,0.15); color: var(--tag-self-deprecating); }
+  .tag-none { background: rgba(109,76,65,0.25); color: #A1887F; }
+
+  .card-dialogue {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--perk-cream);
+  }
+
+  .card-dialogue .highlight {
+    background: rgba(255,213,79,0.2);
+    color: var(--gold);
+    border-radius: 3px;
+    padding: 0 2px;
+  }
+
+  @keyframes cardIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .utterance-card:nth-child(1) { animation-delay: 0.02s; }
+  .utterance-card:nth-child(2) { animation-delay: 0.06s; }
+  .utterance-card:nth-child(3) { animation-delay: 0.10s; }
+  .utterance-card:nth-child(4) { animation-delay: 0.14s; }
+  .utterance-card:nth-child(5) { animation-delay: 0.18s; }
+  .utterance-card:nth-child(6) { animation-delay: 0.22s; }
+  .utterance-card:nth-child(7) { animation-delay: 0.26s; }
+  .utterance-card:nth-child(8) { animation-delay: 0.30s; }
+
+  /* Pagination */
+  .pagination {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    padding: 20px 32px 48px;
+  }
+
+  .page-btn {
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: 1px solid var(--input-border);
+    background: transparent;
+    color: var(--cream-dim);
+    font-family: 'Gabarito', sans-serif;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+
+  .page-btn:hover { background: var(--input-bg); color: var(--perk-cream); }
+  .page-btn.active { background: var(--gold-dim); color: var(--bg); border-color: var(--gold-dim); font-weight: 700; }
+
+  .empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    color: var(--cream-dim);
+    opacity: 0.5;
+  }
+
+  .empty-state .icon { font-size: 2.5rem; margin-bottom: 12px; }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .scene { height: 480px; }
+    .title-area h1 { font-size: 2.2rem; }
+    .character { transform: scale(0.8); }
+    .topbar { padding: 12px 16px; flex-wrap: wrap; gap: 10px; }
+    .topbar-right { display: none; }
+    .char-header { padding: 24px 16px 16px; }
+    .controls { padding: 0 16px 20px; }
+    .results { padding: 0 16px 32px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ================================
+     HOMEPAGE
+     ================================ -->
+<div class="page active" id="homepage">
+  <div class="title-area">
+    <h1>F.R.I.E.N.D.S</h1>
+    <div class="subtitle">Corpus Explorer</div>
+  </div>
+
+  <div class="scene">
+    <div class="ambient-light"></div>
+    <div class="cp-sign"><span>Central Perk</span></div>
+
+    <div class="wall-frame f1"></div>
+    <div class="wall-frame f2"></div>
+    <div class="wall-frame f3"></div>
+
+    <div class="pendant p1"><div class="cord"></div><div class="shade"></div></div>
+    <div class="pendant p2"><div class="cord"></div><div class="shade"></div></div>
+    <div class="pendant p3"><div class="cord"></div><div class="shade"></div></div>
+
+    <div class="floor"></div>
+
+    <div class="coffee-table"><div class="coffee-cup"></div></div>
+
+    <div class="couch">
+      <div class="couch-back"></div>
+      <div class="couch-seat"></div>
+      <div class="couch-arm left"></div>
+      <div class="couch-arm right"></div>
+      <div class="couch-legs">
+        <div class="couch-leg"></div><div class="couch-leg"></div>
+        <div class="couch-leg"></div><div class="couch-leg"></div>
+      </div>
+    </div>
+
+    <div class="character" id="ross" onclick="selectCharacter('Ross')">
+      <div class="speech-bubble">We were on a break!</div>
+      <div class="char-body">
+        <div class="char-hair"></div>
+        <div class="char-head"></div>
+        <div class="char-eyes"><div class="eye"></div><div class="eye"></div></div>
+        <div class="smile"></div>
+      </div>
+      <div class="char-name">Ross</div>
+    </div>
+
+    <div class="character" id="rachel" onclick="selectCharacter('Rachel')">
+      <div class="speech-bubble">It's like all my life...</div>
+      <div class="char-body">
+        <div class="char-hair"></div>
+        <div class="char-head"></div>
+        <div class="char-eyes"><div class="eye"></div><div class="eye"></div></div>
+        <div class="smile"></div>
+      </div>
+      <div class="char-name">Rachel</div>
+    </div>
+
+    <div class="character" id="monica" onclick="selectCharacter('Monica')">
+      <div class="speech-bubble">I KNOW!</div>
+      <div class="char-body">
+        <div class="char-hair"></div>
+        <div class="char-head"></div>
+        <div class="char-eyes"><div class="eye"></div><div class="eye"></div></div>
+        <div class="smile"></div>
+      </div>
+      <div class="char-name">Monica</div>
+    </div>
+
+    <div class="character" id="chandler" onclick="selectCharacter('Chandler')">
+      <div class="speech-bubble">Could I BE any more...</div>
+      <div class="char-body">
+        <div class="char-hair"></div>
+        <div class="char-head"></div>
+        <div class="char-eyes"><div class="eye"></div><div class="eye"></div></div>
+        <div class="smile"></div>
+      </div>
+      <div class="char-name">Chandler</div>
+    </div>
+
+    <div class="character" id="joey" onclick="selectCharacter('Joey')">
+      <div class="speech-bubble">How you doin'?</div>
+      <div class="char-body">
+        <div class="char-hair"></div>
+        <div class="char-head"></div>
+        <div class="char-eyes"><div class="eye"></div><div class="eye"></div></div>
+        <div class="smile"></div>
+      </div>
+      <div class="char-name">Joey</div>
+    </div>
+
+    <div class="character" id="phoebe" onclick="selectCharacter('Phoebe')">
+      <div class="speech-bubble">Smelly Cat, Smelly Cat...</div>
+      <div class="char-body">
+        <div class="char-hair"></div>
+        <div class="char-head"></div>
+        <div class="char-eyes"><div class="eye"></div><div class="eye"></div></div>
+        <div class="smile"></div>
+      </div>
+      <div class="char-name">Phoebe</div>
+    </div>
+  </div>
+
+  <div class="instructions">Hover over a character to interact &bull; Click to explore their lines</div>
+</div>
+
+<!-- ================================
+     SEARCH PAGE
+     ================================ -->
+<div class="page" id="searchpage">
+  <div class="topbar">
+    <div class="topbar-left">
+      <button class="back-btn" onclick="goHome()"><span class="back-arrow">&#8592;</span> Home</button>
+      <span class="topbar-title">F.R.I.E.N.D.S</span>
+    </div>
+    <div class="topbar-right">
+      <button class="char-tab" data-char="Ross" onclick="switchChar('Ross')">Ross</button>
+      <button class="char-tab" data-char="Rachel" onclick="switchChar('Rachel')">Rachel</button>
+      <button class="char-tab" data-char="Monica" onclick="switchChar('Monica')">Monica</button>
+      <button class="char-tab" data-char="Chandler" onclick="switchChar('Chandler')">Chandler</button>
+      <button class="char-tab" data-char="Joey" onclick="switchChar('Joey')">Joey</button>
+      <button class="char-tab" data-char="Phoebe" onclick="switchChar('Phoebe')">Phoebe</button>
+    </div>
+  </div>
+
+  <div class="char-header">
+    <div class="char-avatar" id="charAvatar">R</div>
+    <div class="char-header-info">
+      <h2 id="charName">Ross Geller</h2>
+      <div class="stats">
+        <span id="statUtterances">9,422 utterances</span>
+        <span>Seasons 1 &ndash; 10</span>
+        <span>228 episodes</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <div class="search-box">
+      <span class="search-icon">&#128269;</span>
+      <input type="text" id="searchInput" placeholder="Search dialogue..." oninput="filterResults()">
+    </div>
+    <select class="filter-select" id="seasonFilter" onchange="filterResults()">
+      <option value="">All Seasons</option>
+      <option value="1">Season 1</option>
+      <option value="2">Season 2</option>
+      <option value="3">Season 3</option>
+      <option value="4">Season 4</option>
+      <option value="5">Season 5</option>
+      <option value="6">Season 6</option>
+      <option value="7">Season 7</option>
+      <option value="8">Season 8</option>
+      <option value="9">Season 9</option>
+      <option value="10">Season 10</option>
+    </select>
+    <select class="filter-select" id="annotationFilter" onchange="filterResults()">
+      <option value="">All Annotations</option>
+      <option value="sarcasm">Sarcasm</option>
+      <option value="wordplay">Wordplay</option>
+      <option value="irony">Irony</option>
+      <option value="slapstick">Slapstick</option>
+      <option value="deadpan">Deadpan</option>
+      <option value="absurd">Absurd</option>
+      <option value="self-deprecating">Self-deprecating</option>
+      <option value="none">No humor label</option>
+    </select>
+  </div>
+
+  <div class="result-count" id="resultCount"></div>
+  <div class="results" id="resultsContainer"></div>
+
+  <div class="pagination">
+    <button class="page-btn">&laquo;</button>
+    <button class="page-btn active">1</button>
+    <button class="page-btn">2</button>
+    <button class="page-btn">3</button>
+    <button class="page-btn">...</button>
+    <button class="page-btn">472</button>
+    <button class="page-btn">&raquo;</button>
+  </div>
+</div>
+
+<script>
+  // ---- Mock data per character ----
+  const allData = {
+    Ross: [
+      { season: 1, episode: 1, title: "The Pilot", scene: "Central Perk",
+        text: "I just want to be married again. I just... I just want to be married again.", tags: ["self-deprecating"] },
+      { season: 1, episode: 2, title: "The One with the Sonogram at the End", scene: "Museum of Natural History",
+        text: "You know what, I'm just going to go out there and I'm going to get one of those job things.", tags: ["deadpan"] },
+      { season: 2, episode: 7, title: "The One Where Ross Finds Out", scene: "Central Perk",
+        text: "You're over me? When were you... under me?", tags: ["wordplay"] },
+      { season: 3, episode: 15, title: "The One Where Ross and Rachel Take a Break", scene: "Ross's apartment",
+        text: "WE WERE ON A BREAK!", tags: ["sarcasm", "irony"] },
+      { season: 4, episode: 8, title: "The One with Chandler in a Box", scene: "Monica's apartment",
+        text: "Pivot! Pivot! PIVOT!", tags: ["slapstick", "absurd"] },
+      { season: 5, episode: 11, title: "The One with All the Resolutions", scene: "Ross's apartment",
+        text: "These are not... they're not leather pants. They're... paste pants.", tags: ["slapstick", "self-deprecating"] },
+      { season: 6, episode: 4, title: "The One Where Joey Loses His Insurance", scene: "Central Perk",
+        text: "I'm FINE. I'm fine. It's not even a big deal. I don't even CARE.", tags: ["irony", "sarcasm"] },
+      { season: 7, episode: 2, title: "The One with Rachel's Book", scene: "Joey's apartment",
+        text: "My sandwich? MY SANDWICH?!", tags: ["absurd"] },
+    ],
+    Rachel: [
+      { season: 1, episode: 1, title: "The Pilot", scene: "Central Perk",
+        text: "It's like all my life everyone's told me, you're a shoe! You're a shoe! You're a shoe!", tags: ["absurd"] },
+      { season: 2, episode: 14, title: "The One with the Prom Video", scene: "Monica's apartment",
+        text: "See, he's her lobster!", tags: ["wordplay"] },
+      { season: 3, episode: 2, title: "The One Where No One's Ready", scene: "Monica's apartment",
+        text: "It's a trifle. It's got all these layers.", tags: ["deadpan"] },
+      { season: 8, episode: 4, title: "The One with the Videotape", scene: "Central Perk",
+        text: "Does this look like something a paleontologist's wife would wear?", tags: ["sarcasm"] },
+    ],
+    Monica: [
+      { season: 1, episode: 1, title: "The Pilot", scene: "Monica's apartment",
+        text: "Welcome to the real world. It sucks. You're gonna love it.", tags: ["sarcasm", "irony"] },
+      { season: 3, episode: 9, title: "The One with the Football", scene: "The park",
+        text: "THIS IS FOR THE TROPHY!", tags: ["slapstick"] },
+      { season: 5, episode: 8, title: "The One with All the Thanksgivings", scene: "Monica's apartment",
+        text: "Fine! Judge all you want, but... married a lesbian, left a man at the altar, fell in love with a gay ice dancer...", tags: ["irony", "self-deprecating"] },
+    ],
+    Chandler: [
+      { season: 1, episode: 6, title: "The One with the Butt", scene: "Central Perk",
+        text: "I'm not great at the advice. Can I interest you in a sarcastic comment?", tags: ["sarcasm", "self-deprecating"] },
+      { season: 2, episode: 3, title: "The One Where Heckles Dies", scene: "Mr. Heckles' apartment",
+        text: "Could this BE any more of a day?", tags: ["sarcasm"] },
+      { season: 4, episode: 12, title: "The One with the Embryos", scene: "Monica's apartment",
+        text: "Miss Chanandler Bong!", tags: ["absurd", "wordplay"] },
+      { season: 6, episode: 25, title: "The One with the Proposal", scene: "Monica's apartment",
+        text: "You make me happier than I ever thought I could be. And if you let me, I'll spend the rest of my life trying to make you feel the same way.", tags: [] },
+    ],
+    Joey: [
+      { season: 1, episode: 3, title: "The One with the Thumb", scene: "Central Perk",
+        text: "How you doin'?", tags: ["deadpan"] },
+      { season: 2, episode: 16, title: "The One Where Joey Moves Out", scene: "Joey's apartment",
+        text: "Joey doesn't share food!", tags: ["slapstick", "absurd"] },
+      { season: 8, episode: 9, title: "The One with the Rumor", scene: "Monica's apartment",
+        text: "Here come the meat sweats.", tags: ["slapstick", "self-deprecating"] },
+      { season: 10, episode: 6, title: "The One with Ross's Grant", scene: "Joey's apartment",
+        text: "It's a moo point. It's like a cow's opinion. It doesn't matter. It's moo.", tags: ["wordplay", "absurd"] },
+    ],
+    Phoebe: [
+      { season: 2, episode: 6, title: "The One with the Baby on the Bus", scene: "Central Perk",
+        text: "Smelly cat, smelly cat, what are they feeding you?", tags: ["absurd"] },
+      { season: 5, episode: 14, title: "The One Where Everybody Finds Out", scene: "Ugly Naked Guy's apartment",
+        text: "MY EYES! MY EYES!", tags: ["slapstick"] },
+      { season: 7, episode: 1, title: "The One with Monica's Thunder", scene: "Central Perk",
+        text: "They don't know that we know they know we know.", tags: ["wordplay", "absurd"] },
+      { season: 10, episode: 2, title: "The One Where Ross Is Fine", scene: "Monica's apartment",
+        text: "I wish I could, but I don't want to.", tags: ["deadpan", "sarcasm"] },
+    ]
+  };
+
+  const charColors = {
+    Ross: 'var(--ross)', Rachel: 'var(--rachel)', Monica: 'var(--monica)',
+    Chandler: 'var(--chandler)', Joey: 'var(--joey)', Phoebe: 'var(--phoebe)'
+  };
+
+  const charFullNames = {
+    Ross: 'Ross Geller', Rachel: 'Rachel Green', Monica: 'Monica Geller',
+    Chandler: 'Chandler Bing', Joey: 'Joey Tribbiani', Phoebe: 'Phoebe Buffay'
+  };
+
+  let currentChar = 'Ross';
+
+  // ---- Navigation ----
+  function selectCharacter(name) {
+    currentChar = name;
+    showSearchPage(name);
+  }
+
+  function showSearchPage(name) {
+    document.getElementById('homepage').classList.remove('active');
+    const sp = document.getElementById('searchpage');
+    sp.classList.add('active', 'fade-in');
+    document.body.style.background = 'var(--bg)';
+
+    // Update header
+    document.getElementById('charAvatar').style.background = charColors[name];
+    document.getElementById('charAvatar').textContent = name[0];
+    document.getElementById('charName').textContent = charFullNames[name];
+    document.getElementById('statUtterances').textContent = `${allData[name].length} utterances (demo)`;
+
+    // Update tabs
+    document.querySelectorAll('.char-tab').forEach(t => {
+      t.classList.toggle('active', t.dataset.char === name);
+    });
+
+    // Reset filters
+    document.getElementById('searchInput').value = '';
+    document.getElementById('seasonFilter').value = '';
+    document.getElementById('annotationFilter').value = '';
+
+    filterResults();
+  }
+
+  function goHome() {
+    document.getElementById('searchpage').classList.remove('active', 'fade-in');
+    document.getElementById('homepage').classList.add('active');
+    document.body.style.background = 'var(--perk-brown)';
+  }
+
+  function switchChar(name) {
+    currentChar = name;
+    showSearchPage(name);
+  }
+
+  // ---- Filtering ----
+  function getTagClass(tag) {
+    const map = {
+      'irony': 'tag-irony', 'slapstick': 'tag-slapstick', 'wordplay': 'tag-wordplay',
+      'sarcasm': 'tag-sarcasm', 'deadpan': 'tag-deadpan', 'absurd': 'tag-absurd',
+      'self-deprecating': 'tag-self-deprecating', 'none': 'tag-none'
+    };
+    return map[tag] || 'tag-none';
+  }
+
+  function renderCard(item, searchTerm) {
+    let dialogueHTML = item.text;
+    if (searchTerm) {
+      const regex = new RegExp(`(${searchTerm.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})`, 'gi');
+      dialogueHTML = item.text.replace(regex, '<span class="highlight">$1</span>');
+    }
+
+    const tagsHTML = item.tags.length > 0
+      ? item.tags.map(t => `<span class="tag ${getTagClass(t)}">${t}</span>`).join('')
+      : '<span class="tag tag-none">none</span>';
+
+    return `
+      <div class="utterance-card">
+        <div class="card-top">
+          <div class="card-meta">
+            <span class="card-episode">S${String(item.season).padStart(2,'0')}E${String(item.episode).padStart(2,'0')}</span>
+            <span class="card-scene">${item.title} &mdash; ${item.scene}</span>
+          </div>
+          <div class="card-tags">${tagsHTML}</div>
+        </div>
+        <div class="card-dialogue">${dialogueHTML}</div>
+      </div>
+    `;
+  }
+
+  function filterResults() {
+    const searchTerm = document.getElementById('searchInput').value.toLowerCase();
+    const season = document.getElementById('seasonFilter').value;
+    const annotation = document.getElementById('annotationFilter').value;
+
+    const data = allData[currentChar] || [];
+
+    let filtered = data.filter(item => {
+      if (searchTerm && !item.text.toLowerCase().includes(searchTerm)) return false;
+      if (season && item.season !== parseInt(season)) return false;
+      if (annotation) {
+        if (annotation === 'none' && item.tags.length > 0) return false;
+        if (annotation !== 'none' && !item.tags.includes(annotation)) return false;
+      }
+      return true;
+    });
+
+    const container = document.getElementById('resultsContainer');
+    const countEl = document.getElementById('resultCount');
+
+    if (filtered.length === 0) {
+      container.innerHTML = `
+        <div class="empty-state">
+          <div class="icon">&#9749;</div>
+          <p>No matching lines found. Try adjusting your filters.</p>
+        </div>
+      `;
+      countEl.textContent = 'No results';
+    } else {
+      container.innerHTML = filtered.map(item => renderCard(item, searchTerm)).join('');
+      countEl.textContent = `Showing ${filtered.length} of ${data.length} utterances (demo)`;
+    }
+  }
+</script>
+
+</body>
+</html>
