@@ -1,4 +1,4 @@
-# CLOX_523_Project: Humor Mechanism in the TV Sitcom Friends
+# COLX_523_Project: Humor Mechanism in the TV Sitcom Friends
 
 **Team Members:** Agnes Tseng, Lillian Ting, Infinity Fu, Vincent Yi
 University of British Columbia
@@ -22,22 +22,22 @@ The main goal of this corpus is to support computational and corpus-based analys
 ## Repo Structure ##
 
 The project repository is organized as follows:
-- `data`
-    - `annotations`
+- `data/`
+    - `annotations/`
         - `annotation_infinity.json`
         - `annotator_agnes.json`
         - `annotator_lillian.json`
         - `annotator_vincent.json`
         - `friends_annotated_llm.json`: Combined annotation file with labels from LLM and human annotators.
-    - `corpus`
+    - `corpus/`
         - `friends_corpus.json`
-    - `episodes`: raw data from each episode
-    - `pilot_annotations`
+    - `episodes/`: raw data from each episode
+    - `pilot_annotations/`
         - `friends_s1_annotated.json`
-    - `raw`
+    - `raw/`
         - `friends_transcripts.tsv`
     - `friends_transcript.csv`
-- `Annotation_Tool`: Tools to be used in annotation
+- `Annotation_Tool/`: Tools to be used in annotation
     - `annotation_tool.jsx`
     - `user_manual.pdf`
 - `documentation/`: Project documentation, including the proposal and Teamwork Contract.
@@ -49,6 +49,10 @@ The project repository is organized as follows:
     - `Annotation_Plan.md`
     - `iaa_analysis.md`
     - `Annotation Writeup.md`
+    - `interface_plan.md`
+    - `img/`: Contains screenshots of the demo interface
+        - `mockup_of_interface_1.png`
+        - `mockup_of_interface_2.png`
 - `src/`: Core source code for the project.
     - `iaa_human_llm.py`: code for Interannotator agreement analysis
     - `merge_annotations.py`: merge annotations from 4 annotators
