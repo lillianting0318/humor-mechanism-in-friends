@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Friends Corpus Explorer</title>
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Gabarito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body style="background: var(--bg);">
+
+<div id="searchpage" style="display:block; min-height:100vh; background:var(--bg);">
+  <div class="topbar">
+  <div class="topbar-left">
+    <button class="back-btn" onclick="goHome()"><span class="back-arrow">&#8592;</span> Home</button>
+    <span class="topbar-title">F.R.I.E.N.D.S</span>
+  </div>
+  <div class="topbar-right">
+    <button class="char-tab" data-char="Ross" onclick="switchChar('Ross')">Ross</button>
+    <button class="char-tab" data-char="Rachel" onclick="switchChar('Rachel')">Rachel</button>
+    <button class="char-tab" data-char="Monica" onclick="switchChar('Monica')">Monica</button>
+    <button class="char-tab" data-char="Chandler" onclick="switchChar('Chandler')">Chandler</button>
+    <button class="char-tab" data-char="Joey" onclick="switchChar('Joey')">Joey</button>
+    <button class="char-tab" data-char="Phoebe" onclick="switchChar('Phoebe')">Phoebe</button>
+  </div>
+</div>
+
+<div class="char-header">
+  <div class="char-avatar" id="charAvatar">
+  <img id="charAvatarImg" src="img/all_characters.png" alt="Character avatar">
+  </div>
+  <div class="char-header-info">
+    <h2 id="charName">All Characters</h2>
+    <div class="stats">
+      <!-- <span id="statUtterances">Search results across the whole corpus</span> -->
+      <span>Seasons 1 – 10</span>
+    </div>
+  </div>
+</div>
+
+<form class="controls" onsubmit="handleSearch(event)">
+  <div class="search-box">
+    <span class="search-icon">&#128269;</span>
+    <input type="text" id="searchInput" placeholder="Search dialogue..." oninput="filterResults()">
+  </div>
+  
+  <select class="filter-select" id="seasonFilter" onchange="filterResults()">
+    <option value="">All Seasons</option>
+    <option value="1">Season 1</option>
+    <option value="2">Season 2</option>
+    <option value="3">Season 3</option>
+    <option value="4">Season 4</option>
+    <option value="5">Season 5</option>
+    <option value="6">Season 6</option>
+    <option value="7">Season 7</option>
+    <option value="8">Season 8</option>
+    <option value="9">Season 9</option>
+    <option value="10">Season 10</option>
+  </select>
+
+  <select class="filter-select" id="annotationFilter" onchange="filterResults()">
+    <option value="">All Annotations</option>
+    <option value="sarcasm/irony">Sarcasm / Irony</option>
+    <option value="teasing/banter">Teasing / Banter</option>
+    <option value="self-deprecating">Self-deprecating</option>
+    <option value="pun">Pun</option>
+    <option value="other">Other</option>
+    <option value="none">No humor label</option>
+    <option value="unannotated">Not annotated</option>
+  </select>
+</form>
+
+<div class="result-count" id="resultCount"></div>
+<div class="results" id="resultsContainer">
+  <p class="empty-state">Start typing to explore the corpus...</p>
+</div>
+<div class="pagination" id="pagination"></div>
+
+<script src="search.js"></script>
+
+
+</body>
+</html>
