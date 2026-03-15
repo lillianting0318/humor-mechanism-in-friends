@@ -1,158 +1,232 @@
+---
+editor_options: 
+  markdown: 
+    wrap: 72
+---
+
 # COLX_523_Project: Humor Mechanism in the TV Sitcom Friends
 
 **Team Members:** Agnes Tseng, Lillian Ting, Infinity Fu, Vincent Yi
 University of British Columbia
 
-## Introduction ##	
-In this project, we aim to build a corpus from the television sitcom Friends, focusing on how humor is realized in multi-speaker conversational contexts. The corpus will be derived from episode transcripts and organized at the utterance level, where each speaker's turn is treated as a separate unit. During preprocessing, we will preserve key structural information from the original transcripts, including speaker identity, season and episode numbers, and turn order. Where available, we will also retain useful non-dialogue information such as stage directions. This structured representation will allow the corpus to be searched and analyzed not only by text content, but also by conversational context.
+## Introduction
 
-Humor mechanisms<sup>[1][2]</sup> refer to the discourse and pragmatic strategies through which an utterance becomes humorous. In conversational sitcom dialogue, these mechanisms are characterized by their functions, such as:
-- Sarcasm / irony<sup>[3]</sup>
-- Teasing / banter (playful, often face-threatening<sup>[4]</sup> targeting of a conversational partner)
-- Wordplay (punning, ambiguity)
-- Incongruity<sup>[5]</sup> (humor arising from an unexpected shift in meaning, topic, or social expectation)
-- Misunderstanding / miscommunication
-- Self-deprecation
-- etc.
+In this project, we aim to build a corpus from the television sitcom
+Friends, focusing on how humor is realized in multi-speaker
+conversational contexts. The corpus will be derived from episode
+transcripts and organized at the utterance level, where each speaker's
+turn is treated as a separate unit. During preprocessing, we will
+preserve key structural information from the original transcripts,
+including speaker identity, season and episode numbers, and turn order.
+Where available, we will also retain useful non-dialogue information
+such as stage directions. This structured representation will allow the
+corpus to be searched and analyzed not only by text content, but also by
+conversational context.
 
-They are of particular interest because a single line may rely on more than one strategy, and mechanisms can be treated as potentially multi-label categories, grounded in both the utterance and the surrounding conversational context (e.g., prior turns, character relationships, and stage directions).
+Humor mechanisms<sup>[1][2]</sup> refer to the discourse and pragmatic
+strategies through which an utterance becomes humorous. In
+conversational sitcom dialogue, these mechanisms are characterized by
+their functions, such as: - Sarcasm / irony<sup>[3]</sup> - Teasing /
+banter (playful, often face-threatening<sup>[4]</sup> targeting of a
+conversational partner) - Wordplay (punning, ambiguity) -
+Incongruity<sup>[5]</sup> (humor arising from an unexpected shift in
+meaning, topic, or social expectation) - Misunderstanding /
+miscommunication - Self-deprecation - etc.
 
-The main goal of this corpus is to support computational and corpus-based analysis of humor in dialogue. Humor in sitcoms is often context-dependent and relies on interpersonal pragmatic cues. Compared with datasets that focus on isolated jokes, sitcom transcripts provide recurring characters and sustained conversational interactions, which makes them well-suited for studying how humor functions in discourse. We plan to annotate humor mechanisms at the utterance level, which will make the corpus useful for exploratory linguistic analysis as well as for training and evaluating humor detection models.
+They are of particular interest because a single line may rely on more
+than one strategy, and mechanisms can be treated as potentially
+multi-label categories, grounded in both the utterance and the
+surrounding conversational context (e.g., prior turns, character
+relationships, and stage directions).
 
-## Repo Structure ##
+The main goal of this corpus is to support computational and
+corpus-based analysis of humor in dialogue. Humor in sitcoms is often
+context-dependent and relies on interpersonal pragmatic cues. Compared
+with datasets that focus on isolated jokes, sitcom transcripts provide
+recurring characters and sustained conversational interactions, which
+makes them well-suited for studying how humor functions in discourse. We
+plan to annotate humor mechanisms at the utterance level, which will
+make the corpus useful for exploratory linguistic analysis as well as
+for training and evaluating humor detection models.
 
-The project repository is organized as follows:
-- `data/`
-    - `annotations/`
-        - `annotation_infinity.json`
-        - `annotator_agnes.json`
-        - `annotator_lillian.json`
-        - `annotator_vincent.json`
-        - `friends_annotated_llm.json`: Combined annotation file with labels from LLM and human annotators.
-    - `corpus/`
-        - `friends_corpus.json`
-    - `episodes/`: raw data from each episode
-    - `pilot_annotations/`
-        - `friends_s1_annotated.json`
-    - `raw/`
-        - `friends_transcripts.tsv`
-    - `friends_transcript.csv`
-- `Annotation_Tool/`: Tools to be used in annotation
-    - `annotation_tool.jsx`
-    - `user_manual.pdf`
-- `documentation/`: Project documentation, including the proposal and Teamwork Contract.
-    - `Project_Proposal.md`
-    - `Teamwork_Contract.md`
-    - `corpus_README.md`
-    - `corpus_algorithm.md`
-    - `Annotation_Guideline.md`
-    - `Annotation_Plan.md`
-    - `iaa_analysis.md`
-    - `Annotation Writeup.md`
-    - `interface_plan.md`
-    - `img/`: Contains screenshots of the demo interface
-        - `mockup_of_interface_1.png`
-        - `mockup_of_interface_2.png`
-- `src/`: Core source code for the project.
-    - `iaa_human_llm.py`: code for Interannotator agreement analysis
-    - `merge_annotations.py`: merge annotations from 4 annotators
-    - `scrape_friends.py`
-    - `scraper.py`
-    - `demo_interface.html`: A demo of our proposed interface
-- `LICENSE`
-- `README.md`: Project overview, setup instructions
-- `.gitignore`
+## Repo Structure
 
+The project repository is organized as follows: - `data/` -
+`annotations/` - `annotation_infinity.json` - `annotator_agnes.json` -
+`annotator_lillian.json` - `annotator_vincent.json` -
+`friends_annotated_llm.json`: Combined annotation file with labels from
+LLM and human annotators. - `corpus/` - `friends_corpus.json` -
+`episodes/`: raw data from each episode - `pilot_annotations/` -
+`friends_s1_annotated.json` - `raw/` - `friends_transcripts.tsv` -
+`friends_transcript.csv` - `Annotation_Tool/`: Tools to be used in
+annotation - `annotation_tool.jsx` - `user_manual.pdf` -
+`documentation/`: Project documentation, including the proposal and
+Teamwork Contract. - `Project_Proposal.md` - `Teamwork_Contract.md` -
+`corpus_README.md` - `corpus_algorithm.md` - `Annotation_Guideline.md` -
+`Annotation_Plan.md` - `iaa_analysis.md` - `Annotation Writeup.md` -
+`interface_plan.md` - `img/`: Contains screenshots of the demo
+interface - `mockup_of_interface_1.png` - `mockup_of_interface_2.png` -
+`src/`: Core source code for the project. - `iaa_human_llm.py`: code for
+Interannotator agreement analysis - `merge_annotations.py`: merge
+annotations from 4 annotators - `scrape_friends.py` - `scraper.py` -
+`demo_interface.html`: A demo of our proposed interface - `LICENSE` -
+`README.md`: Project overview, setup instructions - `.gitignore`
 
-## Data Source ##
-Our corpus is constructed from multiple sources of Friends television transcripts.
+## Data Source
 
-1. Primary transcript source (to be scraped by us):
-We will collect episode transcripts of Friends through our own web scraper from publicly available transcript websites, such as:
+Our corpus is constructed from multiple sources of Friends television
+transcripts.
 
-    - https://fangj.github.io/friends/
+1.  Primary transcript source (to be scraped by us): We will collect
+    episode transcripts of Friends through our own web scraper from
+    publicly available transcript websites, such as:
 
-    - https://www.livesinabox.com/friends/
+    -   <https://fangj.github.io/friends/>
 
-    These websites provide full episode transcripts organized by season and episode. We wrote a scraper for the 1<sup>st</sup> website, and it seemed to work well.
+    -   <https://www.livesinabox.com/friends/>
 
-2. Existing structured corpus (secondary source):
+    These websites provide full episode transcripts organized by season
+    and episode. We wrote a scraper for the 1<sup>st</sup> website, and
+    it seemed to work well.
+
+2.  Existing structured corpus (secondary source):
 
     We also make use of the structured Friends dataset available in:
-Character Mining Repository:
+    Character Mining Repository:
 
-    - https://github.com/emorynlp/character-mining
+    -   <https://github.com/emorynlp/character-mining>
 
     ConvoKit Friends Corpus documentation:
 
-    - https://convokit.cornell.edu/documentation/friends.html
+    -   <https://convokit.cornell.edu/documentation/friends.html>
 
-The Character Mining repository provides multi-party dialogue data derived from Friends, including speaker identity and conversational structure. The ConvoKit Friends Corpus offers a processed conversational format suitable for computational analysis. For the POC stage, we use a structured TSV export to simplify episode-level filtering and validation. The original transcripts collected via web scraping will be preserved separately in plain text or HTML format to maintain reproducibility.
+The Character Mining repository provides multi-party dialogue data
+derived from Friends, including speaker identity and conversational
+structure. The ConvoKit Friends Corpus offers a processed conversational
+format suitable for computational analysis. For the POC stage, we use a
+structured TSV export to simplify episode-level filtering and
+validation. The original transcripts collected via web scraping will be
+preserved separately in plain text or HTML format to maintain
+reproducibility.
 
-## Corpus Description ##
-Our corpus consists of English dialogue transcripts from the American television sitcom Friends (NBC, 1994–2004), created by David Crane and Marta Kauffman and written by professional television scriptwriters. The texts are scripted but represent informal, spoken American English. In terms of genre and register, the corpus belongs to situation comedy dialogue, characterized by colloquial language, rapid turn-taking, sarcasm, exaggeration, and humor-driven interaction.
+## Corpus Description
 
-The texts focus on the daily lives, friendships, romantic relationships, and workplace experiences of six main characters living in New York City. Each document corresponds to one episode (236 episodes in total), and transcripts typically range from approximately 5,000 to 10,000 words. The corpus is organized at the utterance level, preserving metadata such as season and episode numbers, speaker identity, and turn order to support discourse and computational analysis of humor.
+Our corpus consists of English dialogue transcripts from the American
+television sitcom Friends (NBC, 1994–2004), created by David Crane and
+Marta Kauffman and written by professional television scriptwriters. The
+texts are scripted but represent informal, spoken American English. In
+terms of genre and register, the corpus belongs to situation comedy
+dialogue, characterized by colloquial language, rapid turn-taking,
+sarcasm, exaggeration, and humor-driven interaction.
 
-## Corpus Scope ##
-In this project, we aim to collect all available episode transcripts from the selected sources. During preprocessing, we will focus primarily on spoken dialogues and exclude or mark non-dialogue content, such as scene descriptions, when appropriate.
-The filtering pipeline will include:
-- Removing formatting artifacts
-- Segmenting transcripts into speaker-level utterances
-- Normalizing speaker names
-- Preserving conversational order
+The texts focus on the daily lives, friendships, romantic relationships,
+and workplace experiences of six main characters living in New York
+City. Each document corresponds to one episode (236 episodes in total),
+and transcripts typically range from approximately 5,000 to 10,000
+words. The corpus is organized at the utterance level, preserving
+metadata such as season and episode numbers, speaker identity, and turn
+order to support discourse and computational analysis of humor.
 
-Based on preliminary estimates (236 episodes x ~3,000 to 4,000 words), the resulting corpus is expected to contain approximately 800,000 to 1,000,000 words, which is comparable in scale to the Brown corpus.
+## Corpus Scope
 
-## Corpus Structure ##
-The corpus follows the natural structure of the Friends transcripts, and we will preserve this structure during preprocessing so that conversational context is maintained.
+In this project, we aim to collect all available episode transcripts
+from the selected sources. During preprocessing, we will focus primarily
+on spoken dialogues and exclude or mark non-dialogue content, such as
+scene descriptions, when appropriate. The filtering pipeline will
+include: - Removing formatting artifacts - Segmenting transcripts into
+speaker-level utterances - Normalizing speaker names - Preserving
+conversational order
 
-At the document level, we will record basic episode information, including: 
-- Season number
-- Episode number
-- Episode title
+Based on preliminary estimates (236 episodes x \~3,000 to 4,000 words),
+the resulting corpus is expected to contain approximately 800,000 to
+1,000,000 words, which is comparable in scale to the Brown corpus.
 
-At the utterance level, each dialogue turn will include: 
-- Speaker name
-- Utterance text
-- Turn order within the episode
-- Humor annotation label (to be annotated)
+## Corpus Structure
 
-Because Friends features recurring characters and multi-party conversations, keeping this structure allows us to examine both language use and interaction patterns across different speakers and episodes.
+The corpus follows the natural structure of the Friends transcripts, and
+we will preserve this structure during preprocessing so that
+conversational context is maintained.
 
-## Initial Annotation Plan ##
-The main annotation task for this project is humor mechanism classification at the utterance level. Instead of simply labeling whether a line is funny, we will focus on capturing how humor is being produced in its conversational context.
-The initial set of humor categories includes:
-- Sarcasm or irony
-- Wordplay or pun
-- Teasing or banter
-- Self-deprecating humor
-- Situational humor
-- Non-humorous
+At the document level, we will record basic episode information,
+including: - Season number - Episode number - Episode title
 
-These categories are preliminary and may be adjusted after we review a sample of the data in the annotation process.
-All team members will participate in the manual annotation. We expect to annotate approximately 1,000 utterances in total (about 250 per member), which should provide a reasonable amount of labeled data while keeping the workload balanced.
+At the utterance level, each dialogue turn will include: - Speaker
+name - Utterance text - Turn order within the episode - Humor annotation
+label (to be annotated)
 
-## Storage Format ##
-The processed corpus will be stored in JSON format, as it handles hierarchical metadata well and is easy to work with in downstream analysis. Each utterance will be saved as a structured record that includes episode information, speaker identity, the utterance text, and the annotations. During early processing and validation, we may use intermediate TSV exports for convenience, but JSON will remain the primary format for the final corpus. The raw transcripts will be kept separately in plain text (or original HTML) to ensure transparency and reproducibility.
+Because Friends features recurring characters and multi-party
+conversations, keeping this structure allows us to examine both language
+use and interaction patterns across different speakers and episodes.
 
-## Research Interest and Application ##
-This corpus is valuable because humor in multi-party dialogue is still less studied than sentence-level sentiment or joke datasets. By focusing on conversational humor in a well-known sitcom, the corpus makes it possible to examine how pragmatic humor strategies play out across turns, speakers, and social contexts.
-The dataset may support a range of applications, such as:
-Computational humor detection
-Dialogue understanding and modeling
-Analysis of sarcasm and pragmatic inference
-Character-specific language profiling
-Training or evaluation data for chatbots or conversational AI systems
-More broadly, the corpus can serve as a structured resource for exploring how humor interacts with discourse context in multi-speaker conversations.
+## Initial Annotation Plan
 
-## Reference: ##
-[1] Raskin, V. (1985). Semantic theory of humor. In Semantic mechanisms of humor (pp. 99–147). Springer. https://doi.org/10.1007/978-94-009-6472-3_4
+The main annotation task for this project is humor mechanism
+classification at the utterance level. Instead of simply labeling
+whether a line is funny, we will focus on capturing how humor is being
+produced in its conversational context. The initial set of humor
+categories includes: - Sarcasm or irony - Wordplay or pun - Teasing or
+banter - Self-deprecating humor - Situational humor - Non-humorous
 
-[2] Norrick, N. R. (2003). Issues in conversational joking. Journal of Pragmatics, 35(9), 1333–1359. https://doi.org/10.1016/S0378-2166(02)00180-7
+These categories are preliminary and may be adjusted after we review a
+sample of the data in the annotation process. All team members will
+participate in the manual annotation. We expect to annotate
+approximately 1,000 utterances in total (about 250 per member), which
+should provide a reasonable amount of labeled data while keeping the
+workload balanced.
 
-[3] Dynel, M. (2023). Irony and humor. In R. W. Gibbs, Jr., & H. L. Colston (Eds.), The Cambridge handbook of irony and thought (pp. 237–254). Cambridge University Press. https://doi.org/10.1017/9781108974004.01
+## Storage Format
 
-[4] Brown, P., & Levinson, S. C. (1987). Politeness: Some universals in language usage. Cambridge University Press.
+The processed corpus will be stored in JSON format, as it handles
+hierarchical metadata well and is easy to work with in downstream
+analysis. Each utterance will be saved as a structured record that
+includes episode information, speaker identity, the utterance text, and
+the annotations. During early processing and validation, we may use
+intermediate TSV exports for convenience, but JSON will remain the
+primary format for the final corpus. The raw transcripts will be kept
+separately in plain text (or original HTML) to ensure transparency and
+reproducibility.
 
-[5 ]Katz, B. F. (1993). A neural resolution of the incongruity-resolution and incongruity theories of humour. Connection Science, 5(1), 59–75. https://doi.org/10.1080/09540099308915685
+## Research Interest and Application
+
+This corpus is valuable because humor in multi-party dialogue is still
+less studied than sentence-level sentiment or joke datasets. By focusing
+on conversational humor in a well-known sitcom, the corpus makes it
+possible to examine how pragmatic humor strategies play out across
+turns, speakers, and social contexts. The dataset may support a range of
+applications, such as: Computational humor detection Dialogue
+understanding and modeling Analysis of sarcasm and pragmatic inference
+Character-specific language profiling Training or evaluation data for
+chatbots or conversational AI systems More broadly, the corpus can serve
+as a structured resource for exploring how humor interacts with
+discourse context in multi-speaker conversations.
+
+## Copyright Acknowledgement
+
+This project uses data from the Friends TV series, which is owned by
+Warner Bros. and NBC. The dialogue corpus was extracted and annotated
+for educational and research purposes as part of a coursework for
+COLX523 Advanced Corpus Linguistics at University of British Columbia.
+All annotations are original work, but the underlying television content
+remains the intellectual property of its copyright holders.
+
+## Reference:
+
+[1] Raskin, V. (1985). Semantic theory of humor. In Semantic mechanisms
+of humor (pp. 99–147). Springer.
+<https://doi.org/10.1007/978-94-009-6472-3_4>
+
+[2] Norrick, N. R. (2003). Issues in conversational joking. Journal of
+Pragmatics, 35(9), 1333–1359.
+[https://doi.org/10.1016/S0378-2166(02)00180-7](https://doi.org/10.1016/S0378-2166(02)00180-7){.uri}
+
+[3] Dynel, M. (2023). Irony and humor. In R. W. Gibbs, Jr., & H. L.
+Colston (Eds.), The Cambridge handbook of irony and thought (pp.
+237–254). Cambridge University Press.
+<https://doi.org/10.1017/9781108974004.01>
+
+[4] Brown, P., & Levinson, S. C. (1987). Politeness: Some universals in
+language usage. Cambridge University Press.
+
+[5 ]Katz, B. F. (1993). A neural resolution of the
+incongruity-resolution and incongruity theories of humour. Connection
+Science, 5(1), 59–75. <https://doi.org/10.1080/09540099308915685>
