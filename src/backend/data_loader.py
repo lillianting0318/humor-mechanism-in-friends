@@ -23,10 +23,12 @@ from pathlib import Path
 from typing import Any
 
 ######################## File paths ######################### 
-_BACKEND_DIR = Path(__file__).parent
-_DATA_DIR = _BACKEND_DIR.parent/"data"
-CORPUS_PATH = _DATA_DIR/"corpus"/"friends_corpus.json"
-ANNOTATED_PATH = _DATA_DIR/"annotations"/"friends_annotated.json"
+_BACKEND_DIR = Path(__file__).resolve().parent
+_PROJECT_ROOT = _BACKEND_DIR.parent.parent
+_DATA_DIR = _PROJECT_ROOT / "data"
+
+CORPUS_PATH = _DATA_DIR / "corpus" / "friends_corpus.json"
+ANNOTATED_PATH = _DATA_DIR / "annotations" / "friends_annotated.json"
 
 
 ######################## Schema & validation ###################
