@@ -1,9 +1,3 @@
----
-editor_options: 
-  markdown: 
-    wrap: 72
----
-
 # COLX_523_Project: Humor Mechanism in the TV Sitcom Friends
 
 **Team Members:** Agnes Tseng, Lillian Ting, Infinity Fu, Vincent Yi
