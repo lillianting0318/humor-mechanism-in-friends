@@ -244,6 +244,18 @@ COLX523 Advanced Corpus Linguistics at University of British Columbia.
 All annotations are original work, but the underlying television content
 remains the intellectual property of its copyright holders.
 
+## Run with Docker
+
+From the project root:
+
+```bash
+docker compose up --build
+```
+Then open:
+- Frontend: http://localhost:3000
+- Backend API: http://localhost:8000
+- API docs: http://localhost:8000/docs
+
 ## Reference:
 
 [1] Raskin, V. (1985). Semantic theory of humor. In Semantic mechanisms

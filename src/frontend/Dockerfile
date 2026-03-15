@@ -1,5 +1,5 @@
 FROM nginx:alpine
 
-COPY . /usr/share/nginx/html
+COPY src/frontend /usr/share/nginx/html
 
 EXPOSE 80
