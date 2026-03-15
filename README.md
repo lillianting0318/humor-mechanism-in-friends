@@ -50,27 +50,68 @@ make the corpus useful for exploratory linguistic analysis as well as
 for training and evaluating humor detection models.
 
 ## Repo Structure
+The project repository is organized as follows:
 
-The project repository is organized as follows: - `data/` -
-`annotations/` - `annotation_infinity.json` - `annotator_agnes.json` -
-`annotator_lillian.json` - `annotator_vincent.json` -
-`friends_annotated_llm.json`: Combined annotation file with labels from
-LLM and human annotators. - `corpus/` - `friends_corpus.json` -
-`episodes/`: raw data from each episode - `pilot_annotations/` -
-`friends_s1_annotated.json` - `raw/` - `friends_transcripts.tsv` -
-`friends_transcript.csv` - `Annotation_Tool/`: Tools to be used in
-annotation - `annotation_tool.jsx` - `user_manual.pdf` -
-`documentation/`: Project documentation, including the proposal and
-Teamwork Contract. - `Project_Proposal.md` - `Teamwork_Contract.md` -
-`corpus_README.md` - `corpus_algorithm.md` - `Annotation_Guideline.md` -
-`Annotation_Plan.md` - `iaa_analysis.md` - `Annotation Writeup.md` -
-`interface_plan.md` - `img/`: Contains screenshots of the demo
-interface - `mockup_of_interface_1.png` - `mockup_of_interface_2.png` -
-`src/`: Core source code for the project. - `iaa_human_llm.py`: code for
-Interannotator agreement analysis - `merge_annotations.py`: merge
-annotations from 4 annotators - `scrape_friends.py` - `scraper.py` -
-`demo_interface.html`: A demo of our proposed interface - `LICENSE` -
-`README.md`: Project overview, setup instructions - `.gitignore`
+- `data/`
+  - `annotations/`
+    - `annotation_infinity.json`
+    - `annotator_agnes.json`
+    - `annotator_lillian.json`
+    - `annotator_vincent.json`
+    - `friends_annotated_llm.json`: Combined annotation file with labels from LLM and human annotators.
+  - `corpus/`
+    - `friends_corpus.json`
+  - `episodes/`: Processed transcripts grouped by episode.
+  - `pilot_annotations/`
+    - `friends_s1_annotated.json`
+  - `raw/`
+    - `episodes/`: Raw scraped episode transcripts.
+    - `index.html`: Source index page used during scraping.
+  - `friends_transcripts.tsv`
+  - `friends_transcripts.csv`
+
+- `Annotation_Tools/`: Tools used during the annotation process.
+  - `annotation_tool.jsx`: React-based annotation interface.
+  - `user_manual.pdf`: Guide for annotators.
+
+- `documentation/`: Project documentation, including the proposal and planning materials.
+  - `Project_Proposal.md`
+  - `Teamwork_Contract.md`
+  - `corpus_README.md`
+  - `corpus_algorithm.md`
+  - `Annotation_Guideline.md`
+  - `Annotation_Plan.md`
+  - `iaa_analysis.md`
+  - `Annotation_Writeup.md`
+  - `interface_plan.md`
+  - `frontend_readme.md`
+  - `img/`: Screenshots and figures used in documentation.
+    - `mockup_of_interface_1.png`
+    - `mockup_of_interface_2.png`
+
+- `src/`: Core source code for the project.
+  - `backend/`: FastAPI backend server.
+    - `main.py`: API entry point.
+    - `search.py`: Dialogue search logic.
+    - `data_loader.py`: Loads corpus and annotation data.
+  - `frontend/`: Web interface for exploring the corpus.
+    - `homepage.html`: Landing page interface.
+    - `homepage.js`: Homepage search logic.
+    - `search.html`: Search results interface.
+    - `search.js`: Result rendering and pagination.
+    - `style.css`: Global styling for the interface.
+    - `img/`: Images used by the frontend.
+  - `iaa_human_llm.py`: Script for inter-annotator agreement analysis.
+  - `merge_annotations.py`: Merges annotations from multiple annotators.
+  - `scrape_friends.py`: Script used to scrape Friends transcripts.
+  - `scraper.py`: Supporting scraping utilities.
+  - `demo_interface.html`: Prototype interface used in early development.
+
+- `LICENSE`
+
+- `README.md`: Project overview and setup instructions.
+
+- `.gitignore`
 
 ## Data Source
 
