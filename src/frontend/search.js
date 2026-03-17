@@ -76,7 +76,7 @@ function highlightText(text, searchTerm) {
 }
 
 function goHome() {
-  window.location.href = "homepage.html";
+  window.location.href = "/index.html";
 }
 
 function switchChar(name) {
