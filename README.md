@@ -249,7 +249,7 @@ remains the intellectual property of its copyright holders.
 From the project root:
 
 ```bash
-docker compose up --build
+docker compose up
 ```
 Then open:
 - Frontend: http://localhost:3000

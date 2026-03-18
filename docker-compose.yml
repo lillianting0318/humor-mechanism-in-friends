@@ -1,16 +1,12 @@
 services:
   backend:
-    build:
-      context: .
-      dockerfile: src/backend/Dockerfile
+    image: colx_523_project-backend
     container_name: friends-backend
     ports:
       - "8000:8000"
 
   frontend:
-    build:
-      context: .
-      dockerfile: src/frontend/Dockerfile
+    image: colx_523_project-frontend
     container_name: friends-frontend
     ports:
       - "3000:80"
