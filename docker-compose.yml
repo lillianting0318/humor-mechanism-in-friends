@@ -1,6 +1,8 @@
 services:
   backend:
-    image: colx_523_project-backend
+    build:
+      context: .
+      dockerfile: src/backend/Dockerfile
     container_name: friends-backend
     ports:
       - "8000:8000"
@@ -8,7 +10,9 @@ services:
       - ./data:/app/data
 
   frontend:
-    image: colx_523_project-frontend
+    build:
+      context: .
+      dockerfile: src/frontend/Dockerfile
     container_name: friends-frontend
     ports:
       - "3000:80"
