@@ -21,8 +21,8 @@ def split_data(df, dev_size=0.1, test_size=0.1, random_state=42, by='season', ve
     """
 
 
-    if by not in ['season', 'speaker', 'annotation_tag']:
-        raise ValueError("Invalid 'by' parameter. Must be one of 'season', 'speaker', or 'annotation_tag'.")
+    if by not in ['season', 'episode', 'speaker', 'annotation_tag']:
+        raise ValueError("Invalid 'by' parameter. Must be one of 'season', 'episode', 'speaker', or 'annotation_tag'.")
 
     def get_strat_col(df):
         if by == "speaker":
