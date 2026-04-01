@@ -1,5 +1,5 @@
 """
-Tests all combinations of features and C values to find the best config for traditional baseline.
+Tests all combinations of features and C values to find the best config for traditional baseline model.
 
 Ablation dimensions:
     1. Feature combinations: line only / speaker+line / line+char / speaker+line+char
@@ -121,7 +121,7 @@ print(divider)
 for feat_name, C, f1 in results:
     print(f"{feat_name:<35} {C:>6} {f1:>10.3f}")
 
-print(f"\nBest config: features={best_config[0]}, C={best_config[1]}, Macro F1={best_config[2]:.3f}")
+print(f"\nBest config: features = {best_config[0]}, C={best_config[1]}, Macro F1={best_config[2]:.3f}")
 
 # Save to file
 os.makedirs(os.path.join(BASE_DIR, "../../documentation/traditional_baseline"), exist_ok=True)
@@ -136,4 +136,4 @@ with open(results_path, "w") as f:
     for feat_name, C, f1 in results:
         f.write(f"| {feat_name} | {C} | {f1:.3f} |\n")
     
-    f.write(f"\n**Best config:** features=`{best_config[0]}`, C=`{best_config[1]}`, Macro F1=`{best_config[2]:.3f}`\n")
+    f.write(f"\n**Best config:** features = `{best_config[0]}`, C=`{best_config[1]}`, Macro F1=`{best_config[2]:.3f}`\n")

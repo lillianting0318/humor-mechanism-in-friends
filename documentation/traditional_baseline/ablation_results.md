@@ -30,4 +30,4 @@
 | speaker + line + char ngram | 50.0 | 0.183 |
 | speaker + line + char ngram | 100.0 | 0.177 |
 
-**Best config:** features=`speaker + line`, C=`0.1`, Macro F1=`0.220`
+**Best config:** features = `speaker + line`, C=`0.1`, Macro F1=`0.220`

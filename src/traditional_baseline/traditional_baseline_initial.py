@@ -1,5 +1,5 @@
 """
-COLX 581 Sprint 1 - Traditional Baseline Model
+Traditional Baseline Model
 TF-IDF + Logistic Regression for Humor Mechanism Classification
 """
 
