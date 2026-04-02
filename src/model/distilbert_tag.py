@@ -8,9 +8,10 @@ from transformers import (
     Trainer,
 )
 from sklearn.metrics import f1_score
+import json
 
 BASE_DIR = Path(__file__).resolve().parent
-PROJECT_ROOT = BASE_DIR.parent
+PROJECT_ROOT = BASE_DIR.parent.parent
 
 # choose split version here
 SPLIT_DIR = PROJECT_ROOT / "data" / "data_split_tag"
@@ -104,6 +105,17 @@ print("\nDEV RESULTS")
 dev_results = trainer.evaluate(dev_ds)
 print(dev_results)
 
+# save dev results
+results_dir = PROJECT_ROOT / "results" / "distilbert_tag"
+results_dir.mkdir(parents=True, exist_ok=True)
+
+with open(results_dir / "dev_results.json", "w") as f:
+    json.dump(dev_results, f, indent=4)
+
 print("\nTEST RESULTS")
 test_results = trainer.evaluate(test_ds)
 print(test_results)
+
+# save test results
+with open(results_dir / "test_results.json", "w") as f:
+    json.dump(test_results, f, indent=4)
