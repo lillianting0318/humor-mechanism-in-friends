@@ -20,8 +20,12 @@ from sklearn.metrics import classification_report, f1_score, confusion_matrix
 ########################### Step 1: DATA LOADING ###########################
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-train_path = os.path.join(BASE_DIR, "../../data/data_split_tag/train.json")
-dev_path   = os.path.join(BASE_DIR, "../../data/data_split_tag/dev.json")
+PROJECT_DIR = os.path.dirname(BASE_DIR)
+DATA_DIR = os.path.join(PROJECT_DIR, "data")
+RESULTS_DIR = os.path.join(PROJECT_DIR, "results", "traditional_baseline")
+
+train_path = os.path.join(DATA_DIR, "train.json")
+dev_path   = os.path.join(DATA_DIR, "dev.json")
 
 def load_data(filepath):
     with open(filepath, "r") as f:
@@ -97,9 +101,8 @@ print("Labels:", labels_order)
 print(cm)
 
 # save evaluation result
-DOC_DIR = os.path.join(BASE_DIR, "../../documentation/traditional_baseline")
-os.makedirs(DOC_DIR, exist_ok=True)
-results_path = os.path.join(DOC_DIR, "traditional_baseline_final_results.md")
+os.makedirs(RESULTS_DIR, exist_ok=True)
+results_path = os.path.join(RESULTS_DIR, "traditional_baseline_final_results.md")
 
 with open(results_path, "w") as f:
     f.write("# Traditional Baseline (speaker + line, word TF-IDF, C=0.1)\n\n")
@@ -145,7 +148,7 @@ for entry, true_label, pred_label in errors[:20]:
     print(f"True label: {true_label}")
     print(f"Predicted: {pred_label}")
 
-errors_path = os.path.join(DOC_DIR, "traditional_baseline_final_errors.md")
+errors_path = os.path.join(RESULTS_DIR, "traditional_baseline_final_errors.md")
 with open(errors_path, "w") as f:
     f.write("# Traditional Baseline — Misclassified Examples\n\n")
     f.write(f"Total errors: {len(errors)} / {len(dev_labels)}\n\n")

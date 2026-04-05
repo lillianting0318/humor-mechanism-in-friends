@@ -17,10 +17,13 @@ from sklearn.metrics import f1_score
 from scipy.sparse import hstack
 
 ########################### Step 1: DATA LOADING ###########################
-
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-train_path = os.path.join(BASE_DIR, "../../data/data_split_tag/train.json")
-dev_path   = os.path.join(BASE_DIR, "../../data/data_split_tag/dev.json")
+PROJECT_DIR = os.path.dirname(BASE_DIR)
+DATA_DIR = os.path.join(PROJECT_DIR, "data")
+RESULTS_DIR = os.path.join(PROJECT_DIR, "results", "traditional_baseline")
+
+train_path = os.path.join(DATA_DIR, "train.json")
+dev_path   = os.path.join(DATA_DIR, "dev.json")
 
 def load_data(filepath):
     with open(filepath, "r") as f:
@@ -124,8 +127,8 @@ for feat_name, C, f1 in results:
 print(f"\nBest config: features = {best_config[0]}, C={best_config[1]}, Macro F1={best_config[2]:.3f}")
 
 # Save to file
-os.makedirs(os.path.join(BASE_DIR, "../../documentation/traditional_baseline"), exist_ok=True)
-results_path = os.path.join(BASE_DIR, "../../documentation/traditional_baseline/ablation_results.md")
+os.makedirs(RESULTS_DIR, exist_ok=True)
+results_path = os.path.join(RESULTS_DIR, "ablation_results.md")
 
 with open(results_path, "w") as f:
     f.write("# Ablation Study with Traditional Baseline\n\n")
