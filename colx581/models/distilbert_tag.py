@@ -9,12 +9,15 @@ from transformers import (
 )
 from sklearn.metrics import f1_score
 import json
-
+import numpy as np
+import sys
 BASE_DIR = Path(__file__).resolve().parent
-PROJECT_ROOT = BASE_DIR.parent.parent
+PROJECT_ROOT = BASE_DIR.parent 
+sys.path.insert(0, str(PROJECT_ROOT / "scripts"))
+
 
 # choose split version here
-SPLIT_DIR = PROJECT_ROOT / "data" / "data_split_tag"
+SPLIT_DIR = PROJECT_ROOT / "data"
 # SPLIT_DIR = BASE_DIR / "data" / "data_split_tag_balanced"
 
 train_path = SPLIT_DIR / "train.json"
@@ -95,7 +98,7 @@ trainer = Trainer(
     args=training_args,
     train_dataset=train_ds,
     eval_dataset=dev_ds,
-    tokenizer=tokenizer,
+    processing_class=tokenizer,
     compute_metrics=compute_metrics,
 )
 
@@ -119,3 +122,28 @@ print(test_results)
 # save test results
 with open(results_dir / "test_results.json", "w") as f:
     json.dump(test_results, f, indent=4)
+
+
+### DETAILED EVALUATION + ERROR OUTPUT ###
+ 
+sys.path.insert(0, str(PROJECT_ROOT / "scripts"))
+from eval_metrics import evaluate
+
+# Get predictions on dev set
+dev_predictions = trainer.predict(dev_ds)
+dev_preds = dev_predictions.predictions.argmax(axis=1)
+dev_true = np.array(dev_df["label"].tolist())
+ 
+dev_pred_labels = [id2label[p] for p in dev_preds]
+dev_true_labels = [id2label[t] for t in dev_true]
+ 
+# Dev data as list of dicts (for error output)
+dev_data_records = dev_df.to_dict("records")
+ 
+# Run evaluation (prints report + saves results & errors)
+evaluate(
+    y_true=dev_true_labels,
+    y_pred=dev_pred_labels,
+    dev_data=dev_data_records,
+    save_path=str(results_dir / "distilbert_tag_dev_results.md"),
+)

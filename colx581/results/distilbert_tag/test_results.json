@@ -1,8 +1,8 @@
 {
-    "eval_loss": 0.9851377010345459,
-    "eval_macro_f1": 0.18728941559196002,
-    "eval_runtime": 1.5424,
-    "eval_samples_per_second": 125.775,
-    "eval_steps_per_second": 16.208,
+    "eval_loss": 1.107529640197754,
+    "eval_macro_f1": 0.1971248319371186,
+    "eval_runtime": 1.5886,
+    "eval_samples_per_second": 122.124,
+    "eval_steps_per_second": 15.738,
     "epoch": 3.0
 }

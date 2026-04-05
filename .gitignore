@@ -5,3 +5,5 @@ __pycache__/
 .ipynb_checkpoints/
 scraper_v2.py
 poc_extract_episode.py
+.venv/
+results/distilbert_tag/checkpoint-*/
