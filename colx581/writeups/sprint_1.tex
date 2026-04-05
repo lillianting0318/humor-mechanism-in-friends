@@ -1,0 +1,175 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath}
+\usepackage{graphicx}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.8\baselineskip}
+
+\begin{document}
+
+\section*{Sprint 1 Writeup}
+
+\section{Task Definition}
+
+We define the problem as \textbf{utterance-level humor mechanism classification} in sitcom dialogue.
+
+\textbf{Input:} A single utterance from the \textit{Friends} corpus.
+
+\textbf{Output:} A single categorical label representing the humor mechanism. The label set includes:
+\begin{itemize}
+    \item sarcasm/irony
+    \item teasing/banter
+    \item self-deprecating
+    \item pun
+    \item other
+    \item none
+\end{itemize}
+
+This is a supervised multi-class classification task. To avoid conversational leakage, we split the annotated data at the episode level rather than the utterance level. Only annotated episodes are included in the supervised train/dev/test split.
+
+\section{Dataset \& Data Split}
+\subsection{Dataset summary}
+
+The dataset contains 1547 annotated lines of dialogues from Friends, spanning the first two episodes from Seasons 1--4. Each data entry includes four relevant features alongside the script text: season, episode, speaker, and tag (humor type).
+
+\subsection{Data split strategy}
+
+We split the dataset into 80\% train, 10\% validation, and 10\% test sets.
+
+We experimented with stratified splits based on each of the four features. Since model performance was similar across all strategies, we selected episode-based splitting as our final setup. The random seed is set to 42 for reproducibility.
+
+
+\section{Baseline Models}
+
+\subsection{Model 1}
+We use a TF-IDF + Logistic Regression model as our traditional baseline, since it provides a simple and stable starting point for our relatively small and imbalanced dataset. Each utterance is represented using word-level TF-IDF features with unigrams and bigrams. We also include the speaker name as part of the input, as our ablation results show that this consistently improves performance compared to using the line alone. This suggests that humor mechanisms may partly depend on the speaker.
+
+We also explore different feature combinations and values of the regularization strength (C) to examine how these design choices affect performance. To address label imbalance, we apply class weighting during training and use a sufficiently large number of iterations to ensure convergence.
+
+\subsection{Model 2}
+
+We use a pretrained \textbf{DistilBERT} model for utterance-level classification.
+
+The input to the model is a single utterance (text field \texttt{line}), which is tokenized using the DistilBERT tokenizer with a maximum sequence length of 128.
+
+The model is fine-tuned for a 6-way classification task corresponding to the humor mechanism labels. A classification head is added on top of the pretrained encoder, and the entire model is trained end-to-end.
+
+DistilBERT is chosen as a lightweight transformer baseline due to its strong performance on text classification tasks and its efficiency compared to larger models.
+
+\subsection{Training Pipeline}
+
+All models share the same data splits, label ordering, and evaluation metric to ensure fair comparison. The general pipeline consists of four stages:
+
+\textbf{Stage 1:} Load pre-split train, dev, and test JSON files. Labels are mapped to integer IDs using a consistent mapping across models.
+
+\textbf{Stage 2:} Convert text into numerical features.
+\begin{itemize}
+    \item Neural models: tokenization with truncation and padding
+    \item Baseline model: TF-IDF vectorization with unigrams and bigrams
+\end{itemize}
+
+\textbf{Stage 3:} Train and evaluate on the dev set.
+\begin{itemize}
+    \item Neural models: evaluated per epoch using HuggingFace Trainer
+    \item Baseline model: compared across configurations
+\end{itemize}
+
+\textbf{Stage 4:} Final evaluation on dev and test sets, with results saved in JSON format.
+\section*{Evaluation Metrics}
+
+We use macro F1 as our primary metric, since it assigns equal weight to each class regardless of frequency.
+
+This is important because the dataset is imbalanced: the ``none'' class dominates, while categories like ``pun'' and ``self-deprecating'' are relatively rare.
+
+Accuracy alone would be misleading, since predicting ``none'' for all samples could still yield a high score. Macro F1 ensures that performance on minority classes is properly reflected.
+
+
+
+\section{Results}
+
+\begin{center}
+\begin{tabular}{|l|c|c|c|}
+\hline
+\textbf{Model} & \textbf{Macro F1} & \textbf{Weighted F1} & \textbf{Accuracy} \\
+\hline
+TF-IDF + LR (line only, $C$=1.0) & 0.199 & 0.566 & 0.544 \\
+TF-IDF + LR (speaker+line, $C$=0.1) & \textbf{0.220} & 0.529 & 0.477 \\
+DistilBERT & 0.197 & 0.629 & 0.689 \\
+\hline
+\end{tabular}
+\end{center}
+
+All models achieve Macro F1 $<$ 0.25, confirming the difficulty of utterance-level humor mechanism classification. The TF-IDF baseline with speaker+line features performs best on Macro F1 (0.220). Ablation shows that speaker identity improves performance (0.199 $\to$ 0.220) and stronger regularization ($C$=0.1) suits the small training set better; character n-grams did not help.
+ 
+DistilBERT achieves the highest accuracy (0.689) but the lowest Macro F1 (0.197), because it predicts only \texttt{none} and \texttt{other}---all four remaining classes receive F1 = 0. Its high accuracy simply reflects majority-class dominance. The traditional baseline, trained with \texttt{class\_weight="balanced"}, achieves nonzero recall on every class, explaining its superior Macro F1 despite lower accuracy.
+
+
+\section*{Error Analysis}
+\subsection{Quantitative Overview}
+ 
+The traditional baseline misclassifies 101/193 examples (52.3\%), while DistilBERT misclassifies 60/193 (31.1\%). Their error patterns are opposite: the baseline \textit{over-predicts} humor (58 \texttt{none} utterances mislabeled as humor), while DistilBERT \textit{under-predicts} it (39 humorous utterances collapsed into \texttt{none}).
+ 
+\subsection{Context-Dependent Sarcasm}
+ 
+Sarcasm is the hardest category for both models. The baseline detects only 1/12 sarcastic utterances (recall = 8.3\%); DistilBERT detects none. Many sarcastic lines are surface-identical to sincere speech---e.g., \textit{``You're welcome''} (Monica), \textit{``Ohh! That's so great!''} (Rachel)---and require preceding dialogue context to interpret. This is a fundamental limitation of single-utterance modeling.
+ 
+\subsection{Short Utterances}
+ 
+Lines with $\leq$5 words account for 29.7\% of baseline errors. Utterances like \textit{``Thank you''} and \textit{``That's right''} carry too few lexical signals for TF-IDF. DistilBERT handles these better (18.3\% of errors), as pretrained representations encode more information per token.
+ 
+\subsection{Stage Direction Cues}
+ 
+28.7\% of baseline errors contain parenthetical stage directions (e.g., \textit{(deadpan)}, \textit{(scornful)}). These are strong humor indicators but neither model exploits them effectively.
+ 
+\subsection{Speaker-Specific Patterns}
+ 
+Chandler and Joey account for nearly half of baseline errors (49/101). Chandler's sarcasm is context-dependent and undetectable from text alone. Joey's non-humorous lines are frequently misclassified as humor, suggesting the speaker feature introduces an over-generalized prior.
+
+
+\subsection{Representative Error Examples}
+ 
+Table~\ref{tab:errors} presents selected misclassified examples that illustrate the error patterns discussed above.
+ 
+\begin{center}
+\small
+\begin{tabular}{|p{1.2cm}|p{5.8cm}|l|l|l|}
+\hline
+\textbf{Speaker} & \textbf{Utterance} & \textbf{True} & \textbf{Baseline} & \textbf{DistilBERT} \\
+\hline
+\multicolumn{5}{|l|}{\textit{Context-dependent sarcasm (missed by both models)}} \\
+\hline
+Monica & ``You're welcome.'' & sarcasm & none & none \\
+Rachel & ``Ohh! That's so great!'' & sarcasm & none & none \\
+Chandler & ``(deadpan) Yes, and we're very excited about it.'' & sarcasm & other & none \\
+Chandler & ``And yet you're surprisingly upbeat.'' & sarcasm & other & other \\
+\hline
+\multicolumn{5}{|l|}{\textit{Non-humorous lines misclassified as humor (baseline false positives)}} \\
+\hline
+Joey & ``Morning, Paul.'' & none & teasing & none \\
+Rachel & ``You really need to get some sleep, honey.'' & none & pun & none \\
+Chandler & ``(looks at him) Nooo.'' & none & self-dep. & none \\
+\hline
+\multicolumn{5}{|l|}{\textit{Humorous lines collapsed into none (DistilBERT false negatives)}} \\
+\hline
+Phoebe & ``Hummus. I got the hummus.'' & pun & none & none \\
+Chandler & ``Hey, sweetums.'' & teasing & none & none \\
+Joey & ``I'm sorry man, I tired, I really did.'' & self-dep. & none & none \\
+Ross & ``(yelling) WE WERE ON A BREAK!!!!'' & other & none & none \\
+\hline
+\multicolumn{5}{|l|}{\textit{Stage direction cues not exploited}} \\
+\hline
+Joey & ``(sarcastically) Good morning.'' & none & teasing & none \\
+Ross & ``(scornful) Grab a spoon. Do you know how long...'' & sarcasm & other & other \\
+\hline
+\end{tabular}
+\label{tab:errors}
+\end{center}
+
+
+\subsection{Summary}
+ 
+Three key findings emerge: (1) sarcasm detection requires conversational context beyond a single utterance; (2) explicit class-imbalance handling is critical---without it, DistilBERT collapses to majority-class prediction; (3) speaker identity is a double-edged feature that captures character-specific patterns but also introduces false positives.
+
+
+\end{document}
