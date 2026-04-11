@@ -28,7 +28,7 @@ if torch.cuda.is_available():
 USE_CONTEXT = True  # set to True to use lightweight speaker context
 
 # choose split version here
-SPLIT_MODE = "episode" # change to season or episode 
+SPLIT_MODE = "episode"
 if SPLIT_MODE == "episode":
     SPLIT_DIR = PROJECT_ROOT / "data" / "data_split_by_episode"
 elif SPLIT_MODE == "season":
@@ -68,7 +68,7 @@ for split_df, name in [(train_df, "train"), (dev_df, "dev"), (test_df, "test")]:
 # use the simpler utterance-only baseline by default; keep lightweight context as an option
 if USE_CONTEXT:
     for split_df, name in [(train_df, "train"), (dev_df, "dev"), (test_df, "test")]:
-        required_context_cols = {"prev_speaker", "line", "next_speaker"}
+        required_context_cols = {"line"}
         missing_context_cols = required_context_cols - set(split_df.columns)
         if missing_context_cols:
             raise ValueError(
@@ -76,12 +76,18 @@ if USE_CONTEXT:
                 f"Available columns: {split_df.columns.tolist()}"
             )
 
+        if "prev_line" in split_df.columns:
+            prev_context = split_df["prev_line"].fillna("").astype(str)
+        elif "prev_speaker" in split_df.columns:
+            prev_context = split_df["prev_speaker"].fillna("unknown").astype(str)
+        else:
+            prev_context = pd.Series("", index=split_df.index)
+
         split_df["input_text"] = (
-            split_df["prev_speaker"].fillna("unknown").astype(str)
-            + " : "
+            "[PREV] "
+            + prev_context
+            + " [CURR] "
             + split_df["line"].fillna("").astype(str)
-            + " : "
-            + split_df["next_speaker"].fillna("unknown").astype(str)
         )
     TEXT_COL = "input_text"
 else:
