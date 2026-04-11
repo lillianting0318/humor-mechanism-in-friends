@@ -1,9 +1,7 @@
 """
-Traditional Baseline Model Sprint 2
+Traditional Baseline Model (episode version TF-IDF(spearker+line) + Mpnet embedding(line) + LR
 TF-IDF + MPNet embeddings + Logistic Regression for Humor Mechanism Classification
-
-Best config from ablation (ablation.py):
-    - Feature: speaker + line, word-level TF-IDF
+    - Feature: speaker + line, word-level TF-IDF, line, sentence embedding, MPNet
     - Model: Logistic Regression, class_weight='balanced'
 """
 
@@ -21,7 +19,7 @@ from scipy.sparse import csr_matrix, hstack
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 PROJECT_DIR = os.path.dirname(BASE_DIR)
-DATA_DIR = os.path.join(PROJECT_DIR, "data")
+DATA_DIR = os.path.join(PROJECT_DIR, "data/data_split_by_episode")
 RESULTS_DIR = os.path.join(PROJECT_DIR, "results", "traditional_baseline")
 
 train_path = os.path.join(DATA_DIR, "train.json")
@@ -112,14 +110,32 @@ print(f"Best coarse Macro F1 = {best_coarse_f1:.3f}")
 
 
 def get_fine_grid(best_c):
-    if best_c <= 0.05:
-        return [0.01, 0.02, 0.03, 0.05, 0.08, 0.1]
+    if best_c <= 0.03:
+        return [0.01, 0.02, 0.03, 0.05, 0.08]
+
+    elif best_c <= 0.05:
+        return [0.02, 0.03, 0.05, 0.08, 0.1]
+
     elif best_c <= 0.1:
-        return [0.03, 0.05, 0.08, 0.1, 0.15, 0.2, 0.3]
+        return [0.05, 0.08, 0.1, 0.15, 0.2, 0.3]
+
+    elif best_c <= 0.3:
+        return [0.1, 0.15, 0.2, 0.3, 0.4, 0.5]
+
     elif best_c <= 0.5:
-        return [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 1.0]
+        return [0.2, 0.3, 0.4, 0.5, 0.6, 0.8, 1.0]
+
+    elif best_c <= 1.0:
+        return [0.5, 0.7, 0.8, 1.0, 1.2, 1.5, 2.0]
+
+    elif best_c <= 3.0:
+        return [1.0, 1.5, 2.0, 3.0, 4.0, 5.0]
+
+    elif best_c <= 5.0:
+        return [2.0, 3.0, 4.0, 5.0, 6.0, 8.0, 10.0]
+
     else:
-        return [0.3, 0.5, 0.7, 1.0, 1.5, 2.0, 3.0]
+        return [5.0, 8.0, 10.0, 15.0, 20.0]
 
 
 fine_C_values = get_fine_grid(best_coarse_C)
@@ -171,10 +187,10 @@ print(cm)
 
 # save evaluation result
 os.makedirs(RESULTS_DIR, exist_ok=True)
-results_path = os.path.join(RESULTS_DIR, "traditional_baseline_sprint2_results.md")
+results_path = os.path.join(RESULTS_DIR, "traditional_episode_embedding_results.md")
 
 with open(results_path, "w") as f:
-    f.write(f"# Traditional Baseline Sprint 2 (speaker + line TF-IDF + MPNet embeddings, best C={best_C}) \n\n")
+    f.write(f"# Traditional Baseline (episode version: speaker + line TF-IDF + line MPNet embeddings, best C={best_C}) \n\n")
     f.write(f"- Train size: {len(train_data)}\n")
     f.write(f"- Dev size: {len(dev_data)}\n")
     f.write("- Features: speaker + current line (TF-IDF) + current line (MPNet embedding)\n")
@@ -233,9 +249,9 @@ for entry, true_label, pred_label in errors[:20]:
     print(f"True label: {true_label}")
     print(f"Predicted: {pred_label}")
 
-errors_path = os.path.join(RESULTS_DIR, "traditional_baseline_sprint2_errors.md")
+errors_path = os.path.join(RESULTS_DIR, "traditional_episode_embedding_errors.md")
 with open(errors_path, "w") as f:
-    f.write("# Traditional Baseline Sprint 2 — Misclassified Examples (TF-IDF + MPNet)\n\n")
+    f.write("# Traditional baseline speaker + line TF-IDF + line MPNet embeddings — Misclassified Examples \n\n")
     f.write("=" *80 +"\n\n")
     f.write(f"Total errors: {len(errors)} / {len(dev_labels)}\n\n")
     for entry, true_label, pred_label in errors:

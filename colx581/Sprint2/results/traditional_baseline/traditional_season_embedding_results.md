@@ -1,4 +1,4 @@
-# Traditional Baseline Sprint 2 (speaker + line TF-IDF + MPNet embeddings, best C=0.6) 
+# Traditional Baseline (season version, speaker + line TF-IDF + MPNet embeddings, best C=0.6) 
 
 - Train size: 1160
 - Dev size: 193

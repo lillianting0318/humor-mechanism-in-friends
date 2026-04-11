@@ -1,4 +1,4 @@
-# Traditional Baseline Sprint 2 — Misclassified Examples (TF-IDF + MPNet)
+# Traditional Baseline (season version, speaker + line TF-IDF + MPNet embeddings  — Misclassified Examples 
 
 ================================================================================
 
