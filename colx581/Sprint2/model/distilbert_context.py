@@ -68,7 +68,7 @@ for split_df, name in [(train_df, "train"), (dev_df, "dev"), (test_df, "test")]:
 # use the simpler utterance-only baseline by default; keep lightweight context as an option
 if USE_CONTEXT:
     for split_df, name in [(train_df, "train"), (dev_df, "dev"), (test_df, "test")]:
-        required_context_cols = {"line"}
+        required_context_cols = {"speaker", "line"}
         missing_context_cols = required_context_cols - set(split_df.columns)
         if missing_context_cols:
             raise ValueError(
@@ -76,19 +76,23 @@ if USE_CONTEXT:
                 f"Available columns: {split_df.columns.tolist()}"
             )
 
-        if "prev_line" in split_df.columns:
-            prev_context = split_df["prev_line"].fillna("").astype(str)
-        elif "prev_speaker" in split_df.columns:
-            prev_context = split_df["prev_speaker"].fillna("unknown").astype(str)
-        else:
-            prev_context = pd.Series("", index=split_df.index)
+        speaker_text = split_df["speaker"].fillna("unknown").astype(str)
+        line_text = split_df["line"].fillna("").astype(str)
 
-        split_df["input_text"] = (
-            "[PREV] "
-            + prev_context
-            + " [CURR] "
-            + split_df["line"].fillna("").astype(str)
-        )
+        if SPLIT_MODE == "episode":
+            prev_text = split_df["prev_line"].fillna("").astype(str) if "prev_line" in split_df.columns else pd.Series("", index=split_df.index)
+            split_df["input_text"] = (
+                "[SPK] " + speaker_text
+                + " [CURR] " + line_text
+                + " [PREV] " + prev_text
+            )
+        elif SPLIT_MODE == "season":
+            split_df["input_text"] = (
+                "[SPK] " + speaker_text
+                + " [CURR] " + line_text
+            )
+        else:
+            raise ValueError(f"Unsupported SPLIT_MODE: {SPLIT_MODE}")
     TEXT_COL = "input_text"
 else:
     TEXT_COL = "line"
