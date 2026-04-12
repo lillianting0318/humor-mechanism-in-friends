@@ -7,3 +7,4 @@ scraper_v2.py
 poc_extract_episode.py
 .venv/
 results/distilbert_tag/checkpoint-*/
+results/ensemble_distilbert_ckpt/checkpoint-*/
