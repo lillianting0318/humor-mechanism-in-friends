@@ -1,0 +1,283 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{float}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.8\baselineskip}
+
+\title{COLX581 Project: Humor Mechanism in Friends\\Sprint 2 Writeup}
+\author{Agnes, Infinity, Lillian, Vincent}
+\date{April 12, 2026}
+
+\begin{document}
+\maketitle
+\abstract{In Sprint 2, we developed 3 new models: an ensemble combining the TF-IDF+LR \& DistilBert models, a TF-IDF model with sentence embedding, and a DistilBert model with sentence embedding. This report first goes over the implementation details of the three models, followed by a discussion of the results and a comprehensive error analysis. }
+\section{Ensemble Model}
+\subsection{Baseline ensemble}
+The baseline ensemble uses max-confidence scoring to combine the two baselines. For each sample, both TF-IDF+LR and DistilBERT output a probability distribution over all six humor classes, where LR calculate via \texttt{predict\_proba()} and DistilBERT via softmax over logits. The ensemble takes the prediction from whichever model has a higher max probability, as this reflects the model's confidence in its own prediction. We chose this scoring function because the two baselines exhibit complementary error patterns, where LR with \texttt{class\_weight='balanced'} over-predicts minority humor classes, while DistilBERT collapses toward the majority classes \texttt{none} and \texttt{other}. In principle, deferring to the more confident model per sample should leverage LR's sensitivity to humor when it is confident while relying on DistilBERT's stronger majority-class accuracy when it is confident.
+
+\subsection{Fine-tuned ensemble}
+We tested 10 ensemble strategies to address the failure of the baseline max-confidence ensemble. Analysis of per-class F1 revealed that DistilBERT has zero F1 on all four humor classes while LR is the only model capable of detecting humor, and that BERT's overconfident none predictions dominate any simple averaging approach. Strategies ranged from weighted probability averaging, class-aware weighting, and asymmetric model weighting to temperature scaling that softens BERT's overconfident predictions to introduce more disagreement between models. Simple averaging strategies yielded no meaningful improvement because BERT's high none probability still dominated after averaging.
+
+The best-performing strategy combines temperature scaling with LR-priority and a confidence threshold. It first sharpens LR's probability distribution (temperature=0.5) to strengthen its humor signals and softens BERT's distribution (temperature=5.0) to weaken its overconfident none predictions. Then, when LR predicts a humor class with confidence above 0.2, the ensemble trusts LR's prediction; otherwise, it takes the argmax of the averaged scaled probability distributions from both models. This achieved Macro F1 = 0.229 on dev and 0.261 on test, surpassing both individual baselines and the initial ensemble. The tradeoff is lower accuracy (0.523 vs 0.684) due to more none samples being reclassified as humor, but the improvement in Macro F1 confirms better performance on minority classes, consistent with our choice of Macro F1 as the primary metric.
+
+\section{Transfer Learning Models}
+\subsection{Traditional Model with Sentence Embeddings}
+Our initial plan was to extend the baseline model by incorporating conversational context, specifically by adding the previous utterance (\texttt{prev\_line}) as an additional feature. However, the original dataset was constructed using a stratified split by season with random shuffling, which means the sequential order of utterances was not preserved. As a result, it was not possible to reliably construct contextual features in this setting.
+
+Given this limitation, we first focused on improving the model using pre-trained sentence embeddings, which can capture semantic information beyond surface-level n-grams and do not depend on sequential structure. This allowed us to extend the baseline while working within the constraints of the existing dataset. At the same time, since conversational context is likely to be important for humor classification, we created an alternative dataset using an episode-based split. This split preserves the original order of utterances within each episode, making it possible to construct contextual features such as \texttt{prev\_line}.
+We use a TF-IDF + Logistic Regression model as our base framework and extend it with both embedding-based and context-based features under two different data settings. For the stratified split, each input consists of the speaker and the current utterance, and no contextual information is used since the data is shuffled. In this setting, sentence embeddings are computed from the current utterance using the pre-trained \texttt{all-mpnet-base-v2} model, which provides strong general-purpose sentence representations, and are combined with TF-IDF features through feature concatenation.
+
+For the episode-based split, we construct an additional \texttt{prev\_line} field by iterating through each episode in sequence. The previous utterance is attached to the current one and reset at episode boundaries, allowing us to incorporate conversational context into the model. TF-IDF features are computed from the speaker and current utterance, optionally including the previous utterance when context is available, while sentence embeddings are computed either from the current utterance alone or, in a separate variant, from the concatenation of the previous and current utterances.
+
+Based on these two data settings, we implement several model variants in a progressive manner. We first reproduce the baseline using TF-IDF features on the speaker and current utterance, then extend it by incorporating contextual information into the TF-IDF representation, which is only applied in the episode-based split where context is available. We further incorporate embedding-based features in both settings using sentence embeddings computed from the current utterance. In the episode-based split, we extend this by incorporating context into the embeddings, encoding the combination of the previous and current utterances. Finally, we implement a combined model where both TF-IDF and embedding features incorporate contextual information when the data setting supports it.
+
+All models are trained using Logistic Regression with hyperparameter tuning over the regularization parameter $C$.
+
+\subsection{DistilBERT Classifier}
+
+We used DistilBERT as a neural baseline for the classification task. DistilBERT is a lightweight transformer model that provides strong performance while being more efficient than BERT.
+\newline
+\newline
+Each input consists of a single utterance. We also experimented with incorporating conversational context by concatenating neighboring utterances within the same episode.
+\newline
+\newline
+We evaluated the model under different experimental settings, including a stratified split, which preserves label distribution, and an episode-level split.
+\newline
+\newline
+The stratified split may introduce overlap in conversational context between training and test data, especially when context is used. In contrast, the episode-level split reduces such overlap and provides a more realistic evaluation setting.
+\newline
+\newline
+The model was fine-tuned using cross-entropy loss for multi-class classification.
+
+\section{Results \& Model Comparison}
+
+% Sprint 1 Baselines
+\begin{table}[h]
+\centering
+\begin{tabular}{lcc}
+\toprule
+\textbf{Model} & \textbf{Split} & \textbf{Macro F1 (Dev)} \\
+\midrule
+(0.1) TF-IDF + LR (line only, $C$=1.0) & Season & 0.199 \\
+(0.2) TF-IDF + LR (speaker+line, $C$=0.1) & Season & 0.220 \\
+(0.3) DistilBERT & Season & 0.197 \\
+\bottomrule
+\end{tabular}
+\caption{Sprint 1 baseline results.}
+\label{tab:sprint1}
+\end{table}
+
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lcc}
+\toprule
+\textbf{Model} & \textbf{Split} & \textbf{Macro F1 (Dev)} \\
+\midrule
+(1) TF-IDF + LR & Episode & 0.264 \\
+(2) TF-IDF + LR + prev\_line & Episode & 0.234 \\
+(3) TF-IDF + MPNet\textsubscript{line} + LR & Episode & 0.179 \\
+(4) TF-IDF + MPNet\textsubscript{line+prev} + LR & Episode & 0.255 \\
+(5) TF-IDF + MPNet\textsubscript{line} + LR & Season & 0.334 \\
+\midrule
+(6) DistilBERT + prev\_line & Episode & 0.181 \\
+(7) DistilBERT + prev\_line & Season & 0.194 \\
+\midrule
+(8) MiniLM + LR & Episode & 0.187 \\
+\midrule
+(9) Ensemble (max-confidence) & Season & 0.199 \\
+(10) Ensemble (LR-priority + temp + thresh) & Season & 0.229 \\
+\bottomrule
+\end{tabular}
+\caption{\small Sprint 2 results across all model families. All TF-IDF models use speaker+line as the base TF-IDF feature. Subscripts indicate the input to the MPNet sentence encoder.}
+\label{tab:sprint2-all}
+\end{table}
+
+The model which achieves the highest F1 score 0.334 is the TF-IDF model with uncontextualized sentence embedding using the season split (5). The baseline model on the episode split (1) and the model with contextualized sentence embedding on the episode split (4) deliver decent performance, both surpassing 25\% in F1.In general, the TF-IDF + LR family outperforms other models, and is the only one that sees improvement over the baseline models. 
+
+The contextualized DistilBert-based model with season split (7) shows no improvement in F1 compared to the baseline. (0.194 vs 0.197). The other DistilBert-based model with episode split (6) perform worse at 0.181.
+
+
+The ensemble model that combines the two baselines from Sprint 1 fails to enhance the performance. The 0.199 F1 score even falls below the TF-IDF baseline. After tuning with LR-priority, temperature scaling, and confidence thresholding, the ensemble improves to 0.229 but still falls short of the best TF-IDF model (0.264). 
+
+We also ran a standalone sentence embedding + LR model as a control, which scores 0.187.
+
+\section{Discussion}
+\subsection{Split}
+Season split consistently yields better performance than episode split across all model families. However, as aforementioned, season split might allow data leakage as utterances from the same episode can appear across splits. Lines from the same scene all allude to the same humor, which could potentially inflate the accuracy. Episode split minimize this risk as no lines in a conversation would end up in different splits. However, a downside of episode split in our case is that it produces a smaller dev set (129 vs season 193) where the instances of underrepresented categories (such as pun) are further reduced. This instability might drag down the performance. Hence, we cannot say if the season split is superior to the episode split.
+
+\subsection{Embedding}
+We expected transfer learning (i.e. have a sentence embedding in the model) would boost the performance, but our results suggest that it might not always be the case. 
+
+Sentence embeddings actually cause a drop in TF-IDF F1 from 0.264 (1) to 0.179 (3). The standalone MiniLM+LR model (8) also underperforms most TF-IDF models. However, it instead helps improve the performance of TF-IDF with season split from 0.22 (0.1) to 0.334 (5).
+
+The reason why its effect is volatile might be that the high-dimensional features likely overfit the model. This is tractable if we look into the optimal regularization factor chosen in each tuned model. The model without embeddings (1) has a C of 50 (i.e. less regularization), whereas those with embeddings (3,4 \& 5) need single-digit C to reduce overfitting introduced by the embedding features.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lcc}
+\toprule
+\textbf{Model} & \textbf{Best $C$} & \textbf{Macro F1 (Dev)} \\
+\midrule
+(1) TF-IDF + LR & 50 & 0.264 \\
+(3) TF-IDF + MPNet\textsubscript{line} + LR & 6.0 & 0.179 \\
+(4) TF-IDF + MPNet\textsubscript{line+prev} + LR & 8.0 & 0.255 \\
+(5) TF-IDF + MPNet\textsubscript{line} + LR (season) & 0.6 & 0.334 \\
+\bottomrule
+\end{tabular}
+\caption{Optimal regularization strength ($C$) across TF-IDF variants.}
+\label{tab:regularization}
+\end{table}
+
+
+\subsection{Context}
+Adding context (\texttt{prev\_line}) fails to improve any model. TF-IDF drops from 0.264 to 0.234. MPNet embeddings with context (0.255) don't beat without (0.264). DistilBERT with context (0.194) slightly underperforms the baseline (0.197).
+
+This finding is unexpected as humor is considered highly context-dependent, which means context as an added feature should improve the model performance. 
+
+We think there are two reasons why contextual information is not helpful in our case.
+
+First comes the data quality. Although the annotators tried to take into consideration the context when deciding the humor, the actual decision might be made primarily by the targeting sentence, which renders contexts useless.
+
+A second possiblility is that our current approach of concatenating the previous line does not suffice to capture the full context, hence adds more noise to the data. In future works, we could consider more flexible context boundaries that accurately encloses the whole conversation. 
+
+\subsection{Models}
+TF-IDF + LR is the best-performing model family overall. DistilBERT and the MiniLM + LR baseline barely outperform the TF-IDF baseline as the paucity of data with severe class imbalance definitely limits the potential of a BERT model and the high-dimensional embeddings. A simple model might be the optimal choice. Regarding the ensemble model, it also shows no improvement from the standalone baselines because it uses the max-confidence mechanism that uses the more confident labels which are always from DistilBERT. Hence, the ensemble with max confidence theoretically will never outperform any of the baselines.
+
+\subsection{Error analysis}
+In this section, we will only present error analysis on the best-performing TF-IDF model (5). 
+
+
+\subsubsection{Overview} 
+Below is a summary of confusion pairs.
+
+% Confusion Pairs
+\begin{table}[H]
+\centering
+\begin{tabular}{llc}
+\toprule
+\textbf{True Label} & \textbf{Predicted Label} & \textbf{Count} \\
+\midrule
+none & other & 18 \\
+none & teasing/banter & 13 \\
+other & none & 6 \\
+sarcasm/irony & other & 4 \\
+none & sarcasm/irony & 4 \\
+other & sarcasm/irony & 4 \\
+teasing/banter & none & 4 \\
+other & teasing/banter & 3 \\
+teasing/banter & other & 3 \\
+sarcasm/irony & none & 3 \\
+sarcasm/irony & teasing/banter & 2 \\
+self-deprecating & teasing/banter & 1 \\
+self-deprecating & none & 1 \\
+self-deprecating & other & 1 \\
+teasing/banter & sarcasm/irony & 1 \\
+pun & none & 1 \\
+none & self-deprecating & 1 \\
+other & self-deprecating & 1 \\
+\bottomrule
+\end{tabular}
+\caption{Confusion pairs for the best model (TF-IDF + MPNet\textsubscript{line} + LR, season split). Rows sorted by frequency.}
+\label{tab:confusion-pairs}
+\end{table}
+
+From the table, we may observe that the model tends to confuse between \texttt{none} and \texttt{other}, and overpredict \texttt{teasing/banter}. The three categories are among the largest, so it is natural that the model confuses among them.
+
+\subsubsection{Over/Under-prediction}
+% Over-Prediction vs Under-Prediction
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lccc}
+\toprule
+\textbf{Label} & \textbf{Missed (FN)} & \textbf{Wrong (FP)} & \textbf{Net} \\
+\midrule
+none & 36 & 15 & $-21$ \\
+other & 14 & 26 & $+12$ \\
+teasing/banter & 8 & 19 & $+11$ \\
+sarcasm/irony & 9 & 9 & $0$ \\
+self-deprecating & 3 & 2 & $-1$ \\
+pun & 1 & 0 & $-1$ \\
+\bottomrule
+\end{tabular}
+\caption{Over-prediction vs under-prediction by label.}
+\label{tab:over-under}
+\end{table}
+
+Overall, \texttt{none} is most underpredicted whereas \texttt{other} and \texttt{teasing/banter} are the most overpredicted labels.
+
+The \texttt{none} label is misclassified as other labels 36 times  while getting mistakenly predicted for 15 times, which means the model is aggresive at labelling lines as humorous. This might result from the balanced class weighting that artificially  amplifies the influence of the minority tags while \texttt{none} actually predominates the dataset.
+
+The reason why \texttt{teasing/banter} tag involves many false-positive predictions might be that it is among the most frequently used humor strategy, which could encompass many edge cases that could be either other humors or non-humor.
+
+\begin{table}[H]
+\centering
+\begin{tabular}{lccc}
+\toprule
+\textbf{Tag} & \textbf{Errors} & \textbf{Total} & \textbf{Error Rate} \\
+\midrule
+pun & 1 & 1 & 100.0\% \\
+sarcasm/irony & 9 & 12 & 75.0\% \\
+self-deprecating & 3 & 4 & 75.0\% \\
+teasing/banter & 8 & 12 & 66.7\% \\
+other & 14 & 30 & 46.7\% \\
+none & 36 & 134 & 26.9\% \\
+\bottomrule
+\end{tabular}
+\caption{Error rate by humor tag.}
+\label{tab:tag-error-rate}
+\end{table}
+
+
+When we look at the error rate across labels, the trend is clear: the rarer the tag is, the higher likelihood there is that it will be wrongly predicted. \texttt{none} made the most errors but still at a lower rate as it is the predominantly frequent label.
+
+
+
+\subsubsection{Speaker}
+\begin{table}[H]
+\centering
+\begin{tabular}{lccc}
+\toprule
+\textbf{Speaker} & \textbf{Errors} & \textbf{Total Lines} & \textbf{Error Rate} \\
+\midrule
+Phoebe & 9 & 17 & 52.9\% \\
+Chandler & 14 & 30 & 46.7\% \\
+Joey & 13 & 31 & 41.9\% \\
+Rachel & 10 & 24 & 41.7\% \\
+Ross & 11 & 31 & 35.5\% \\
+Monica & 11 & 35 & 31.4\% \\
+\bottomrule
+\end{tabular}
+\caption{Error rate by speaker for the best model. Sorted by error rate.}
+\label{tab:speaker-error-rate}
+\end{table}
+
+Errors are distributed across all six main characters (9-14 raw errors each), but error rates vary after normalizing by total lines, ranging from 31.4\% (Monica) to 52.9\% (Phoebe). Phoebe's high error rate might arise from her unconventional humor style, which varies a lot so it is hard to categorize. Chandler has most errors in sarcasm/irony (4/6 missed) and teasing/banter (4/4 missed). Joey has the highest error rate on "none" lines (10/23, 43\%), which suggests that the model overestimates his delivery of humor.
+
+
+
+\subsubsection{Line Length}
+% Line Length Analysis
+\begin{table}[H]
+\centering
+\begin{tabular}{lccc}
+\toprule
+\textbf{Length Bucket} & \textbf{Total} & \textbf{Errors} & \textbf{Error Rate} \\
+\midrule
+$\leq$3 words & 43 & 9 & 20.9\% \\
+4--5 words & 30 & 8 & 26.7\% \\
+6--10 words & 47 & 19 & 40.4\% \\
+11--20 words & 39 & 19 & 48.7\% \\
+$>$20 words & 34 & 16 & 47.1\% \\
+\bottomrule
+\end{tabular}
+\caption{Error rate by line length for the best model (TF-IDF + MPNet\textsubscript{line} + LR, season split).}
+\label{tab:line-length-rate}
+\end{table}
+
+Error rates increase as the line grows longer. Short line ($\leq$ 5 words) has an error rate of about 25\%, but when it comes to sentences longer than 5 words, the error rate rockets to ~40\%. A plausible explanation for this could be that  longer utterances tend to contain mixed signals such as stage directions, conversational filler, and multi-part dialogue that make humor classification more ambiguous.
+\end{document}
