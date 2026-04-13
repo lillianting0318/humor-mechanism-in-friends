@@ -1,0 +1,2718 @@
+[
+    {
+        "speaker": "Ross",
+        "line": "Yes! Wow, well, that-that was easy. Okay, you-you go.",
+        "gold_label": "none",
+        "pred_label": "sarcasm/irony",
+        "probs": [
+            0.18531958249634062,
+            0.16519667668765162,
+            0.12477629542722876,
+            0.08635523907703443,
+            0.1790667619149675,
+            0.2592854518473577
+        ]
+    },
+    {
+        "speaker": "Chandler",
+        "line": "Sounds like a date to me.",
+        "gold_label": "teasing/banter",
+        "pred_label": "sarcasm/irony",
+        "probs": [
+            0.1916837774142615,
+            0.17029783520680977,
+            0.12645031472781165,
+            0.08377061437647912,
+            0.1962519681253575,
+            0.23154549759986115
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "Here?! Now?!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.15794686986837422,
+            0.1611838115597344,
+            0.1436830855469995,
+            0.09361771843036867,
+            0.14881538108209597,
+            0.29475313351242727
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "Alright Ross, look. You're feeling a lot of pain right now. You're angry. You're hurting. Can I tell you what the answer is?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.1524876077594132,
+            0.18627970507249406,
+            0.11900094737512668,
+            0.09402263390862699,
+            0.20528290624909076,
+            0.24292620336053866
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "(drinks from the glass and puts it back in the fridge) Yep, it's fat. I drank fat!",
+        "gold_label": "other",
+        "pred_label": "other",
+        "probs": [
+            0.15819012344013178,
+            0.18245558179163401,
+            0.16076830595352234,
+            0.10496142047575925,
+            0.22599583386322591,
+            0.16762871957456554
+        ]
+    },
+    {
+        "speaker": "Phoebe",
+        "line": "Oh.\u00a0 Oh!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.16617676342112353,
+            0.14696490239216137,
+            0.11995564162957303,
+            0.15255026300545652,
+            0.1534481352381376,
+            0.2609042794123867
+        ]
+    },
+    {
+        "speaker": "Chip",
+        "line": "No, I think it\u2019s cute. (kisses her)",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.15728538697629518,
+            0.15408261482933833,
+            0.15913589895847566,
+            0.09135873739594462,
+            0.18864160553534098,
+            0.2494957563046052
+        ]
+    },
+    {
+        "speaker": "Phoebe",
+        "line": "All right. No, no, no, not a Richard thing, just put down the glass. And get out!",
+        "gold_label": "teasing/banter",
+        "pred_label": "none",
+        "probs": [
+            0.17046475444859033,
+            0.14259635654883335,
+            0.12603438027763963,
+            0.1153161789471607,
+            0.19831827399333338,
+            0.24727005578444258
+        ]
+    },
+    {
+        "speaker": "Phoebe",
+        "line": "Fine!\u00a0 Be murky!",
+        "gold_label": "other",
+        "pred_label": "other",
+        "probs": [
+            0.16602863141948987,
+            0.16698713715377037,
+            0.15571456913813253,
+            0.11376718133110147,
+            0.20378778062911312,
+            0.1937147152295538
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "Hey!",
+        "gold_label": "none",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.13882234168454877,
+            0.1959041618506357,
+            0.10168414089839906,
+            0.11672565298943424,
+            0.15381262662878403,
+            0.2930510982999401
+        ]
+    },
+    {
+        "speaker": "Chandler",
+        "line": "Come on, Monica, things could be worse. You could get caught between the moon and New York City. I know it's crazy, but it's true.",
+        "gold_label": "other",
+        "pred_label": "other",
+        "probs": [
+            0.16775814243359394,
+            0.1735277950721637,
+            0.1528243312722187,
+            0.11190118554275959,
+            0.20801429009147385,
+            0.1859742444119194
+        ]
+    },
+    {
+        "speaker": "Chip",
+        "line": "The movie theatre, you used to come in all the time.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.1534444475492973,
+            0.18170266544091443,
+            0.1210308555954488,
+            0.0880622233007329,
+            0.21138186111838367,
+            0.24437792836877137
+        ]
+    },
+    {
+        "speaker": "Monica",
+        "line": "If it is a new message, what is he calling to say?",
+        "gold_label": "none",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.15077476349908886,
+            0.18097503736776055,
+            0.13739291765686745,
+            0.08726671983214421,
+            0.1685456573988785,
+            0.2750448856188089
+        ]
+    },
+    {
+        "speaker": "Monica",
+        "line": "(to Ross) Ooh, are you gonna do magic?",
+        "gold_label": "sarcasm/irony",
+        "pred_label": "none",
+        "probs": [
+            0.15019056331669262,
+            0.19252865050270068,
+            0.12066545209257487,
+            0.094783339243427,
+            0.17147375643995538,
+            0.27035821232761736
+        ]
+    },
+    {
+        "speaker": "Chandler",
+        "line": "Sometimes I wish I was a lesbian... (They all stare at him.) Did I say that out loud?",
+        "gold_label": "other",
+        "pred_label": "self-deprecating",
+        "probs": [
+            0.1848861609502842,
+            0.17312062245989357,
+            0.18483815666715603,
+            0.1060756276686799,
+            0.19053559108524942,
+            0.1605438337181563
+        ]
+    },
+    {
+        "speaker": "Phoebe",
+        "line": "(to the person that answered the door) Hi, Ursula.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.16049282279133736,
+            0.17126441181921973,
+            0.11735500773461853,
+            0.08883016149013356,
+            0.17359882938217835,
+            0.2884587742330931
+        ]
+    },
+    {
+        "speaker": "Monica",
+        "line": "I know !",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.18635586283228794,
+            0.15029931541219912,
+            0.11955432371076231,
+            0.08617216105987326,
+            0.15891288612582782,
+            0.2987054843866623
+        ]
+    },
+    {
+        "speaker": "Chandler",
+        "line": "(entering, angry) Yo, paisan! Can I talk to you for a sec? (Pause) Your tailor is a very bad man!",
+        "gold_label": "other",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.18740110324908715,
+            0.1921701112522134,
+            0.14073086455779185,
+            0.09586531713987853,
+            0.20233616752043315,
+            0.18149641392885416
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "Oh, look, wish me luck!",
+        "gold_label": "none",
+        "pred_label": "self-deprecating",
+        "probs": [
+            0.17283564874828206,
+            0.1429820679050554,
+            0.19111502072867767,
+            0.0988185282970882,
+            0.15714243081010454,
+            0.23710627370846965
+        ]
+    },
+    {
+        "speaker": "Phoebe",
+        "line": "(Ursula opens the door and hands her the note.)",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.14466596970508322,
+            0.17085838015909252,
+            0.12885466746345509,
+            0.08911400444217436,
+            0.17408159974206183,
+            0.29242539711458443
+        ]
+    },
+    {
+        "speaker": "Chip",
+        "line": "So ah, Monica ready yet?",
+        "gold_label": "other",
+        "pred_label": "none",
+        "probs": [
+            0.14159379346369644,
+            0.162667625030878,
+            0.13600542329140214,
+            0.10088534937310764,
+            0.16205497864885815,
+            0.2967928376426382
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "I am? Oh, look at that, yes I am. Enough about me, enough about me, Mr. Back from the Orient. Come on. I wanna hear everything! Everything. (Looks at Julie)",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.16325363856122005,
+            0.16006006998479022,
+            0.15394909568446438,
+            0.08966685010753177,
+            0.1817337571310116,
+            0.25133656617924016
+        ]
+    },
+    {
+        "speaker": "Phoebe",
+        "line": "Okay, thanks. Yeah, I'll try that.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.17459425967310968,
+            0.15213373132281258,
+            0.12386544873488699,
+            0.08959539633367528,
+            0.19866917440072684,
+            0.261141982084208
+        ]
+    },
+    {
+        "speaker": "Janice",
+        "line": "All right, fine, fine, fine, fine, fine, we've got to do something about our little situation here Joey. So, this is my idea: you and me spending some quality time together.",
+        "gold_label": "teasing/banter",
+        "pred_label": "none",
+        "probs": [
+            0.16729524281083052,
+            0.17158563788003067,
+            0.1305541851730317,
+            0.09420007978503181,
+            0.19838070122527315,
+            0.23798414567522147
+        ]
+    },
+    {
+        "speaker": "Monica",
+        "line": "You mean you know Paul like I know Paul?",
+        "gold_label": "other",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.1534813136850019,
+            0.1845280704124786,
+            0.11902191720074384,
+            0.08213099104364016,
+            0.17463520552245787,
+            0.286202494685097
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "Something to do with numbers?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.16405372371024043,
+            0.16448749484818698,
+            0.118234428317434,
+            0.10044789507579634,
+            0.1852624309143184,
+            0.2675140569363461
+        ]
+    },
+    {
+        "speaker": "Phoebe",
+        "line": "No. I\u2019m-I\u2019m to depressed to talk.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.1658682043315572,
+            0.1504840682648298,
+            0.1247299610662007,
+            0.10986598651893886,
+            0.16868822840006947,
+            0.2803635551436942
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "I'm okay.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.149144219008846,
+            0.13979740922516296,
+            0.13379980812384884,
+            0.08300213076637575,
+            0.16982371900134685,
+            0.3244327175997099
+        ]
+    },
+    {
+        "speaker": "Monica",
+        "line": "[Scene: The beach house, Rachel\u2019s bedroom. She is finishing up writing something as Ross walks through the door.]",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.13861215265637564,
+            0.16487405864889776,
+            0.13195514176326606,
+            0.08690316473601056,
+            0.1677438641256747,
+            0.3099116366962268
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "Yeah, he's back. Is that a problem?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.1895389421564297,
+            0.15345787165201175,
+            0.11598950495764258,
+            0.07937150805566381,
+            0.16327996934467476,
+            0.29836219265770647
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "No way. I've been going to the guy for 12 years.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.1800014817387538,
+            0.17561081401238077,
+            0.13178851531897068,
+            0.08934736243418341,
+            0.20383971463713482,
+            0.2194121416608989
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "It\u2019s over.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.14568482548612208,
+            0.15845786680067891,
+            0.1250360705599628,
+            0.10538320253961184,
+            0.17395989197674872,
+            0.29147811655984357
+        ]
+    },
+    {
+        "speaker": "Monica",
+        "line": "I'm fine, just a little tired, I'm okay. How's Richard doing?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.14324471325482063,
+            0.13781187306754106,
+            0.1472685126852015,
+            0.12833894157108697,
+            0.16584117474648752,
+            0.27749479957602347
+        ]
+    },
+    {
+        "speaker": "Chandler",
+        "line": "Ok, I don't care what you guys say, something's bothering her.",
+        "gold_label": "sarcasm/irony",
+        "pred_label": "none",
+        "probs": [
+            0.1673037849680715,
+            0.17226994133020462,
+            0.11395803200960425,
+            0.08562404687968722,
+            0.16981183647426779,
+            0.29103236578874525
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "Look, what do you want me to say?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.15456067073133894,
+            0.1612503776224902,
+            0.1267509311064513,
+            0.09859833730554422,
+            0.17381743515650383,
+            0.2850222480776714
+        ]
+    },
+    {
+        "speaker": "Monica",
+        "line": "Really!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.14848077104988,
+            0.1562622619786464,
+            0.12230728584649522,
+            0.092111071274731,
+            0.15172005123124868,
+            0.3291185660695793
+        ]
+    },
+    {
+        "speaker": "Rachel and Bonnie",
+        "line": "Hi!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.14900154602436072,
+            0.15944301088053958,
+            0.12783232356771987,
+            0.08567796404774815,
+            0.15304542666891166,
+            0.32499972136013944
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "What are you talking about? 'One woman'? That's like saying there's only one flavor of ice cream for you. Lemme tell you something, Ross. There's lots of flavors out there. There's Rocky Road, and Cookie Dough, and Bing! Cherry Vanilla. You could get 'em with Jimmies, or nuts, or whipped cream! This is the best thing that ever happened to you! You got married, you were, like, what, eight? Welcome back to the world! Grab a spoon!",
+        "gold_label": "teasing/banter",
+        "pred_label": "other",
+        "probs": [
+            0.18557898173506876,
+            0.1848419387138015,
+            0.1515046156198675,
+            0.08968970735496998,
+            0.22565036398727184,
+            0.1627343925890204
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "And the chicken pooped in her lap. Oh, I'm so sorry. I just gave away the ending, didn't I? Oh! It's just, I just heard this story in the cab, and it is all I can think about.",
+        "gold_label": "none",
+        "pred_label": "self-deprecating",
+        "probs": [
+            0.15177958639098976,
+            0.15987310386618458,
+            0.17125059135353968,
+            0.09374207946487167,
+            0.19007410162103108,
+            0.23328051495164143
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "[Scene: Chandler and Joey's, Joey and Chandler are showing a couple of guys (Tony and Peter) the entertainment center.]",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.16962055636633983,
+            0.1685190471054489,
+            0.11435798669144664,
+            0.08192360956311104,
+            0.17391181020122373,
+            0.2916669937977202
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "(looking through a deck of cards) Aww, man, he took the five of spades!! Oh, no-no-no, here it is!",
+        "gold_label": "none",
+        "pred_label": "sarcasm/irony",
+        "probs": [
+            0.19075583641128036,
+            0.15955965924377424,
+            0.13513322529811705,
+            0.09946844882167505,
+            0.21025763074794518,
+            0.204825173400176
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "You guys, there\u2019s a little girl in Soho looking for this cat. I mean, you know what that means?!",
+        "gold_label": "other",
+        "pred_label": "none",
+        "probs": [
+            0.15938995408276824,
+            0.1650291159575971,
+            0.12538442917791603,
+            0.08413545754146298,
+            0.20719111734270432,
+            0.258869922172261
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "[Scene: Monica and Rachel's, Chandler, Joey, Phoebe, and Monica are watching Three's Company .]",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.1552007879687576,
+            0.1633482441664002,
+            0.12638472953668511,
+            0.0873708704654636,
+            0.15555209636318368,
+            0.31214325287305833
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "No you do\u2014y'know what, you\u2019re not gonna suck me into this.",
+        "gold_label": "none",
+        "pred_label": "other",
+        "probs": [
+            0.16095599467931804,
+            0.1647749940222776,
+            0.13280082338465884,
+            0.09738949116799564,
+            0.22571882136613886,
+            0.21835989400606254
+        ]
+    },
+    {
+        "speaker": "Monica",
+        "line": "I hate men!\u00a0 I hate men!",
+        "gold_label": "other",
+        "pred_label": "sarcasm/irony",
+        "probs": [
+            0.19181544717999202,
+            0.18648231418901098,
+            0.13604311025139212,
+            0.10334605149520223,
+            0.19603938704254217,
+            0.18627368239127984
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "Monica, you broke up with him for a reason.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.1492064882287142,
+            0.1687388403822211,
+            0.12194828653935821,
+            0.09304762114920126,
+            0.1634440260678685,
+            0.3036147599843785
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "Good, so do I",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.1551696295682647,
+            0.15792339543134637,
+            0.12279566509032906,
+            0.1050280695113205,
+            0.1752555920105568,
+            0.2838276595640535
+        ]
+    },
+    {
+        "speaker": "Phoebe",
+        "line": "(turning around, insistently) Monica!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.1489650933169834,
+            0.16539111830532396,
+            0.12565529736684433,
+            0.09701482356495292,
+            0.17597170410618845,
+            0.28700196706499725
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "What?!!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.1529388215287401,
+            0.142017842270454,
+            0.12186755392283845,
+            0.0838648793996121,
+            0.15275959401274092,
+            0.3465513051403241
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "What's a matter Ross? What you're nervous about your speech?",
+        "gold_label": "none",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.14277283670640384,
+            0.1900405289815494,
+            0.12527283384279753,
+            0.09564517192934982,
+            0.16917815435625297,
+            0.27709046300777557
+        ]
+    },
+    {
+        "speaker": "Hombre Man",
+        "line": "(to a customer) Hombre? (The guy says yes, and gets his sample.)",
+        "gold_label": "none",
+        "pred_label": "sarcasm/irony",
+        "probs": [
+            0.18837702668268735,
+            0.15757840761791975,
+            0.12007628555295799,
+            0.0836389453080259,
+            0.18477323432422632,
+            0.2655560744371507
+        ]
+    },
+    {
+        "speaker": "Monica",
+        "line": "Even Mary Tyler Moore would've been better.",
+        "gold_label": "sarcasm/irony",
+        "pred_label": "other",
+        "probs": [
+            0.17727175200737455,
+            0.17851941466301846,
+            0.14662499242429822,
+            0.09659094613148023,
+            0.20080588426439727,
+            0.20018701423472163
+        ]
+    },
+    {
+        "speaker": "Chandler",
+        "line": "'Cause I was sitting there.",
+        "gold_label": "other",
+        "pred_label": "sarcasm/irony",
+        "probs": [
+            0.21635338450625644,
+            0.14722929217696598,
+            0.10819493512971178,
+            0.09762265571078733,
+            0.17426851364802065,
+            0.25633119647651603
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "(They kiss.)",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.1522331008713445,
+            0.16679478350485516,
+            0.11507689796802098,
+            0.09277696824589343,
+            0.16340086590776232,
+            0.30971735742509154
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "(to Monica) So, how was your date?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.16170283853430933,
+            0.15891295290154245,
+            0.13489769918340666,
+            0.09189493747958798,
+            0.15085989231398594,
+            0.301731646059555
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "Everyone, this is Julie.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.16029061047663778,
+            0.1358868101563634,
+            0.16659116628565973,
+            0.08411046665164663,
+            0.159327888331877,
+            0.2937930580978154
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "You mean the mom you met in Montauk. She was a cat?!",
+        "gold_label": "other",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.1502044098104594,
+            0.19407556049319652,
+            0.12717355738892544,
+            0.08265739323270921,
+            0.20777188314081071,
+            0.23811718475802787
+        ]
+    },
+    {
+        "speaker": "Phoebe",
+        "line": "(is struggling with the cat) Stop it! Stop it! She keeps squirming, trying to get away! Just like when she was alive.",
+        "gold_label": "none",
+        "pred_label": "other",
+        "probs": [
+            0.15271446331166333,
+            0.18372910284890648,
+            0.14840354126602684,
+            0.14464936388190736,
+            0.19423015013897887,
+            0.17627340462954916
+        ]
+    },
+    {
+        "speaker": "Janice",
+        "line": "Joey and Janice'sDAY OF FUN!!! (laughs)",
+        "gold_label": "none",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.17597731321345184,
+            0.18781996935508802,
+            0.11487948152761052,
+            0.08507707967742856,
+            0.1846231909274949,
+            0.25162296157363584
+        ]
+    },
+    {
+        "speaker": "Monica",
+        "line": "I know, he's just so, so... Do you remember you and Tony DeMarco?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.1551042556439639,
+            0.1704192744556578,
+            0.1424570478052919,
+            0.09027505443140352,
+            0.2010987065393905,
+            0.24064567602545361
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "I believe it.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.16359826640996095,
+            0.1676315169152181,
+            0.12788000040727265,
+            0.09851383692248028,
+            0.18968498498769723,
+            0.25269138690679016
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "Well, it was loong. I didn\u2019t even realise how late it was, until I noticed the 5 o\u2019clock shadow on her head. (They both start to laugh, then stop themselves quickly.) Anyway, she didn\u2019t want to stay. I called a cab; she just left.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.16497151875186072,
+            0.17328599726905725,
+            0.14043766822744386,
+            0.09812088946975978,
+            0.20578416111308037,
+            0.2173997912458301
+        ]
+    },
+    {
+        "speaker": "Phoebe",
+        "line": "Oh, she's got gorgeous hair.",
+        "gold_label": "none",
+        "pred_label": "other",
+        "probs": [
+            0.1727989646978676,
+            0.18239220414271062,
+            0.14403345909490983,
+            0.12401065734982125,
+            0.20066230304124436,
+            0.1761023967722852
+        ]
+    },
+    {
+        "speaker": "Chandler",
+        "line": "Yeah, okay.",
+        "gold_label": "none",
+        "pred_label": "sarcasm/irony",
+        "probs": [
+            0.18789852305246477,
+            0.14460092206307412,
+            0.11490726455699124,
+            0.08441777435261186,
+            0.17536570299442042,
+            0.2928098167057278
+        ]
+    },
+    {
+        "speaker": "Chandler",
+        "line": "Well, you owe me one, big guy.",
+        "gold_label": "teasing/banter",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.18814539530246338,
+            0.19148711715371725,
+            0.11363821415226175,
+            0.09955335846243557,
+            0.17163843212762261,
+            0.23553749770266064
+        ]
+    },
+    {
+        "speaker": "Monica",
+        "line": "(yelling from the bedroom) Shut up, Joey!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.15080950746558458,
+            0.18234939168059594,
+            0.12595354245918425,
+            0.09683450724936732,
+            0.17522210349266198,
+            0.26883097372963793
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "'Cause, I'm a stupid, stupid man.",
+        "gold_label": "self-deprecating",
+        "pred_label": "other",
+        "probs": [
+            0.1800390870348057,
+            0.1708322818075756,
+            0.13747309189889184,
+            0.11669476916416122,
+            0.1983295358921536,
+            0.19663121930125085
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "(entering) Hey!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.14352321930126408,
+            0.16970008733450015,
+            0.11184946126850334,
+            0.10584842197565437,
+            0.1525145207378399,
+            0.3165642968328188
+        ]
+    },
+    {
+        "speaker": "Phoebe",
+        "line": "Okay, bye.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.15243236641889563,
+            0.14324856690928295,
+            0.12721571275654198,
+            0.09876867744923865,
+            0.17147371737669548,
+            0.3068609292870229
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "Oh, really, let me see, let me see.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.17402168552026992,
+            0.15221676201629095,
+            0.14344894115746837,
+            0.09181785838783815,
+            0.15391849869145624,
+            0.2845762616772569
+        ]
+    },
+    {
+        "speaker": "Chandler",
+        "line": "I would have to say that is an 'L'-shaped bracket.",
+        "gold_label": "other",
+        "pred_label": "sarcasm/irony",
+        "probs": [
+            0.22228889508226052,
+            0.16144178074467053,
+            0.14838290329527293,
+            0.09476067678551231,
+            0.21248352151360098,
+            0.16064220767752152
+        ]
+    },
+    {
+        "speaker": "Phoebe",
+        "line": "It's too soon to tell. She's resting, which is a good sign.",
+        "gold_label": "other",
+        "pred_label": "none",
+        "probs": [
+            0.15729868515735695,
+            0.16866962579034933,
+            0.14773857802660617,
+            0.09962857628671508,
+            0.1836862310768305,
+            0.24297830738743223
+        ]
+    },
+    {
+        "speaker": "Chandler",
+        "line": "Huh. (They all leave, dejected)",
+        "gold_label": "none",
+        "pred_label": "sarcasm/irony",
+        "probs": [
+            0.19534344499455816,
+            0.15396012499147788,
+            0.09972495327892834,
+            0.08402473091975024,
+            0.17906578038041293,
+            0.28788096916016276
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "Really.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.14563018835777508,
+            0.1440757859326748,
+            0.12163871476094934,
+            0.09122067959769117,
+            0.15691546708167964,
+            0.3405191791703911
+        ]
+    },
+    {
+        "speaker": "Monica",
+        "line": "All right, you ready?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.17858520241842707,
+            0.16185512241550484,
+            0.11074361292932215,
+            0.08723030290090909,
+            0.16921247899290617,
+            0.2923732728923501
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "(in a deep voice) I'll have whatever Christine is having.",
+        "gold_label": "other",
+        "pred_label": "none",
+        "probs": [
+            0.1630529051804492,
+            0.16976733247393702,
+            0.13068580138675426,
+            0.09164260087181524,
+            0.22050414432441465,
+            0.2243472567408229
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "Can we see her?",
+        "gold_label": "none",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.1538569523003749,
+            0.20383614597461958,
+            0.11021385489103153,
+            0.08339746680438138,
+            0.17792083041941914,
+            0.27077472353314136
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "Mmm. (They both reach for the last cookie) Oh, no-",
+        "gold_label": "none",
+        "pred_label": "sarcasm/irony",
+        "probs": [
+            0.17862401595364075,
+            0.14583908141483035,
+            0.12798875359678968,
+            0.09617658966727971,
+            0.17788880850097885,
+            0.2734827583170613
+        ]
+    },
+    {
+        "speaker": "Phoebe",
+        "line": "(she turns around and puts the cat on the entertainment center) Ross, how many parents have you lost?",
+        "gold_label": "self-deprecating",
+        "pred_label": "none",
+        "probs": [
+            0.14742589554291868,
+            0.16590127371639743,
+            0.1293036824075936,
+            0.08367340086737654,
+            0.19197047714228477,
+            0.2817252628728484
+        ]
+    },
+    {
+        "speaker": "Phoebe Sr.",
+        "line": "Noo! No! It wasn\u2019t like that I... Remember how I told you how Lily, Frank, and I we were, we were close. Well, we were, we were very close.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.1650417637134086,
+            0.16527665229401206,
+            0.1299635978244584,
+            0.09144326411598572,
+            0.17759680584020798,
+            0.270677901310766
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "I don\u2019t know.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.18372002156157086,
+            0.15185323519135197,
+            0.13971658973072534,
+            0.09412717550942692,
+            0.17242296541531796,
+            0.25815998278928454
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "(entering from her bedroom) You guys, (holds up an outfit) does this look like something the girlfriend of a paleontologist would wear?",
+        "gold_label": "other",
+        "pred_label": "other",
+        "probs": [
+            0.15593538387046188,
+            0.1812709150700842,
+            0.15593136085653006,
+            0.0901627954080684,
+            0.21522250137392296,
+            0.20147705832209373
+        ]
+    },
+    {
+        "speaker": "Julie",
+        "line": "And then we've gotta get some sleep.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.1626289537390294,
+            0.14728157992817076,
+            0.11335884956302213,
+            0.14869733932696053,
+            0.15737428939551995,
+            0.2706589619702651
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "(entering) You guys, you\u2019re never gonna believe what I just found tacked up on a telephone pole! (She\u2019s holding a flyer.) Look kinda familiar?",
+        "gold_label": "none",
+        "pred_label": "other",
+        "probs": [
+            0.14608319181782342,
+            0.1890192937558255,
+            0.14025143069484494,
+            0.10042880190203021,
+            0.21407219211540668,
+            0.2101450599117469
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "Look, I don't hate Janice, she's-she's just a lot to take, you know.",
+        "gold_label": "none",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.16302268427446737,
+            0.2049533500625355,
+            0.13431518488166116,
+            0.08804948790690231,
+            0.19852597331319094,
+            0.21113329720950091
+        ]
+    },
+    {
+        "speaker": "Monica",
+        "line": "And they weren't looking at you before?!",
+        "gold_label": "teasing/banter",
+        "pred_label": "none",
+        "probs": [
+            0.15302690483505307,
+            0.1739661256881428,
+            0.1239498296027486,
+            0.0871913153583787,
+            0.17190717353317303,
+            0.28995865470779414
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "Thanks.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.15603732913712026,
+            0.14426315329926484,
+            0.1218847438626565,
+            0.09700739152110543,
+            0.1624022500052841,
+            0.3184051321745689
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "No. No no no no no. That's Rodney McDowell. Andie McDowell is the guy from Planet of the Apes .",
+        "gold_label": "pun",
+        "pred_label": "sarcasm/irony",
+        "probs": [
+            0.18673863765363352,
+            0.14225100115722156,
+            0.13551571633762094,
+            0.0823124030712484,
+            0.1856167780959031,
+            0.2675654897614046
+        ]
+    },
+    {
+        "speaker": "Phoebe Sr.",
+        "line": "Well, we were...",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.16276856999799527,
+            0.15396477503158973,
+            0.1120739832845544,
+            0.10112580312077918,
+            0.1705728101299025,
+            0.29949405470988855
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "Okay. (They split it.) You know you probably didn't know this, but back in high school, I had a, um, major crush on you.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.14793901526512354,
+            0.17113048799588726,
+            0.13800035243900008,
+            0.08374977800334986,
+            0.22895989631562227,
+            0.23022050350862966
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "Well, this guy came by to look at the unit and-and he said he didn\u2019t think big enough to fit a grown man!",
+        "gold_label": "other",
+        "pred_label": "other",
+        "probs": [
+            0.17188574392716904,
+            0.17774976184099522,
+            0.15936065836939842,
+            0.10052941076722088,
+            0.21887484812765023,
+            0.17159953971466324
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "Not even with your best friend.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.16797925342536352,
+            0.17658279712320263,
+            0.12796372757570784,
+            0.08909373095574519,
+            0.20596928841053325,
+            0.2324112360370603
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "Wow! Would I have seen you in anything?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.16868081978749774,
+            0.15752496423568502,
+            0.11515092949189441,
+            0.08780422524765026,
+            0.18581295816912508,
+            0.28502609934285716
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "Well, there\u2019s really only one thing you can do.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.17148556142673996,
+            0.17077661910603523,
+            0.1268979891134135,
+            0.09741050104070609,
+            0.190393607597395,
+            0.24303572171571025
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "(to Chandler) You, you, you said he liked me. (Ross and Julie enter) You, you slowpokes!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.1690623503492772,
+            0.17343063741835513,
+            0.11090231772820588,
+            0.08139801511737549,
+            0.17545584660061775,
+            0.2897508476873297
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "I\u2019m great! I\u2019m great. I\u2019ve got a great job at Bloomingdale\u2019s , have wonderful friends, and eventhough I\u2019m not seeing anyone right now, I\u2019ve never felt better about myself.",
+        "gold_label": "none",
+        "pred_label": "other",
+        "probs": [
+            0.17847589610083703,
+            0.17945322851244916,
+            0.1529153901648454,
+            0.08992196790218021,
+            0.21537161072551597,
+            0.18386189914359155
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "What's he doin' in my section?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.15185880387175427,
+            0.16708018637251043,
+            0.12375757535651287,
+            0.09799179467728067,
+            0.17985350340309406,
+            0.279458177297041
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "Pretty much.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.16354451481910726,
+            0.1507161771597565,
+            0.1205456032147087,
+            0.09790242984258368,
+            0.1805250780096969,
+            0.28676618577827606
+        ]
+    },
+    {
+        "speaker": "Monica",
+        "line": "I'll bet he's totally over me, I'll bet he's fine.",
+        "gold_label": "other",
+        "pred_label": "none",
+        "probs": [
+            0.17217356486477148,
+            0.16387840245014468,
+            0.12309048051875586,
+            0.08632458912849689,
+            0.19596298179493454,
+            0.25856996634173535
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "What?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.1531263228400423,
+            0.14147328678520543,
+            0.12183322537273812,
+            0.08423027449853673,
+            0.15170689402962095,
+            0.34763003000146914
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "Oh, you\u2019re welcome a million.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.17089087013576854,
+            0.17809337500760578,
+            0.12848063095649903,
+            0.11589294703639852,
+            0.19141953952425028,
+            0.21522264851534878
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "(entering) Hey, guys, what's up.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.14352788928242438,
+            0.16610495598368047,
+            0.11434903834489851,
+            0.10062751942814616,
+            0.152905263774943,
+            0.322485340636488
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "[Cut to someone entering Central Perk which lets a cat in. The cat then runs over to Phoebe\u2019s guitar case and starts sniffing around.]",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.15080821466214264,
+            0.1615158499886062,
+            0.12534887363525565,
+            0.09192953493911112,
+            0.19052987844740538,
+            0.2798676520527693
+        ]
+    },
+    {
+        "speaker": "Phoebe",
+        "line": "Yeah?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.17384231591027444,
+            0.15757746108270848,
+            0.10594721160896958,
+            0.0966357752148784,
+            0.1691746042883596,
+            0.2968226467959707
+        ]
+    },
+    {
+        "speaker": "Paul",
+        "line": "(entering from Monica's room) Morning.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.15238016767588702,
+            0.15742322065006986,
+            0.12589143671944888,
+            0.09782013324580494,
+            0.1532346645268272,
+            0.3132503697313815
+        ]
+    },
+    {
+        "speaker": "Chandler",
+        "line": "You don't get a lot of 'doy' these days...",
+        "gold_label": "sarcasm/irony",
+        "pred_label": "sarcasm/irony",
+        "probs": [
+            0.20629034951666436,
+            0.17610446309044583,
+            0.12675734747464698,
+            0.13053862970542185,
+            0.20092118449594965,
+            0.15938804806861312
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "(She is pushed down the stairs and everyone cheers.)",
+        "gold_label": "none",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.15628655541355768,
+            0.17762778303099555,
+            0.13207883236338108,
+            0.08469199048452042,
+            0.17144784684372205,
+            0.27786696206150086
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "You got screwed.",
+        "gold_label": "teasing/banter",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.17769986651236203,
+            0.20594559656857972,
+            0.11713964679119794,
+            0.09338315164002846,
+            0.20460857534598087,
+            0.20122312588894797
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "Cute! This is Janice! You remember Janice?",
+        "gold_label": "teasing/banter",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.1536770492607381,
+            0.18536357786800772,
+            0.12831746944396383,
+            0.08549400348575215,
+            0.17671304089993156,
+            0.27043487766805807
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "Well, I wanted to be thorough. I mean this-this is clearly very, very important to you, to us! And so I wanted to read every word carefully, twice!",
+        "gold_label": "sarcasm/irony",
+        "pred_label": "self-deprecating",
+        "probs": [
+            0.1687154002458007,
+            0.1676089881747438,
+            0.18416786340323305,
+            0.09398641125194818,
+            0.1933185234622614,
+            0.19220279856085168
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "Whoa, wait, Pheebs, wait a second! Don\u2019t you wanna stay here and talk about it?",
+        "gold_label": "none",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.1504221813843205,
+            0.1817769041955598,
+            0.14403832864770744,
+            0.08755227448889588,
+            0.16923876555926426,
+            0.2669715531748328
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "Yes, yes it is. In prison! Whatsa matter with you?",
+        "gold_label": "sarcasm/irony",
+        "pred_label": "none",
+        "probs": [
+            0.16047189066428674,
+            0.17885510925470366,
+            0.1185093650534969,
+            0.09047782073832636,
+            0.19013944152041445,
+            0.2615463727687718
+        ]
+    },
+    {
+        "speaker": "Chandler",
+        "line": "(A wave crashes on the beach and partially fills up his hole.)",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.17132329671281538,
+            0.15395746829123957,
+            0.1320273043742058,
+            0.08546326957929967,
+            0.17560994497503046,
+            0.28161871234211877
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "Ooooh! Wow!! Oh, hi.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.15938357543318565,
+            0.1565602090049174,
+            0.13188756683595035,
+            0.10182862350465177,
+            0.15505259055553883,
+            0.2952874421163366
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "Why aren't you guys dressed?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.16425301535708384,
+            0.16378081077860976,
+            0.11925468588319912,
+            0.09105408048939773,
+            0.16314979722599005,
+            0.2985076214415904
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "I hate when Ross is right!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.17648974158271807,
+            0.17139846570318296,
+            0.13912338692295784,
+            0.09116994828795456,
+            0.19971055079031347,
+            0.22210788436113135
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "Ok, I got one, I got one. Uh, if he blows into one, does the other one get bigger?",
+        "gold_label": "other",
+        "pred_label": "other",
+        "probs": [
+            0.16435291833445548,
+            0.17933058524388604,
+            0.13376953372109435,
+            0.10560898808205853,
+            0.2282669085802275,
+            0.18867108839001995
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "I know.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.1612451617387069,
+            0.149735576201109,
+            0.12429404386171426,
+            0.09027267087472997,
+            0.178065061752337,
+            0.2963874930219834
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "He finally asked you out?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.150799713095382,
+            0.1611496820424656,
+            0.1533272812579154,
+            0.08805311076184869,
+            0.1625821696784206,
+            0.28408802453751625
+        ]
+    },
+    {
+        "speaker": "Chip",
+        "line": "Oh, like I\u2019d give up that job! Free popcorn and candy, anytime I want. I can get you free posters for your room.",
+        "gold_label": "other",
+        "pred_label": "other",
+        "probs": [
+            0.17154639970545776,
+            0.17538539410607662,
+            0.1522260079863597,
+            0.11478428578279007,
+            0.21678840976583816,
+            0.169269469125865
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "All right. (gets up)",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.17226049592145215,
+            0.16501368190508703,
+            0.10973828535657132,
+            0.09097774759422991,
+            0.17864740030307102,
+            0.28336238519429824
+        ]
+    },
+    {
+        "speaker": "Phoebe",
+        "line": "Noooo!!",
+        "gold_label": "other",
+        "pred_label": "none",
+        "probs": [
+            0.14192033847765578,
+            0.1579001102802725,
+            0.10510825427295543,
+            0.1211676971126592,
+            0.17965582559610435,
+            0.29424775190861097
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "I fell asleep!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.1771018335099826,
+            0.1596218400773307,
+            0.12721564492375967,
+            0.0944096836263506,
+            0.1831231240873475,
+            0.2585278700499386
+        ]
+    },
+    {
+        "speaker": "Chandler",
+        "line": "BEND OVER?!!!",
+        "gold_label": "teasing/banter",
+        "pred_label": "sarcasm/irony",
+        "probs": [
+            0.19805205660968592,
+            0.15558821265523354,
+            0.10171335981362753,
+            0.08529940466479694,
+            0.1888712981563364,
+            0.2704756755509003
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "(choked voice) That'd be good...",
+        "gold_label": "none",
+        "pred_label": "other",
+        "probs": [
+            0.1857105979315015,
+            0.17295057785672335,
+            0.1527461499252445,
+            0.09797940683843033,
+            0.2001882749508121,
+            0.1904249738708368
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "Looks good, uh?",
+        "gold_label": "none",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.1584316965536869,
+            0.17694612325897627,
+            0.1360422636309298,
+            0.09132169772472383,
+            0.16290502158439302,
+            0.2743531860714193
+        ]
+    },
+    {
+        "speaker": "Guy",
+        "line": "Yeah. All right. (They guy gets his sample and leaves.)",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.17986260028215176,
+            0.15776335731263397,
+            0.11435799699907084,
+            0.07898861178768282,
+            0.1840341597105264,
+            0.2849932888090954
+        ]
+    },
+    {
+        "speaker": "Monica",
+        "line": "What?..... What, you wanna spell it out with noodles?",
+        "gold_label": "teasing/banter",
+        "pred_label": "none",
+        "probs": [
+            0.1530824136270455,
+            0.1861139797720748,
+            0.15705856603611473,
+            0.08548434678419556,
+            0.183965083121894,
+            0.234295580856353
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "None.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.14144192642546122,
+            0.13477216968525896,
+            0.12746848197846228,
+            0.09500810458533904,
+            0.1601945548978338,
+            0.3411147624276447
+        ]
+    },
+    {
+        "speaker": "Monica",
+        "line": "What?!! Gross!!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.14288567454532625,
+            0.16218813097854926,
+            0.12707808056411807,
+            0.08592279888452702,
+            0.15184615772046373,
+            0.33007917593346725
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "And for the record, it took two people to break up this relationship!!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.16075207889441157,
+            0.16355813268147146,
+            0.14007501624428187,
+            0.09051549472601877,
+            0.20100697093097264,
+            0.24409229162168256
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "(A guy walks by) Bijan for men? (Another guy walks by) Bijan for men? (Another guy walks by) Bijan for men? (An attractive woman walks by.) Hey Annabelle.",
+        "gold_label": "none",
+        "pred_label": "sarcasm/irony",
+        "probs": [
+            0.18311815227977135,
+            0.17288705508320018,
+            0.12458417480172275,
+            0.09609306902756555,
+            0.20659168098264374,
+            0.21672589762741884
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "No, you're right. Well, we'll find something. Let's just get you out of that. Come on.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.17265364714925563,
+            0.14897178282622156,
+            0.11872753092406073,
+            0.10781080660159344,
+            0.1807225057072846,
+            0.27111371189042277
+        ]
+    },
+    {
+        "speaker": "Chandler",
+        "line": "You want it?",
+        "gold_label": "none",
+        "pred_label": "sarcasm/irony",
+        "probs": [
+            0.1825343016168555,
+            0.17411437845017563,
+            0.11018904426600797,
+            0.09006205264707844,
+            0.17914591159049925,
+            0.26395429652822205
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "Pheebs...",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.15886390279470156,
+            0.16161838903732445,
+            0.11874056790645926,
+            0.09211059901756728,
+            0.16929251008918286,
+            0.2993740274294743
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "You're bleeding.",
+        "gold_label": "none",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.13380832585066268,
+            0.19882641810464696,
+            0.11623697729640003,
+            0.11839047319689303,
+            0.21501445459191737,
+            0.2177233360583187
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "Oh yeah! I got in there myself once. My roommate bet me five bucks that I couldn\u2019t, and then he stuck a board through the handles that locked me in. Yeah. It was funny \u2018til I started feeling like I was in a coffin.",
+        "gold_label": "other",
+        "pred_label": "sarcasm/irony",
+        "probs": [
+            0.1854850063448661,
+            0.18528409920176214,
+            0.1501820934291111,
+            0.09537893044553428,
+            0.21605297622681452,
+            0.16761688317604095
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "Monica, can Phoebe borrow your green dress?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.15128379658359775,
+            0.16920053636601162,
+            0.11973004632024195,
+            0.0875335581639998,
+            0.17243666717705042,
+            0.2998153953890985
+        ]
+    },
+    {
+        "speaker": "Chandler",
+        "line": "Ok, I think she's trying to tell us something. Quick, get the verbs.",
+        "gold_label": "sarcasm/irony",
+        "pred_label": "sarcasm/irony",
+        "probs": [
+            0.17781623555297016,
+            0.1679155323509886,
+            0.12830728830894336,
+            0.10834279384069483,
+            0.18947465525088075,
+            0.2281434984208126
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "Look, Rach, Rach! I've been with my share of women. In fact, I've been with like a lot of people's share of women. The point is, I've never felt about anyone the way Ross felt about you.",
+        "gold_label": "self-deprecating",
+        "pred_label": "other",
+        "probs": [
+            0.1600284376807174,
+            0.18980814599328055,
+            0.15927924637000584,
+            0.08756608902449192,
+            0.22183338525921337,
+            0.18148468822171038
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "Noo!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.15275185889478038,
+            0.1516599786604706,
+            0.12282431301792746,
+            0.09545078782674613,
+            0.16620129891282748,
+            0.31111178503898973
+        ]
+    },
+    {
+        "speaker": "Chandler",
+        "line": "Oh, God.",
+        "gold_label": "none",
+        "pred_label": "sarcasm/irony",
+        "probs": [
+            0.2204672623884227,
+            0.12987518966555903,
+            0.12810202853138625,
+            0.12153159809744123,
+            0.15180164556510206,
+            0.24822226830150812
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "Yeah, see Mon, listen, listen. When Carol and I broke up, I went through the same thing. And you know what I did?",
+        "gold_label": "none",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.15064167895339178,
+            0.1813786243102035,
+            0.13606129533953143,
+            0.07875808970410211,
+            0.170867307734894,
+            0.282292962979684
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "(on machine) \"Hi Rach, are you there? It's me, pick up. Rachel. Rach!\"",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.14539495862651708,
+            0.1791323998664898,
+            0.1210591040313395,
+            0.08936236565466257,
+            0.15891061813114812,
+            0.30614057231629443
+        ]
+    },
+    {
+        "speaker": "Julie",
+        "line": "I was thinking of doing it a little shorter, you know, like Andie McDowell's new haircut?",
+        "gold_label": "none",
+        "pred_label": "other",
+        "probs": [
+            0.16235390125202467,
+            0.18631720186026818,
+            0.161196811586864,
+            0.10355546561468924,
+            0.2158196178428411,
+            0.17075698694215163
+        ]
+    },
+    {
+        "speaker": "Monica",
+        "line": "God, what is wrong with me.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.16653247585126144,
+            0.16726616747964268,
+            0.1507714620726294,
+            0.08931243459256935,
+            0.16515400032031444,
+            0.2609634447824215
+        ]
+    },
+    {
+        "speaker": "Phoebe",
+        "line": "Nothing. Nothing.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.1568280853976929,
+            0.15599038269743876,
+            0.1168688260451758,
+            0.10136864162585385,
+            0.17009586595325848,
+            0.29884817220354815
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "Monica, you\u2019re so lucky! He\u2019s like the most popular guy in school!!",
+        "gold_label": "none",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.14113706344001276,
+            0.20026567610165835,
+            0.12947697720874496,
+            0.09432166612570475,
+            0.20827513255168417,
+            0.2265235143745173
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "Hey Mon!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.14913249459953215,
+            0.16314163971140289,
+            0.11224293433415813,
+            0.10284143814156047,
+            0.15649918530122053,
+            0.3161423153627064
+        ]
+    },
+    {
+        "speaker": "Hombre Man",
+        "line": "Your territory, huh?",
+        "gold_label": "sarcasm/irony",
+        "pred_label": "sarcasm/irony",
+        "probs": [
+            0.18727943055608698,
+            0.16628378388391996,
+            0.11904768453514283,
+            0.08908404282895477,
+            0.17723251365590093,
+            0.2610725482652848
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "(reading the newspaper) Hey, here\u2019s a question; where did you guys get the finest oak East of the Mississippi?",
+        "gold_label": "none",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.14710929955576846,
+            0.17940139105307581,
+            0.12003481573876121,
+            0.106311424081028,
+            0.17899377329044047,
+            0.2681493111820873
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "I\u2019m sorry, sweetie. (shows her the flyer)",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.15317818549142154,
+            0.1612946460956592,
+            0.12154957587130019,
+            0.08754522272095824,
+            0.17434088538175413,
+            0.30209146208716486
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "That only took me an hour.",
+        "gold_label": "sarcasm/irony",
+        "pred_label": "self-deprecating",
+        "probs": [
+            0.17027721606720136,
+            0.15418191373223228,
+            0.15889742247887215,
+            0.0869607075177546,
+            0.1824634269336488,
+            0.2472192871932587
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "Instead of...?",
+        "gold_label": "other",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.16915111628582163,
+            0.190407041591435,
+            0.1068763099738198,
+            0.08812781398831894,
+            0.18299265174999083,
+            0.2624450962129361
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "Does it have to be a whole day?",
+        "gold_label": "teasing/banter",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.18225110896763147,
+            0.18258776982204214,
+            0.12797253746208553,
+            0.09486220539691453,
+            0.18464468714205332,
+            0.22768169865985366
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "(handing him the letter) It\u2019s just some things I\u2019ve been thinking about. Some things about us, and before we can even think about the two of us getting back together, I just need to know how you feel about this stuff.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.16854485934005428,
+            0.15579322214721783,
+            0.1376276007688414,
+            0.10230921757358802,
+            0.1770471071437129,
+            0.2586780079277467
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "I'm so sorry.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.15696118880501825,
+            0.1798426656994298,
+            0.12155581074731553,
+            0.09304184493898199,
+            0.16572394172787297,
+            0.2828745145537688
+        ]
+    },
+    {
+        "speaker": "Monica",
+        "line": "Thank you. My hair is very amused.",
+        "gold_label": "sarcasm/irony",
+        "pred_label": "none",
+        "probs": [
+            0.15410523690045402,
+            0.17128235967564642,
+            0.15574661782585048,
+            0.09115090421579528,
+            0.19363517842670896,
+            0.2340797066808351
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "[Scene: Ross's Apartment, they're all sitting around and talking.]",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.15587804173943814,
+            0.15042740157708184,
+            0.12743519025124944,
+            0.09090235561229518,
+            0.16959025569097896,
+            0.30576677748069814
+        ]
+    },
+    {
+        "speaker": "Phoebe",
+        "line": "I don\u2019t even know how that would work!",
+        "gold_label": "other",
+        "pred_label": "sarcasm/irony",
+        "probs": [
+            0.1946057771176305,
+            0.1493430043441209,
+            0.1370836811704132,
+            0.09363153732014276,
+            0.18756610081473335,
+            0.2377699141341205
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "All right. But, you\u2019re gonna have to tell them. (He opens the cabinet to reveal the chick and the duck living inside with Christmas lights and a disco ball as decorations.)",
+        "gold_label": "other",
+        "pred_label": "other",
+        "probs": [
+            0.17370502361763168,
+            0.18872701508264422,
+            0.11924991139774963,
+            0.08304461746934066,
+            0.2324018072267705,
+            0.20287162520586333
+        ]
+    },
+    {
+        "speaker": "Monica",
+        "line": "He's seeing someone. I can't believe he's seeing someone.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.16168365247538166,
+            0.17455867499460573,
+            0.12659456905345562,
+            0.09028471934425347,
+            0.1955778222654067,
+            0.2513005655921871
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "Oh, she didn't think it would be that big of deal.",
+        "gold_label": "other",
+        "pred_label": "self-deprecating",
+        "probs": [
+            0.17641425284750684,
+            0.14069587933170552,
+            0.17718781386288207,
+            0.10951119504838765,
+            0.15751994318813298,
+            0.23867090827080434
+        ]
+    },
+    {
+        "speaker": "All",
+        "line": "Yes!",
+        "gold_label": "none",
+        "pred_label": "sarcasm/irony",
+        "probs": [
+            0.19458172245326397,
+            0.14814755844820854,
+            0.10601412679335138,
+            0.08674230800216656,
+            0.1725113933154138,
+            0.29200290961404723
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "No?",
+        "gold_label": "teasing/banter",
+        "pred_label": "none",
+        "probs": [
+            0.1597140168489311,
+            0.15691430086616265,
+            0.13146838591520837,
+            0.10063872097869259,
+            0.16211826417846414,
+            0.2891463186631218
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "(Marsha extis and Ross waves Carol into the exhibit.)",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.14496064581354148,
+            0.1576787432584073,
+            0.13887141167366726,
+            0.08920904264168945,
+            0.17499742474280233,
+            0.29428276912279505
+        ]
+    },
+    {
+        "speaker": "Phoebe",
+        "line": "I went shopping with Monica all day, and I had a salad.",
+        "gold_label": "other",
+        "pred_label": "none",
+        "probs": [
+            0.15432704115993529,
+            0.17403863919419899,
+            0.1278353441590745,
+            0.08977764708581208,
+            0.18458666375515237,
+            0.2694346422940849
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "Oh my, would you look at that! (holds up crossed fingers)",
+        "gold_label": "none",
+        "pred_label": "other",
+        "probs": [
+            0.1560593856181965,
+            0.1795960774282953,
+            0.15217516368467385,
+            0.14703963457051294,
+            0.20720327780942932,
+            0.1579264683394727
+        ]
+    },
+    {
+        "speaker": "Chandler",
+        "line": "You're right, I'm sorry. (Burst into song and dances out of the door.) \" Once I was a wooden boy, a little wooden boy... \"",
+        "gold_label": "other",
+        "pred_label": "other",
+        "probs": [
+            0.1746129818455421,
+            0.1794415168467709,
+            0.14392368451043824,
+            0.11640230395556309,
+            0.21875368553715147,
+            0.16686581240337295
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "Mon. Hi!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.1513125865638249,
+            0.159320012707865,
+            0.1206782949369028,
+            0.0908891151445334,
+            0.15703412322334026,
+            0.32076585997295304
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "Oh, making it worse!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.1781941347240621,
+            0.16481877342063722,
+            0.1544254598512645,
+            0.11485393444165536,
+            0.17573697220799878,
+            0.2119707141785111
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "(voice-over) Oh-oh! And then Ross\u2019s new girlfriend, Bonnie, shows up and Rachel convinced her to save her head. And then Ross and Rachel kiss, and now Ross has to choose between Rachel and the bald girl and I don\u2019t know what happened there either...",
+        "gold_label": "other",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.1494772901682318,
+            0.17492732000297617,
+            0.15562257079354525,
+            0.08161093916676755,
+            0.1813832375967916,
+            0.25697861619465556
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "Yeah, then-then who's the guy that painted the faces on the mountain? (Chandler gives him a look like 'You stupid idiot!')",
+        "gold_label": "sarcasm/irony",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.18248953984604815,
+            0.21783346799453185,
+            0.14659631255310296,
+            0.08922040397109171,
+            0.20458453514201275,
+            0.15927573304263198
+        ]
+    },
+    {
+        "speaker": "Phoebe",
+        "line": "(They all stare, bemused.)",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.16699941477795555,
+            0.15589224214131564,
+            0.10124117101012711,
+            0.0943387190833408,
+            0.18850965844361378,
+            0.2930187945436471
+        ]
+    },
+    {
+        "speaker": "Monica",
+        "line": "Rach, did you check the machine?",
+        "gold_label": "none",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.14790070798990296,
+            0.19307865383210399,
+            0.12380005571324888,
+            0.0832390834601271,
+            0.15928973608804692,
+            0.2926917517406993
+        ]
+    },
+    {
+        "speaker": "Phoebe Sr.",
+        "line": "No, I\u2019m not done. I-I-I just want you to know that I, the reason I didn\u2019t look you up was, well I was afraid that you\u2019d react, just well like, the way, the way you\u2019re reacting right now, and can\u2019t we just, y'know, start from here?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.17913099492126006,
+            0.16162117221040598,
+            0.1395454258460982,
+            0.09495323308795474,
+            0.19636092737338717,
+            0.22838822420915217
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "[Scene: The beach house, the next morning. Ross is passed out on the kitchen counter. He wakes up with a start and has one of the pages of the letter stuck to his face.]",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.15681314655355608,
+            0.15486374548651494,
+            0.1366288609337612,
+            0.08266610527037467,
+            0.18160799416709045,
+            0.2874201624898639
+        ]
+    },
+    {
+        "speaker": "Phoebe",
+        "line": "I know I'm not, but you are, and I was trying to spare your feelings.",
+        "gold_label": "teasing/banter",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.16724315174324722,
+            0.186138335670192,
+            0.1546415392668276,
+            0.08648892219123591,
+            0.1874616158335507,
+            0.21802644647081748
+        ]
+    },
+    {
+        "speaker": "Phoebe",
+        "line": "I can't, I have to take my grandmother to the vet.",
+        "gold_label": "other",
+        "pred_label": "other",
+        "probs": [
+            0.17532997967335545,
+            0.1732395706555117,
+            0.13007955965986331,
+            0.09895912076926944,
+            0.22717043902011277,
+            0.19522133767246785
+        ]
+    },
+    {
+        "speaker": "Chandler",
+        "line": "Well, there you go.",
+        "gold_label": "none",
+        "pred_label": "sarcasm/irony",
+        "probs": [
+            0.18901495536744753,
+            0.16056597903532754,
+            0.11715727160525591,
+            0.10749489958584207,
+            0.15260839952766392,
+            0.27315852095549503
+        ]
+    },
+    {
+        "speaker": "Mrs. Geller",
+        "line": "Well what is it? Come on sweetie, your like, freaking me out here.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.15461645430788548,
+            0.17237145951214938,
+            0.1524265318427925,
+            0.08742330933890143,
+            0.1703960653300824,
+            0.2627661796681888
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "Are you kidding? I'm trained for nothing! I was laughed out of twelve interviews today.",
+        "gold_label": "self-deprecating",
+        "pred_label": "other",
+        "probs": [
+            0.17294941621914034,
+            0.18295988386959433,
+            0.14175275556570927,
+            0.10233668618884481,
+            0.20406238970417806,
+            0.19593888335369444
+        ]
+    },
+    {
+        "speaker": "Chandler",
+        "line": "What are you guys doing together?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.16279977187139705,
+            0.18549615353063761,
+            0.1132316993138959,
+            0.08500853346238718,
+            0.15692151969131485,
+            0.2965423407568189
+        ]
+    },
+    {
+        "speaker": "Chandler",
+        "line": "We're not gonna talk about girth are we?",
+        "gold_label": "other",
+        "pred_label": "none",
+        "probs": [
+            0.1643449326329502,
+            0.17555629078412444,
+            0.11234821487405405,
+            0.08731819692012882,
+            0.20993929123932648,
+            0.2504930660988355
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "Oh God, come on you guys, is this really necessary?\u00a0 I mean, I can stop charging anytime I want.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.17840613286554105,
+            0.1549873111646526,
+            0.1441115315758314,
+            0.09414308128183313,
+            0.19899269109337037,
+            0.22935925946935198
+        ]
+    },
+    {
+        "speaker": "Monica",
+        "line": "I don't, I just, I just like the smell of them. So, uh, what are you really doing here Dad?",
+        "gold_label": "none",
+        "pred_label": "self-deprecating",
+        "probs": [
+            0.14177946480361353,
+            0.17067795925095228,
+            0.17566770604889864,
+            0.0813013071511177,
+            0.16754400613424963,
+            0.26302954171000703
+        ]
+    },
+    {
+        "speaker": "Ross",
+        "line": "How's the hair?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.15683659514552276,
+            0.16352152689940927,
+            0.1463284754017521,
+            0.08815856789115264,
+            0.19120126857209885,
+            0.2539535772659353
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "(pause)....Are we still talking about sex?",
+        "gold_label": "other",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.15651269923173552,
+            0.1980930710268542,
+            0.13041448317594467,
+            0.08558665550729869,
+            0.19185921416109006,
+            0.23753387317178662
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "I'm tellin' ya that girl totally winked at me.",
+        "gold_label": "none",
+        "pred_label": "other",
+        "probs": [
+            0.1760851583803161,
+            0.18256959080956403,
+            0.16123148438609497,
+            0.10057632856046445,
+            0.20729737147115698,
+            0.17224008874414523
+        ]
+    },
+    {
+        "speaker": "Joey",
+        "line": "What? That's not? (Realizes) Oh my God.",
+        "gold_label": "none",
+        "pred_label": "pun",
+        "probs": [
+            0.15960976096415005,
+            0.14796172013603587,
+            0.12796465405586344,
+            0.16499428412028128,
+            0.18411101021053378,
+            0.2153585332602325
+        ]
+    },
+    {
+        "speaker": "Phoebe, Ross, and Rachel",
+        "line": "(turning to look at Joey) Ewwww!!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.1485573420889692,
+            0.1620734931531369,
+            0.13052111201570454,
+            0.10249595278728481,
+            0.18549952843733353,
+            0.27085258641873217
+        ]
+    },
+    {
+        "speaker": "Rachel",
+        "line": "Yeah, sure.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.1716978117877742,
+            0.14066691434966855,
+            0.09999260391743611,
+            0.1504172470178945,
+            0.14659568132354592,
+            0.29062974905426137
+        ]
+    },
+    {
+        "speaker": "Monica",
+        "line": "Well, I was thinking, that you gave the guys such great haircuts, I thought, maybe you'd like to do mine?",
+        "gold_label": "none",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.16902719885515857,
+            0.19347390556186078,
+            0.14094681631475636,
+            0.10811629944841966,
+            0.1980549438758983,
+            0.19038080614158392
+        ]
+    },
+    {
+        "speaker": "Chandler",
+        "line": "Boys? We're going in.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.1603331344307461,
+            0.16246670753614867,
+            0.10642905831111489,
+            0.09884828400550424,
+            0.20050241776294062,
+            0.2714204016788358
+        ]
+    }
+]
