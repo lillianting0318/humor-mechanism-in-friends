@@ -339,13 +339,12 @@ colx581
     │           train.csv
     │           train.json
     │
-    ├───model
-    │       distilbert_context.py
-    │       sentence_embedding_lr.py
-    │
     ├───models
+    │       distilbert.py
+    │       distilbert_context.py
     │       ensemble.py
     │       ensemble_tuned.py
+    │       sentence_embedding_lr.py
     │       traditional_episode.py
     │       traditional_episode_context.py
     │       traditional_episode_context_embedding.py
