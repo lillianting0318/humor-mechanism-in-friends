@@ -1,4 +1,4 @@
-# Traditional Baseline — Misclassified Examples (episode version, TF-IDF + MPNet embeddings(prev_line + line)+LR)
+# Traditional Baseline — Misclassified Examples (episode version, TF-IDF (Speaker) + MPNet embeddings(prev_line + line)+LR)
 
 ================================================================================
 

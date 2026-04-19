@@ -1,7 +1,7 @@
 """
-Traditional Baseline Model (episode version TF-IDF(spearker+line) + Mpnet embedding(line+prev_line) + LR
+Traditional Baseline Model (episode version TF-IDF(spearker) + Mpnet embedding(line+prev_line) + LR
 TF-IDF + MPNet embeddings + Logistic Regression for Humor Mechanism Classification
-    - Feature: speaker + line, word-level TF-IDF, line + prev_line, sentence embedding, MPNet
+    - Feature: speaker, word-level TF-IDF, line + prev_line, sentence embedding, MPNet
     - Model: Logistic Regression, class_weight='balanced'
 """
 
@@ -30,7 +30,7 @@ def load_data(filepath):
         return json.load(f)
 
 train_data = load_data(train_path)
-dev_data   = load_data(dev_path)
+dev_data = load_data(dev_path)
 
 print(f"Train size: {len(train_data)}")
 print(f"Dev size: {len(dev_data)}")
@@ -63,26 +63,21 @@ def add_prev_line(data):
 
     return new_data
 
-
 train_data = add_prev_line(train_data)
-dev_data   = add_prev_line(dev_data)
-
+dev_data = add_prev_line(dev_data)
 
 ########################### Step 3: FEATURE EXTRACTION ###########################
 
-train_data = add_prev_line(train_data)
-dev_data   = add_prev_line(dev_data)
-
 train_labels = [d["annotation_tag"] for d in train_data]
-dev_labels   = [d["annotation_tag"] for d in dev_data]
+dev_labels = [d["annotation_tag"] for d in dev_data]
 
 # TF-IDF branch: speaker + current line
 train_tfidf_texts = [d["speaker"] for d in train_data]
-dev_tfidf_texts   = [d["speaker"] for d in dev_data]
+dev_tfidf_texts = [d["speaker"] for d in dev_data]
 
 # MPNet branch: prev_line + current line
 train_embed_texts = [d["prev_line"] + " " + d["line"] for d in train_data]
-dev_embed_texts   = [d["prev_line"] + " " + d["line"] for d in dev_data]
+dev_embed_texts = [d["prev_line"] + " " + d["line"] for d in dev_data]
 
 print("\nLabel distribution in train set:")
 for tag, count in Counter(train_labels).most_common():
@@ -96,16 +91,16 @@ vectorizer = TfidfVectorizer(
 )
 
 X_train_tfidf = vectorizer.fit_transform(train_tfidf_texts)
-X_dev_tfidf   = vectorizer.transform(dev_tfidf_texts)
+X_dev_tfidf = vectorizer.transform(dev_tfidf_texts)
 
 # MPNet for contextual semantic representation
 encoder = SentenceTransformer("all-mpnet-base-v2")
 train_embeddings = encoder.encode(train_embed_texts, show_progress_bar=True)
-dev_embeddings   = encoder.encode(dev_embed_texts, show_progress_bar=True)
+dev_embeddings = encoder.encode(dev_embed_texts, show_progress_bar=True)
 
 # Combine sparse + dense features
 X_train = hstack([X_train_tfidf, csr_matrix(train_embeddings)])
-X_dev   = hstack([X_dev_tfidf, csr_matrix(dev_embeddings)])
+X_dev = hstack([X_dev_tfidf, csr_matrix(dev_embeddings)])
 
 ########################### Step 4: HYPERPARAMETER TUNING & MODEL TRAINING ###########################
 
@@ -223,10 +218,10 @@ os.makedirs(RESULTS_DIR, exist_ok=True)
 results_path = os.path.join(RESULTS_DIR, "traditional_episode_context_embedding_results.md")
 
 with open(results_path, "w") as f:
-    f.write(f"# Traditional Baseline (episode version, TF-IDF (speaker + line) + MPNet embeddings (prev_line + line), best C={best_C}) \n\n")
+    f.write(f"# Traditional Baseline (episode version, TF-IDF (speaker) + MPNet embeddings (prev_line + line), best C={best_C}) \n\n")
     f.write(f"- Train size: {len(train_data)}\n")
     f.write(f"- Dev size: {len(dev_data)}\n")
-    f.write("- Features: speaker + current line (TF-IDF) + current line + previous line (MPNet embedding)\n")
+    f.write("- Features: speaker (TF-IDF) + current line + previous line (MPNet embedding)\n")
     f.write("- Transfer model: all-mpnet-base-v2 (frozen sentence encoder)\n")
     f.write(f"- Classifier: Logistic Regression (C={best_C}, class_weight='balanced')\n\n")
 
@@ -284,7 +279,7 @@ for entry, true_label, pred_label in errors[:20]:
 
 errors_path = os.path.join(RESULTS_DIR, "traditional_episode_context_embedding_errors.md")
 with open(errors_path, "w") as f:
-    f.write("# Traditional Baseline — Misclassified Examples (episode version, TF-IDF + MPNet embeddings(prev_line + line)+LR)\n\n")
+    f.write("# Traditional Baseline — Misclassified Examples (episode version, TF-IDF (Speaker) + MPNet embeddings(prev_line + line)+LR)\n\n")
     f.write("=" *80 +"\n\n")
     f.write(f"Total errors: {len(errors)} / {len(dev_labels)}\n\n")
     for entry, true_label, pred_label in errors:

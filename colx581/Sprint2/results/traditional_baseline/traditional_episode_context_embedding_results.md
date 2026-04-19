@@ -1,8 +1,8 @@
-# Traditional Baseline (episode version, TF-IDF (speaker + line) + MPNet embeddings (prev_line + line), best C=8.0) 
+# Traditional Baseline (episode version, TF-IDF (speaker) + MPNet embeddings (prev_line + line), best C=8.0) 
 
 - Train size: 1189
 - Dev size: 129
-- Features: speaker + current line (TF-IDF) + current line + previous line (MPNet embedding)
+- Features: speaker (TF-IDF) + current line + previous line (MPNet embedding)
 - Transfer model: all-mpnet-base-v2 (frozen sentence encoder)
 - Classifier: Logistic Regression (C=8.0, class_weight='balanced')
 
