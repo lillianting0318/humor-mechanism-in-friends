@@ -1,4 +1,4 @@
-# COLX_523_Project: Humor Mechanism in the TV Sitcom Friends
+# COLX_581 & COLX_523_Project: Humor Mechanism in the TV Sitcom Friends
 
 **Team Members:** Agnes Tseng, Lillian Ting, Infinity Fu, Vincent Yi
 University of British Columbia
@@ -106,6 +106,8 @@ The project repository is organized as follows:
 - `README.md`: Project overview and setup instructions.
 
 - `.gitignore`
+
+- `colx581`: All the required files that related to COLX581. And details are under the section COLX_581
 
 ## Data Source
 
@@ -277,3 +279,123 @@ language usage. Cambridge University Press.
 [5 ]Katz, B. F. (1993). A neural resolution of the
 incongruity-resolution and incongruity theories of humour. Connection
 Science, 5(1), 59–75. <https://doi.org/10.1080/09540099308915685>
+
+### COLX_581 Sprints
+The structure of the colx581 folder: 
+``` text
+colx581
+├───Sprint1
+│   ├───data
+│   │       dev.csv
+│   │       dev.json
+│   │       test.csv
+│   │       test.json
+│   │       train.csv
+│   │       train.json
+│   │
+│   ├───models
+│   │       ablation.py
+│   │       distilbert_tag.py
+│   │       traditional_baseline_final.py
+│   │       traditional_baseline_initial.py
+│   │
+│   ├───results
+│   │   ├───distilbert_tag
+│   │   │       dev_results.json
+│   │   │       distilbert_tag_dev_results.md
+│   │   │       error_analysis.md
+│   │   │       test_results.json
+│   │   │
+│   │   └───traditional_baseline
+│   │           ablation_results.md
+│   │           error_analysis.md
+│   │           traditional_baseline_final_errors.md
+│   │           traditional_baseline_final_results.md
+│   │           traditional_baseline_initial_errors.md
+│   │           traditional_baseline_initial_results.md
+│   │
+│   ├───scripts
+│   │       data_split.py
+│   │       error_analysis.py
+│   │       eval_metrics.py
+│   │
+│   └───writeups
+│           sprint_1.tex
+│
+└───Sprint2
+    ├───data
+    │   │   dev.csv
+    │   │   dev.json
+    │   │   test.csv
+    │   │   test.json
+    │   │   train.csv
+    │   │   train.json
+    │   │
+    │   └───data_split_by_episode
+    │           dev.csv
+    │           dev.json
+    │           test.csv
+    │           test.json
+    │           train.csv
+    │           train.json
+    │
+    ├───models
+    │       distilbert.py
+    │       distilbert_context.py
+    │       ensemble.py
+    │       ensemble_tuned.py
+    │       sentence_embedding_lr.py
+    │       traditional_episode.py
+    │       traditional_episode_context.py
+    │       traditional_episode_context_embedding.py
+    │       traditional_episode_embedding.py
+    │       traditional_season_embedding.py
+    │
+    ├───results
+    │   ├───distilbert_context_episode
+    │   │       dev_results.json
+    │   │       test_predictions.json
+    │   │       test_results.json
+    │   │
+    │   ├───distilbert_context_season
+    │   │       dev_results.json
+    │   │       test_predictions.json
+    │   │       test_results.json
+    │   │
+    │   ├───ensemble
+    │   │       dev_results.json
+    │   │       ensemble_dev_errors.md
+    │   │       ensemble_dev_results.md
+    │   │       test_predictions.json
+    │   │       test_results.json
+    │   │
+    │   ├───ensemble_tuned
+    │   │       dev_results.json
+    │   │       ensemble_tuned_dev_errors.md
+    │   │       ensemble_tuned_dev_results.md
+    │   │       test_predictions.json
+    │   │       test_results.json
+    │   │
+    │   ├───sentence_embedding_lr_episode
+    │   │       dev_predictions.json
+    │   │       dev_results.json
+    │   │       test_predictions.json
+    │   │       test_results.json
+    │   │
+    │   └───traditional_baseline
+    │           traditional_baseline_episode_context_results.md
+    │           traditional_episode_context_embedding_errors.md
+    │           traditional_episode_context_embedding_results.md
+    │           traditional_episode_embedding_errors.md
+    │           traditional_episode_embedding_results.md
+    │           traditional_episode_errors.md
+    │           traditional_episode_results.md
+    │           traditional_season_embedding_errors.md
+    │           traditional_season_embedding_results.md
+    │
+    ├───scripts
+    │       data_split_by_episode.py
+    │
+    └───writeups
+            sprint_2.tex
+```

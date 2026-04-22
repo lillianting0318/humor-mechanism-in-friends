@@ -141,8 +141,6 @@ best_model = LogisticRegression(
     random_state=581
 )
 best_model.fit(X_train, train_labels)
-best_preds = best_model.predict(X_dev)
-best_report = classification_report(dev_labels, best_preds, digits=3, zero_division=0)
 
 ########################### Step 4: EVALUATION ###########################
 # Primary metric: macro F1

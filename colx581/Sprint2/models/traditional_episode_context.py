@@ -108,7 +108,7 @@ for C in C_values:
     model = LogisticRegression(
         C=C,
         class_weight="balanced",
-        max_iter=1000,
+        max_iter=3000,
         random_state=581
     )
 
@@ -127,7 +127,7 @@ print(f"\nBest C: {best_C}, F1: {best_f1:.3f}")
 model = LogisticRegression(
     C=best_C,
     class_weight="balanced",
-    max_iter=1000,
+    max_iter=3000,
     random_state=581
 )
 
