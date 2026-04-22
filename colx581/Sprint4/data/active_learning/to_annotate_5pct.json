@@ -1,0 +1,422 @@
+[
+  {
+    "season": 10,
+    "episode": 12,
+    "title": "Phoebe's Wedding",
+    "speaker": "Monica",
+    "line": "Ok. Hold on. (her mobile phone rings) Geller here! No! I said it has to be there by 4 o'clock. Goodbye. (she hangs up) Oh, how hard it is to make an ice sculpture?",
+    "prev_speaker": "Phoebe",
+    "next_speaker": "Phoebe",
+    "annotation_tag": "none",
+    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model",
+    "probs": [
+      0.010609322227537632,
+      0.058024246245622635,
+      0.02095009945333004,
+      0.01603749766945839,
+      0.4452122747898102,
+      0.44916656613349915
+    ],
+    "confidence": 0.44916656613349915,
+    "al_score": 0.003954291343688965
+  },
+  {
+    "season": 1,
+    "episode": 24,
+    "title": "Rachel Finds Out",
+    "speaker": "Chandler",
+    "line": "No it's not. It's small. It's tiny. It's petite. It's wee.",
+    "prev_speaker": "Phoebe",
+    "next_speaker": "Phoebe",
+    "annotation_tag": "other",
+    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model",
+    "probs": [
+      0.0046298871748149395,
+      0.1930074393749237,
+      0.051783718168735504,
+      0.021392695605754852,
+      0.36893710494041443,
+      0.3602491021156311
+    ],
+    "confidence": 0.36893710494041443,
+    "al_score": 0.008688002824783325
+  },
+  {
+    "season": 7,
+    "episode": 12,
+    "title": "They're Up All Night",
+    "speaker": "Chandler",
+    "line": "Sorry, I just…can’t sleep. Ooh! (Turns on the light and Monica groans.) Where is that book that you are reading with the two women who were ice-skating and wearing, wearing those hats with the flowers on it? Because every time I look at that cover I’m like…(Fake snores.)",
+    "prev_speaker": "Monica",
+    "next_speaker": "Monica",
+    "annotation_tag": "other",
+    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model",
+    "probs": [
+      0.004713781177997589,
+      0.2530653774738312,
+      0.18010641634464264,
+      0.01766628585755825,
+      0.2766798138618469,
+      0.2677682936191559
+    ],
+    "confidence": 0.2766798138618469,
+    "al_score": 0.00891152024269104
+  },
+  {
+    "season": 1,
+    "episode": 3,
+    "title": "The Thumb",
+    "speaker": "Joey",
+    "line": "Even nicer when everyone gets to wear their underwear..",
+    "prev_speaker": "Monica",
+    "next_speaker": "Rachel",
+    "annotation_tag": "other",
+    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model",
+    "probs": [
+      0.1348467469215393,
+      0.31986963748931885,
+      0.021009912714362144,
+      0.018220318481326103,
+      0.34548014402389526,
+      0.16057322919368744
+    ],
+    "confidence": 0.34548014402389526,
+    "al_score": 0.025610506534576416
+  },
+  {
+    "season": 8,
+    "episode": 9,
+    "title": "The Rumor",
+    "speaker": "Phoebe",
+    "line": "Joey! Those are my maternity pants!",
+    "prev_speaker": "Joey",
+    "next_speaker": "Joey",
+    "annotation_tag": "other",
+    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model",
+    "probs": [
+      0.005221482366323471,
+      0.44157445430755615,
+      0.0576312281191349,
+      0.019509144127368927,
+      0.4731201231479645,
+      0.0029435192700475454
+    ],
+    "confidence": 0.4731201231479645,
+    "al_score": 0.031545668840408325
+  },
+  {
+    "season": 3,
+    "episode": 12,
+    "title": "All The Jealousy",
+    "speaker": "Rachel",
+    "line": "Oh!! I love this job! (her phone rings) Wow! My first call.",
+    "prev_speaker": "Mark",
+    "next_speaker": "Mark",
+    "annotation_tag": "sarcasm/irony",
+    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model",
+    "probs": [
+      0.4992278218269348,
+      0.017978578805923462,
+      0.013578486628830433,
+      0.005345341749489307,
+      0.461701899766922,
+      0.002167842583730817
+    ],
+    "confidence": 0.4992278218269348,
+    "al_score": 0.03752592206001282
+  },
+  {
+    "season": 10,
+    "episode": 2,
+    "title": "Ross Is Fine",
+    "speaker": "Phoebe",
+    "line": "Oh, god, the last time I babysat them, they did the funniest   thing..",
+    "prev_speaker": "Frank Jr.",
+    "next_speaker": "Frank Jr.",
+    "annotation_tag": "none",
+    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model",
+    "probs": [
+      0.08179905265569687,
+      0.37901875376701355,
+      0.06671272963285446,
+      0.020080208778381348,
+      0.03178129345178604,
+      0.42060792446136475
+    ],
+    "confidence": 0.42060792446136475,
+    "al_score": 0.041589170694351196
+  },
+  {
+    "season": 4,
+    "episode": 17,
+    "title": "The Free Porn",
+    "speaker": "Monica",
+    "line": "(interrupting him) No-no-no, don’t-don’t do the accent. You’ve got to see her again.",
+    "prev_speaker": "Ross",
+    "next_speaker": "Ross",
+    "annotation_tag": "other",
+    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model",
+    "probs": [
+      0.01325654610991478,
+      0.06897537410259247,
+      0.037841103971004486,
+      0.005385128781199455,
+      0.46329084038734436,
+      0.4112509787082672
+    ],
+    "confidence": 0.46329084038734436,
+    "al_score": 0.05203986167907715
+  },
+  {
+    "season": 7,
+    "episode": 7,
+    "title": "Ross's Library Book",
+    "speaker": "Ross",
+    "line": "I find Marion’s views far to progressionist.",
+    "prev_speaker": "Woman",
+    "next_speaker": "Woman",
+    "annotation_tag": "none",
+    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model",
+    "probs": [
+      0.31934642791748047,
+      0.08602309226989746,
+      0.11709854006767273,
+      0.027946634218096733,
+      0.0746326670050621,
+      0.3749527633190155
+    ],
+    "confidence": 0.3749527633190155,
+    "al_score": 0.055606335401535034
+  },
+  {
+    "season": 7,
+    "episode": 23,
+    "title": "Chandler And Monica's Wedding",
+    "speaker": "Joey",
+    "line": "I would sooner die in this hellhole then see her back with you!",
+    "prev_speaker": "Monica",
+    "next_speaker": "Richard",
+    "annotation_tag": "none",
+    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model",
+    "probs": [
+      0.17333239316940308,
+      0.3203071653842926,
+      0.02993812970817089,
+      0.016890404745936394,
+      0.07626238465309143,
+      0.38326945900917053
+    ],
+    "confidence": 0.38326945900917053,
+    "al_score": 0.06296229362487793
+  },
+  {
+    "season": 2,
+    "episode": 6,
+    "title": "The Baby On The Bus",
+    "speaker": "Phoebe",
+    "line": "Yeah, much better. And you know what, don't feel bad, because it's a hard song.",
+    "prev_speaker": "Stephanie",
+    "next_speaker": "Stephanie",
+    "annotation_tag": "teasing/banter",
+    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model",
+    "probs": [
+      0.10487642884254456,
+      0.38366612792015076,
+      0.04858443886041641,
+      0.08725085854530334,
+      0.057273682206869125,
+      0.31834855675697327
+    ],
+    "confidence": 0.38366612792015076,
+    "al_score": 0.06531757116317749
+  },
+  {
+    "season": 7,
+    "episode": 22,
+    "title": "Chandler's Dad",
+    "speaker": "Rachel",
+    "line": "Take the top down did ya?",
+    "prev_speaker": "Ross",
+    "next_speaker": "Ross",
+    "annotation_tag": "other",
+    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model",
+    "probs": [
+      0.004504096228629351,
+      0.4281977117061615,
+      0.0041276682168245316,
+      0.007270570378750563,
+      0.5040838122367859,
+      0.05181615427136421
+    ],
+    "confidence": 0.5040838122367859,
+    "al_score": 0.07588610053062439
+  },
+  {
+    "season": 8,
+    "episode": 16,
+    "title": "Joey Tells Rachel",
+    "speaker": "Chandler",
+    "line": "I believe in tall, handsome strangers who hit on my wife!",
+    "prev_speaker": "Phoebe",
+    "next_speaker": "Phoebe",
+    "annotation_tag": "sarcasm/irony",
+    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model",
+    "probs": [
+      0.5089754462242126,
+      0.025664405897259712,
+      0.019476238638162613,
+      0.004432061221450567,
+      0.4295738935470581,
+      0.011877902783453465
+    ],
+    "confidence": 0.5089754462242126,
+    "al_score": 0.07940155267715454
+  },
+  {
+    "season": 2,
+    "episode": 6,
+    "title": "The Baby On The Bus",
+    "speaker": "Rachel",
+    "line": "Yeah. Who's workin' for you babe?",
+    "prev_speaker": "Phoebe",
+    "next_speaker": "Phoebe",
+    "annotation_tag": "teasing/banter",
+    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model",
+    "probs": [
+      0.01486802939325571,
+      0.5270767211914062,
+      0.004869249649345875,
+      0.010879307053983212,
+      0.012316782027482986,
+      0.4299899935722351
+    ],
+    "confidence": 0.5270767211914062,
+    "al_score": 0.09708672761917114
+  },
+  {
+    "season": 3,
+    "episode": 16,
+    "title": "The Morning After",
+    "speaker": "Joey",
+    "line": "Don’t answer that.",
+    "prev_speaker": "Rachel",
+    "next_speaker": "Rachel",
+    "annotation_tag": "none",
+    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model",
+    "probs": [
+      0.1987944394350052,
+      0.006622180342674255,
+      0.008385656401515007,
+      0.009562153369188309,
+      0.3224601149559021,
+      0.4541754126548767
+    ],
+    "confidence": 0.4541754126548767,
+    "al_score": 0.1317152976989746
+  },
+  {
+    "season": 2,
+    "episode": 19,
+    "title": "Eddie Won't Go",
+    "speaker": "Joey",
+    "line": "All the way to the airport huh? You know that's over 30 miles, that's gonna cost",
+    "prev_speaker": "Eddie",
+    "next_speaker": "Casting Guy",
+    "annotation_tag": "other",
+    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model",
+    "probs": [
+      0.252890408039093,
+      0.005047827493399382,
+      0.0073842937126755714,
+      0.005121821071952581,
+      0.4347476065158844,
+      0.2948080003261566
+    ],
+    "confidence": 0.4347476065158844,
+    "al_score": 0.13993960618972778
+  },
+  {
+    "season": 7,
+    "episode": 4,
+    "title": "Rachel's Assistant",
+    "speaker": "Joey",
+    "line": "Why would they do that?! It was a good show right?!",
+    "prev_speaker": "Rachel",
+    "next_speaker": "Joey",
+    "annotation_tag": "sarcasm/irony",
+    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model",
+    "probs": [
+      0.5493515729904175,
+      0.02358563430607319,
+      0.00530586950480938,
+      0.004658990073949099,
+      0.01216935459524393,
+      0.4049285650253296
+    ],
+    "confidence": 0.5493515729904175,
+    "al_score": 0.1444230079650879
+  },
+  {
+    "season": 8,
+    "episode": 3,
+    "title": "Rachel Tells...",
+    "speaker": "Ross",
+    "line": "Come on! Come on! Here, okay-okay, you see this? (Points) This tiny thing that looks like a peanut?",
+    "prev_speaker": "Rachel",
+    "next_speaker": "Rachel",
+    "annotation_tag": "none",
+    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model",
+    "probs": [
+      0.0036607745569199324,
+      0.029461346566677094,
+      0.004799709189683199,
+      0.005472996737807989,
+      0.4029429852962494,
+      0.553662121295929
+    ],
+    "confidence": 0.553662121295929,
+    "al_score": 0.15071913599967957
+  },
+  {
+    "season": 2,
+    "episode": 7,
+    "title": "Ross Finds Out",
+    "speaker": "Rachel",
+    "line": "And ya know what, now I've got closure.",
+    "prev_speaker": "Rachel",
+    "next_speaker": "Ross",
+    "annotation_tag": "other",
+    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model",
+    "probs": [
+      0.2856237292289734,
+      0.1457889974117279,
+      0.03574686124920845,
+      0.012071765959262848,
+      0.44680407643318176,
+      0.07396458834409714
+    ],
+    "confidence": 0.44680407643318176,
+    "al_score": 0.16118034720420837
+  },
+  {
+    "season": 9,
+    "episode": 20,
+    "title": "The Soap Opera Party",
+    "speaker": "Rachel",
+    "line": "Yeah, and he does it every year! That's why he's sending you to that play! That's why he sent us to that medieval restaurant and to that button factory!",
+    "prev_speaker": "Phoebe",
+    "next_speaker": "Phoebe",
+    "annotation_tag": "other",
+    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model",
+    "probs": [
+      0.016539564356207848,
+      0.34276893734931946,
+      0.053455036133527756,
+      0.012885946780443192,
+      0.5176768898963928,
+      0.05667365342378616
+    ],
+    "confidence": 0.5176768898963928,
+    "al_score": 0.17490795254707336
+  }
+]
