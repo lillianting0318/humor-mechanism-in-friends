@@ -10,3 +10,4 @@ results/distilbert_tag/checkpoint-*/
 results/ensemble_distilbert_ckpt/checkpoint-*/
 results/ensemble_tuned_distilbert_ckpt/checkpoint-*/
 results/ensemble_tuned_distilbert_ckpt/checkpoint-*/
+*.pt
