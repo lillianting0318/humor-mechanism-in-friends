@@ -6,9 +6,8 @@
 
 Files:
 
-- `friends_corpus.json` (full corpus)
-- `friend_annotated.json` (human-labeled data)
-
+- `Humor_Mechanism_in_Friends/data/corpus/friends_corpus.json` (full corpus)
+- `Humor_Mechanism_in_Friends/data/annotations/friend_annotated.json` (human-labeled data)
 We removed annotated examples from the full corpus.
 
 ### Step 2: Randomly sample 400 examples
@@ -73,5 +72,6 @@ Best result:
 
 | Dataset / Model                             | Dev F1 | Test F1|
 |---------------------------------------------|--------|--------|
-| DistilBERT+POS (original train set)         | 0.2393 | 0.1956 |
+| DistilBERT+POS (original train set)         | 0.2936 | 0.2086 |
 | DistilBERT+POS + Bootstrap (conf >= 0.80)   | 0.2988 | 0.1962 |
+| DistilBERT+POS + Bootstrap (all 400 lines)  | 0.2873 | 0.2143 |
