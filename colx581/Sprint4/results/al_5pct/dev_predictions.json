@@ -1,0 +1,3090 @@
+[
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Phoebe",
+        "line": "Oh, was I doing it again?",
+        "gold_label": "other",
+        "pred_label": "none",
+        "probs": [
+            2.0357374523882754e-05,
+            0.0006379347178153694,
+            0.0001058597699739039,
+            0.00012229097774252295,
+            0.00022173897013999522,
+            0.9988918900489807
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 1,
+        "speaker": "Ross",
+        "line": "The screaming guy?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.0003164795052725822,
+            0.12559273838996887,
+            0.0006996732554398477,
+            0.0021915363613516092,
+            0.01851366087794304,
+            0.8526859283447266
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 1,
+        "speaker": "Joey",
+        "line": "B-bye Janice. So when ya' dumpin' her.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            7.400379399769008e-05,
+            0.0008970652706921101,
+            9.53600974753499e-05,
+            0.00029678575810976326,
+            0.0003124832292087376,
+            0.9983242154121399
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Rachel",
+        "line": "Um... my... father.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.0008104763110168278,
+            2.8165299227111973e-05,
+            0.00017801288049668074,
+            0.0002512942301109433,
+            0.0006156720919534564,
+            0.9981163740158081
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Monica",
+        "line": "How'd you pay for them?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            3.2229541830020025e-05,
+            6.164836668176576e-05,
+            3.0135093766148202e-05,
+            4.442644421942532e-05,
+            6.765565922250971e-05,
+            0.9997639060020447
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Joey",
+        "line": "(bursts out laughing again) I can't believe you didn't know it was a line!",
+        "gold_label": "teasing/banter",
+        "pred_label": "none",
+        "probs": [
+            0.003895056899636984,
+            8.12977013993077e-05,
+            0.0012476316187530756,
+            0.0007039247429929674,
+            0.00035989918978884816,
+            0.9937122464179993
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Phoebe",
+        "line": "(interrupting) I\u2019m not asking!",
+        "gold_label": "teasing/banter",
+        "pred_label": "none",
+        "probs": [
+            0.0020585248712450266,
+            4.227848330629058e-05,
+            0.0015520432498306036,
+            0.0003361085255164653,
+            0.0016744100721552968,
+            0.9943365454673767
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Joey",
+        "line": "Morning, Paul.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            6.976046279305592e-05,
+            5.735335435019806e-05,
+            4.7861467464827e-05,
+            9.878067794488743e-05,
+            1.5126579455682077e-05,
+            0.9997110962867737
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Monica",
+        "line": "(screaming in pain) Ow!! Ow!!!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            9.024616156239063e-05,
+            4.303390232962556e-05,
+            5.713006612495519e-05,
+            9.222483640769497e-05,
+            7.432670099660754e-05,
+            0.999643087387085
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 2,
+        "speaker": "Phoebe",
+        "line": "Monica, she will kill you. She will kill you like a dog in the street.",
+        "gold_label": "other",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.0002817827626131475,
+            0.9865278601646423,
+            0.0005592360394075513,
+            0.0009212263394147158,
+            0.011035861447453499,
+            0.0006741532706655562
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Ursula",
+        "line": "Yeah. So how have you been doing?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            4.639113103621639e-05,
+            5.031442196923308e-05,
+            6.127227970864624e-05,
+            5.430390956462361e-05,
+            2.141325967386365e-05,
+            0.9997662901878357
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 2,
+        "speaker": "Monica",
+        "line": "You're welcome.",
+        "gold_label": "sarcasm/irony",
+        "pred_label": "none",
+        "probs": [
+            4.167659790255129e-05,
+            0.0002089782356051728,
+            2.473015592840966e-05,
+            7.664015720365569e-05,
+            0.0001232843496836722,
+            0.999524712562561
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 1,
+        "speaker": "Phoebe",
+        "line": "(to Chandler and Ross) Thank you.",
+        "gold_label": "sarcasm/irony",
+        "pred_label": "none",
+        "probs": [
+            4.868308678851463e-05,
+            3.950398968299851e-05,
+            3.5200442653149366e-05,
+            6.654494063695893e-05,
+            3.636471228674054e-05,
+            0.9997738003730774
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 2,
+        "speaker": "Rachel",
+        "line": "Do we have to tell her?",
+        "gold_label": "none",
+        "pred_label": "other",
+        "probs": [
+            0.0012847278267145157,
+            0.0008378812344744802,
+            0.0005455393111333251,
+            0.0016909379046410322,
+            0.9286050200462341,
+            0.06703591346740723
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 1,
+        "speaker": "Rachel",
+        "line": "How is she?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.00024172005942091346,
+            0.00022448170057032257,
+            5.6950997532112524e-05,
+            8.915097714634612e-05,
+            2.0938736270181835e-05,
+            0.999366819858551
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Chandler",
+        "line": "(deadpan) Yes, and we're very excited about it.",
+        "gold_label": "sarcasm/irony",
+        "pred_label": "none",
+        "probs": [
+            0.00011717826419044286,
+            6.517855217680335e-05,
+            7.508532871725038e-05,
+            7.988219294929877e-05,
+            4.037552571389824e-05,
+            0.9996223449707031
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 2,
+        "speaker": "Guy",
+        "line": "No, you, you can\u2019t fit in that thing. That\u2019s not deep enough.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.00022080139024183154,
+            0.0004530615115072578,
+            0.0013726504985243082,
+            0.0010193058988079429,
+            0.02185792289674282,
+            0.9750761985778809
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 2,
+        "speaker": "Chip",
+        "line": "(Monica takes a big swig of her martini.)",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            5.122278889757581e-05,
+            0.00013153161853551865,
+            5.6574011978227645e-05,
+            7.98698456492275e-05,
+            2.2282323698163964e-05,
+            0.999658465385437
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 1,
+        "speaker": "Joey",
+        "line": "Yeah, I know, I sleep in the next room.",
+        "gold_label": "sarcasm/irony",
+        "pred_label": "none",
+        "probs": [
+            3.105740324826911e-05,
+            3.1688326998846605e-05,
+            5.353438973543234e-05,
+            7.288519555004314e-05,
+            6.37291741441004e-05,
+            0.9997469782829285
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Joey",
+        "line": "That wasn't a real date?! What the hell do you do on a real date?",
+        "gold_label": "other",
+        "pred_label": "none",
+        "probs": [
+            0.00014847973943687975,
+            5.850125671713613e-05,
+            0.0001733773242449388,
+            8.256060391431674e-05,
+            6.948813097551465e-05,
+            0.9994675517082214
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Monica",
+        "line": "(sets down some cards) Gin.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.0002736560127232224,
+            0.0001125138223869726,
+            0.00010575321357464418,
+            0.0005316348397172987,
+            0.008648848161101341,
+            0.9903276562690735
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 1,
+        "speaker": "Rachel",
+        "line": "What?!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            6.448690692195669e-05,
+            4.09408712584991e-05,
+            6.172608118504286e-05,
+            6.663444946752861e-05,
+            2.8015398129355162e-05,
+            0.9997381567955017
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 2,
+        "speaker": "Phoebe",
+        "line": "That won't go with this dress though.",
+        "gold_label": "none",
+        "pred_label": "other",
+        "probs": [
+            0.0009667488047853112,
+            0.0020920035894960165,
+            0.0006770387408323586,
+            0.0013775001280009747,
+            0.9766052961349487,
+            0.018281441181898117
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 2,
+        "speaker": "Chip",
+        "line": "(on machine) Hey Monica, it\u2019s Chip.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            3.5571385524235666e-05,
+            6.504250632133335e-05,
+            4.9863967433338985e-05,
+            0.00010020342597272247,
+            3.240393562009558e-05,
+            0.9997168183326721
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 1,
+        "speaker": "Rachel",
+        "line": "You really, really need to get some sleep, honey.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            4.881918357568793e-05,
+            0.00012994100688956678,
+            3.153480065520853e-05,
+            0.00012162218627054244,
+            5.128908378537744e-05,
+            0.9996167421340942
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 2,
+        "speaker": "Chandler",
+        "line": "Uh-huh, first you tell us where you got the prettiest lace in all the land.",
+        "gold_label": "sarcasm/irony",
+        "pred_label": "other",
+        "probs": [
+            0.007182182744145393,
+            0.09049049019813538,
+            0.00045058573596179485,
+            0.0016016936860978603,
+            0.8998764753341675,
+            0.00039856156217865646
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Ross",
+        "line": "C'mon, cut. Cut, cut, cut,...",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.00010024518269347027,
+            1.9298207917017862e-05,
+            0.0001021887146634981,
+            0.00012569606769829988,
+            0.00025803755852393806,
+            0.9993945360183716
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 2,
+        "speaker": "Monica",
+        "line": "(entering from her bedroom carrying a present) Ok, these were unbelievably expensive, and I know he's gonna grow out of them in like, 20 minutes, but I couldn't resist. (There a little pair of Nike shoes.)",
+        "gold_label": "other",
+        "pred_label": "other",
+        "probs": [
+            7.285281753866002e-05,
+            0.0004719316493719816,
+            0.0038656764663755894,
+            0.0012817756505683064,
+            0.9460135698318481,
+            0.04829423874616623
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 2,
+        "speaker": "Phoebe",
+        "line": "Yeah? (sees Ross) Hi!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            4.18617892137263e-05,
+            8.245517528848723e-05,
+            5.821547892992385e-05,
+            8.505132427671924e-05,
+            1.4954506696085446e-05,
+            0.9997174143791199
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Chandler",
+        "line": "(following Monica) We were two miles from the house. Scared and alone. We didn\u2019t think we could make it. (He goes to put his hands on Monica\u2019s shoulders but for some reason can quite complete the action and pulls back.)",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            8.045894355745986e-05,
+            0.00013675971422344446,
+            0.0011064524296671152,
+            0.00011815583275165409,
+            0.0017446595011278987,
+            0.9968135952949524
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 1,
+        "speaker": "Joey",
+        "line": "Oh, hey. Come on man, don't look at me like that, she used to drive you nuts before too, remember?",
+        "gold_label": "none",
+        "pred_label": "other",
+        "probs": [
+            0.0005000127130188048,
+            0.0777432769536972,
+            0.0005060082767158747,
+            0.0025336695834994316,
+            0.917636513710022,
+            0.0010804467601701617
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Phoebe",
+        "line": "What does that mean? \u00a0 Does he sell it, drink it, or just complain a lot? (Chandler doesn't know.)",
+        "gold_label": "other",
+        "pred_label": "none",
+        "probs": [
+            0.0005175939877517521,
+            0.0002335850876988843,
+            0.00014511861081700772,
+            8.171247463906184e-05,
+            0.0009959859307855368,
+            0.9980260133743286
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 1,
+        "speaker": "Rachel",
+        "line": "No, I think that was the whole all.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.00013701945135835558,
+            5.996443360345438e-05,
+            9.13551848498173e-05,
+            7.369409286184236e-05,
+            2.144145946658682e-05,
+            0.9996166229248047
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Rachel",
+        "line": "I'm just serving it.",
+        "gold_label": "none",
+        "pred_label": "other",
+        "probs": [
+            0.002578888088464737,
+            0.0017446550773456693,
+            0.0003167792165186256,
+            0.0007991495658643544,
+            0.9944648146629333,
+            9.571091504767537e-05
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Monica",
+        "line": "I was in too much pain.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.00012310079182498157,
+            0.00011959567927988246,
+            6.930239760549739e-05,
+            0.00016739056445658207,
+            6.677273631794378e-05,
+            0.9994538426399231
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 1,
+        "speaker": "Rachel",
+        "line": "At his apartment. Is this juice?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            7.889010157668963e-05,
+            0.0001558028016006574,
+            0.00024122076865751296,
+            0.0007141173700802028,
+            0.014901450835168362,
+            0.9839085936546326
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 1,
+        "speaker": "Ross",
+        "line": "Nooo, I had to return it to the costume place.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            3.97809999412857e-05,
+            0.0004920859355479479,
+            0.00015829426411073655,
+            0.00031930761178955436,
+            0.004628052935004234,
+            0.994362473487854
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 2,
+        "speaker": "Chandler",
+        "line": "(looks at him) Nooo.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            5.892326225875877e-05,
+            6.356115773087367e-05,
+            4.331671880208887e-05,
+            8.837747009238228e-05,
+            2.768211743386928e-05,
+            0.9997181296348572
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 1,
+        "speaker": "Rachel",
+        "line": "Ok, Paulo, why don't you just go get dressed, and then you be on your way, ok, bye-bye. (Paulo goes into his room.)",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            7.270944479387254e-05,
+            3.953694613301195e-05,
+            7.93112994870171e-05,
+            9.538373706163839e-05,
+            1.705766044324264e-05,
+            0.9996960163116455
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 2,
+        "speaker": "Monica",
+        "line": "What, that little thing at the prom?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            3.6816145438933745e-05,
+            0.00013142277020961046,
+            5.690478428732604e-05,
+            7.296378316823393e-05,
+            7.98319888417609e-05,
+            0.999622106552124
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 1,
+        "speaker": "Rachel",
+        "line": "(poking her head in from her bedroom) Uh, morning. Do you guys think you could close your eyes for just a sec?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            3.7585661630146205e-05,
+            6.336991646094248e-05,
+            0.00020538510580081493,
+            8.279211033368483e-05,
+            0.0001879245537566021,
+            0.9994229078292847
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Phoebe Sr.",
+        "line": "You do?! Wait, I like umm, the Beetles.",
+        "gold_label": "other",
+        "pred_label": "none",
+        "probs": [
+            9.078173025045544e-05,
+            0.0007939700153656304,
+            0.0006049403455108404,
+            0.0012447229819372296,
+            0.43558570742607117,
+            0.5616798996925354
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 2,
+        "speaker": "Phoebe",
+        "line": "Hummus. I got the hummus.",
+        "gold_label": "pun",
+        "pred_label": "none",
+        "probs": [
+            4.152231849730015e-05,
+            7.001124322414398e-05,
+            3.755542275030166e-05,
+            9.374329965794459e-05,
+            0.00040952558629214764,
+            0.9993476271629333
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 1,
+        "speaker": "Ross",
+        "line": "Okay, umm. Did you ever see, um,Return Of The Jedi?",
+        "gold_label": "other",
+        "pred_label": "none",
+        "probs": [
+            0.0006881917943246663,
+            0.00022199844534043223,
+            0.0004194319772068411,
+            0.00017996301176026464,
+            0.0006074566044844687,
+            0.9978829026222229
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 2,
+        "speaker": "Rachel",
+        "line": "Ohh! That\u2019s so great!",
+        "gold_label": "sarcasm/irony",
+        "pred_label": "none",
+        "probs": [
+            8.23253722046502e-05,
+            0.00016028927348088473,
+            5.764880188507959e-05,
+            0.00011072164488723502,
+            2.5981922590290196e-05,
+            0.9995630383491516
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 2,
+        "speaker": "Chip",
+        "line": "Ehh, y'know after high school, you just kinda lose touch. Oh yeah! I ran into Richard Dorfman.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            2.8566963010234758e-05,
+            0.00013050918641965836,
+            0.0006128721870481968,
+            0.00019326101755723357,
+            0.0017651080852374434,
+            0.9972695708274841
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Monica",
+        "line": "We'll talk later.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            3.2418014598079026e-05,
+            4.510940925683826e-05,
+            3.346835364936851e-05,
+            9.144805517280474e-05,
+            0.0001460978965042159,
+            0.9996514320373535
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Chandler",
+        "line": "Look, Ross, you gotta understand, between us we haven't had a relationship that has lasted longer than a Mento. You , however have had the love of a woman for four years. \u00a0 Four years of closeness and sharing at the end of which she ripped your heart out, and that is why we don't do it!\u00a0 I don't think that was my point!",
+        "gold_label": "other",
+        "pred_label": "none",
+        "probs": [
+            0.02695675939321518,
+            0.0004904508241452277,
+            0.00516227912157774,
+            0.0009342871489934623,
+            0.0006245985277928412,
+            0.9658315181732178
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 2,
+        "speaker": "All",
+        "line": "(Rachel enters from her room.)",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            6.754128844477236e-05,
+            5.341610449249856e-05,
+            7.332404493354261e-05,
+            8.029099262785167e-05,
+            1.601694748387672e-05,
+            0.99970942735672
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Ross",
+        "line": "She wants me to take responsibility for everything that went wrong in our relationship. I mean she goes on for five pages about, about how I was unfaithful to her! (Both Joey and Chandler shrug their shoulders as to say \u201dWell...\u201d) (yelling) WE WERE ON A BREAK!!!!!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            7.125113916117698e-05,
+            3.183665467076935e-05,
+            0.00044817759771831334,
+            0.00010375930287409574,
+            0.00014151398499961942,
+            0.9992035031318665
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Rachel",
+        "line": "Are you sure?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            4.638887185137719e-05,
+            0.00010142548126168549,
+            0.0001271782093681395,
+            0.00010607213334878907,
+            2.7262134608463384e-05,
+            0.9995917677879333
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 1,
+        "speaker": "Chandler",
+        "line": "Well, maybe I won't kiss you, and then you'll have to stay.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.00017579077393747866,
+            0.002958374097943306,
+            0.00019435935246292502,
+            0.0004076119512319565,
+            0.01195017620921135,
+            0.9843137264251709
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Joey",
+        "line": "That\u2019s right I stepped up! She\u2019s my friend and she needed help! And if I had too, I\u2019d pee on anyone of you! Only, uhh, I couldn\u2019t. I got the stage fright. I wanted to help, but there was too much pressure. So-so I uh, I turned to Chandler.",
+        "gold_label": "none",
+        "pred_label": "other",
+        "probs": [
+            0.0003734756610356271,
+            0.0019026652444154024,
+            0.005023934878408909,
+            0.0016279054107144475,
+            0.9908870458602905,
+            0.00018495970289222896
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 1,
+        "speaker": "Rachel",
+        "line": "Oh my god. Oh my god. (She decides to make a break for it.) Excuse me. Move! Move! Emergency! Excuse me! (She tries climbing over a bench and falls down.)",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            7.214276411104947e-05,
+            6.717208452755585e-05,
+            0.00024073815438896418,
+            0.0003592772118281573,
+            0.01208775956183672,
+            0.9871728420257568
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 2,
+        "speaker": "Marsha",
+        "line": "Speaking of issues, isn't that your ex-wife?",
+        "gold_label": "teasing/banter",
+        "pred_label": "none",
+        "probs": [
+            0.0002770974824670702,
+            7.912377623142675e-05,
+            0.00027785563725046813,
+            0.0001592513726791367,
+            2.7464797312859446e-05,
+            0.9991791844367981
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 1,
+        "speaker": "Monica",
+        "line": "Do you think breaking up with him was a huge mistake?",
+        "gold_label": "other",
+        "pred_label": "none",
+        "probs": [
+            0.0002118656993843615,
+            7.00807649991475e-05,
+            0.00014320136688183993,
+            0.00010633351485012099,
+            1.8201237253379077e-05,
+            0.9994503855705261
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Paul",
+        "line": "Yeah. (They kiss) Thank you. (Exits)",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            8.318299660459161e-05,
+            2.292920726176817e-05,
+            4.5584522013086826e-05,
+            6.784570723539218e-05,
+            0.00017266320355702192,
+            0.9996078610420227
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 1,
+        "speaker": "Chandler",
+        "line": "Of!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            8.887006697477773e-05,
+            3.770639523281716e-05,
+            7.033144356682897e-05,
+            8.116017852444202e-05,
+            3.8077880162745714e-05,
+            0.9996839761734009
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Joey",
+        "line": "Here's a little tip, she really likes it when you rub her neck in the same spot over and over and over again until it starts to get a little red.",
+        "gold_label": "teasing/banter",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.00021450345229823142,
+            0.5619605183601379,
+            0.006034259684383869,
+            0.007168765179812908,
+            0.42435815930366516,
+            0.0002638059959281236
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Monica",
+        "line": "-leg?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.0001492957235313952,
+            3.7285506550688297e-05,
+            0.00011164503666805103,
+            0.00012628172407858074,
+            0.00010725203173933551,
+            0.9994682669639587
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Monica",
+        "line": "Oh my God!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            8.627542410977185e-05,
+            6.564445357071236e-05,
+            5.2574545406969264e-05,
+            9.44328639889136e-05,
+            5.229696034803055e-05,
+            0.9996488094329834
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 2,
+        "speaker": "Phoebe",
+        "line": "I just feel so, uhh.....",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            5.190936280996539e-05,
+            4.174572313786484e-05,
+            0.00022107677068561316,
+            0.00015845094458200037,
+            0.0009855557000264525,
+            0.9985412359237671
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Ross",
+        "line": "(stopping suddenly and getting up) Okay, I gotta go.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            3.263863254687749e-05,
+            2.492810381227173e-05,
+            5.1589511713245884e-05,
+            6.450134969782084e-05,
+            5.784499808214605e-05,
+            0.9997685551643372
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Monica",
+        "line": "What? We took a walk, nothing happened. I can back with nothing all over me.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.00011422369425417855,
+            4.9220790970139205e-05,
+            4.073979289387353e-05,
+            0.00011515986261656508,
+            0.0006151616107672453,
+            0.9990655779838562
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 2,
+        "speaker": "Monica",
+        "line": "Now? Is it okay if I go out with Chip Matthews?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            6.317342194961384e-05,
+            0.0009468119242228568,
+            0.0007946891710162163,
+            0.0003942304174415767,
+            0.00031919905450195074,
+            0.9974820017814636
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 1,
+        "speaker": "Ross",
+        "line": "Okay. (goes out onto the balcony)",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            3.566570012480952e-05,
+            3.966615622630343e-05,
+            4.265752068022266e-05,
+            5.747131581301801e-05,
+            3.9692193240625784e-05,
+            0.9997848868370056
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 1,
+        "speaker": "Chandler",
+        "line": "(looks him in the eye) I'm not breaking up with her! (they stare at each other for a while, then Joey blows in his face)",
+        "gold_label": "other",
+        "pred_label": "none",
+        "probs": [
+            0.00016863497148733586,
+            0.000277634069789201,
+            0.0001503404782852158,
+            0.000283592555206269,
+            0.003519452875480056,
+            0.9956004619598389
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 2,
+        "speaker": "Phoebe",
+        "line": "So great. Oh, we took a nap today and my Mom fell asleep on my tummy and purred.",
+        "gold_label": "other",
+        "pred_label": "none",
+        "probs": [
+            0.00011179365537827834,
+            0.0037835631519556046,
+            0.0005800268263556063,
+            0.0011921545956283808,
+            0.022080902010202408,
+            0.9722514748573303
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 2,
+        "speaker": "Chandler",
+        "line": "Well, it's not like I went to Spain. I went to the bathroom, you knew I was coming back.",
+        "gold_label": "sarcasm/irony",
+        "pred_label": "none",
+        "probs": [
+            6.880681758048013e-05,
+            5.079267066321336e-05,
+            0.0003057796275243163,
+            0.0001647582685109228,
+            0.0010262270225211978,
+            0.998383641242981
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 2,
+        "speaker": "Ross",
+        "line": "I\u2019m sorry.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.0001917838817462325,
+            4.269628334441222e-05,
+            8.256573346443474e-05,
+            0.0001539399236207828,
+            3.367987665114924e-05,
+            0.9994953870773315
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 1,
+        "speaker": "Rachel",
+        "line": "Well honey, what about you?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            6.675685290247202e-05,
+            0.00029711294337175786,
+            3.836266841972247e-05,
+            0.00012309664452914149,
+            2.209553713328205e-05,
+            0.999452531337738
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Rachel",
+        "line": "Ugh. (To another customer that's leaving.) Excuse me, could you give this to that guy over there? (Hands him the coffee pot.) Go ahead. (He does so.) Thank you. (To the gang.) Sorry.\u00a0 Okay, Las Vegas.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.00010429597750771791,
+            4.4010124838678166e-05,
+            0.00022609889856539667,
+            0.0001641731068957597,
+            0.0009366580052301288,
+            0.9985247254371643
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Joey",
+        "line": "Well, we have to say something! We have to get it out! It\u2019s eating me alive!! Monica got stung by a jellyfish.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            8.289134711958468e-05,
+            0.0024463562294840813,
+            0.0028175830375403166,
+            0.0012292314786463976,
+            0.02830377407371998,
+            0.965120255947113
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Bonnie",
+        "line": "Rachel was just helping me out. My head got all sunburned.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            2.562940244388301e-05,
+            0.00022317437105812132,
+            0.00020418805070221424,
+            0.0002947520406451076,
+            0.0006127978558652103,
+            0.9986394047737122
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 2,
+        "speaker": "Chandler",
+        "line": "Hey, sweetums.",
+        "gold_label": "teasing/banter",
+        "pred_label": "none",
+        "probs": [
+            5.517541285371408e-05,
+            0.0005401199450716376,
+            5.289191540214233e-05,
+            0.000177567737409845,
+            3.6412904591998085e-05,
+            0.9991377592086792
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Monica",
+        "line": "(spitting out her drink in shock) Oh God, oh God, I am sorry... I am so sorry...",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            9.11393144633621e-05,
+            2.4814797143335454e-05,
+            0.00011398609058232978,
+            9.526337089482695e-05,
+            0.00037529089604504406,
+            0.9992995262145996
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 2,
+        "speaker": "Rachel",
+        "line": "You could.... say you\u2019re sorry to her mom.",
+        "gold_label": "none",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.0005849568988196552,
+            0.6841142773628235,
+            0.0466734915971756,
+            0.010606818832457066,
+            0.252703458070755,
+            0.005316902883350849
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Joey",
+        "line": "Me too.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            3.133448262815364e-05,
+            6.68693392071873e-05,
+            3.270707748015411e-05,
+            8.000105299288407e-05,
+            6.085451241233386e-05,
+            0.999728262424469
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 2,
+        "speaker": "Ross",
+        "line": "(seeing Phoebe still with cat) You didn\u2019t tell her?! (They all kinda shy away.) Okay, fine! Pheebs?",
+        "gold_label": "none",
+        "pred_label": "other",
+        "probs": [
+            5.711660560336895e-05,
+            0.08981197327375412,
+            0.005104328040033579,
+            0.0031631712336093187,
+            0.7358663082122803,
+            0.1659971922636032
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 1,
+        "speaker": "Joey",
+        "line": "Wheel!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.0017878259532153606,
+            0.001292528468184173,
+            0.0008848202414810658,
+            0.004734758287668228,
+            0.17211802303791046,
+            0.8191819787025452
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 1,
+        "speaker": "Joey",
+        "line": "(sarcastically) Good morning.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            9.050878725247458e-05,
+            7.075469329720363e-05,
+            6.654779281234369e-05,
+            7.601678953506052e-05,
+            1.7592743461136706e-05,
+            0.9996784925460815
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 1,
+        "speaker": "Julie",
+        "line": "We're on this bus, that's easily 200 years old...",
+        "gold_label": "none",
+        "pred_label": "other",
+        "probs": [
+            0.0006241711671464145,
+            4.099942816537805e-05,
+            0.00041280282312072814,
+            0.0002849541779141873,
+            0.9963722229003906,
+            0.0022649227175861597
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Monica",
+        "line": "I know being spit on is probably not what you need right now. Um... how long?",
+        "gold_label": "teasing/banter",
+        "pred_label": "other",
+        "probs": [
+            0.001171149662695825,
+            0.00012953176337759942,
+            0.005302396137267351,
+            0.0013089407002553344,
+            0.876046359539032,
+            0.11604176461696625
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Ross",
+        "line": "Wait a minute! I saw that! On The Discovery Channel , yeah! About jellyfish and how if you... (stops suddenly and turns to look at Monica) Ewwww!! You peed on yourself?!",
+        "gold_label": "none",
+        "pred_label": "other",
+        "probs": [
+            8.942835847847164e-05,
+            0.0004161572433076799,
+            0.0031152258161455393,
+            0.0013774553081020713,
+            0.9547731280326843,
+            0.04022866487503052
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 1,
+        "speaker": "Joey",
+        "line": "But, hey, look, you know the good thing is, is that we spent the whole day together and I survived, and what's even more amazing, so did she. It was bat day at Shea Stadium.",
+        "gold_label": "self-deprecating",
+        "pred_label": "none",
+        "probs": [
+            0.001438532373867929,
+            0.000711051921825856,
+            0.005904420744627714,
+            0.00454917224124074,
+            0.0682830959558487,
+            0.9191136956214905
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Ross",
+        "line": "Split it?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.0014850329607725143,
+            0.0006903993198648095,
+            0.00031344607123173773,
+            0.0011498016538098454,
+            0.07654139399528503,
+            0.9198199510574341
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 1,
+        "speaker": "Ross",
+        "line": "Getting it away from me would be job one.",
+        "gold_label": "teasing/banter",
+        "pred_label": "other",
+        "probs": [
+            0.021135471761226654,
+            0.0033040987327694893,
+            0.0020454339683055878,
+            0.00307648116722703,
+            0.9644883871078491,
+            0.005950095131993294
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Phoebe Sr.",
+        "line": "(to Phoebe) I\u2019m your mother.",
+        "gold_label": "none",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.020126402378082275,
+            0.9634334444999695,
+            0.002159107243642211,
+            0.007093091029673815,
+            0.0002716945600695908,
+            0.006916404236108065
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Ross",
+        "line": "(yelling from the bedroom) WE WERE ON A BREAK!!!!!!!",
+        "gold_label": "other",
+        "pred_label": "none",
+        "probs": [
+            4.541779708233662e-05,
+            7.976888446137309e-05,
+            5.1584705943241715e-05,
+            6.889859650982544e-05,
+            0.0001400122418999672,
+            0.9996143579483032
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 1,
+        "speaker": "Chandler",
+        "line": "Morning.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            5.449503078125417e-05,
+            5.361829971661791e-05,
+            4.4348958908813074e-05,
+            9.960346505977213e-05,
+            3.9704700611764565e-05,
+            0.9997081160545349
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 2,
+        "speaker": "Chandler",
+        "line": "What the hell happened?!! How were you locked in?!! And where the hell is all of our stuff?!!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.0001799826859496534,
+            4.551265374175273e-05,
+            0.00011641253513516858,
+            8.456932118861005e-05,
+            5.951415005256422e-05,
+            0.9995139837265015
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Rachel",
+        "line": "(The scene on TV has changed to show two women, one is holding her hair.)",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.003064182121306658,
+            0.11974000185728073,
+            0.004132682923227549,
+            0.002584998030215502,
+            0.35510170459747314,
+            0.5153763890266418
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 1,
+        "speaker": "Monica",
+        "line": "Demi Moore is not a he.",
+        "gold_label": "other",
+        "pred_label": "none",
+        "probs": [
+            0.0005180267617106438,
+            0.018044427037239075,
+            0.007220149040222168,
+            0.001016303664073348,
+            0.0006318330997601151,
+            0.9725692272186279
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 2,
+        "speaker": "Chandler",
+        "line": "(interrupting) Let it go!!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            7.45641445973888e-05,
+            4.785015698871575e-05,
+            3.360913979122415e-05,
+            5.8896057453239337e-05,
+            3.867790655931458e-05,
+            0.9997465014457703
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Chandler",
+        "line": "I KNEW IT!!!!",
+        "gold_label": "other",
+        "pred_label": "none",
+        "probs": [
+            0.0021648546680808067,
+            0.0003165614325553179,
+            0.00020635005785152316,
+            0.00014057580847293139,
+            0.0010743321618065238,
+            0.9960972666740417
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 2,
+        "speaker": "Annabelle",
+        "line": "(The Hombre man enters.)",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.00011425953562138602,
+            4.3750540498876944e-05,
+            5.5732292821630836e-05,
+            8.156218973454088e-05,
+            3.683816612465307e-05,
+            0.9996678829193115
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Monica",
+        "line": "Shut up, and put my table back.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            8.585579780628905e-05,
+            3.606762766139582e-05,
+            3.319180541438982e-05,
+            0.00012008322664769366,
+            0.0005598060670308769,
+            0.9991650581359863
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Phoebe",
+        "line": "Ooh! Oh! (She starts to pluck at the air just in front of Ross.)",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            6.32636874797754e-05,
+            0.0014412486925721169,
+            9.335565118817613e-05,
+            0.00012999387399759144,
+            6.481535092461854e-05,
+            0.9982073307037354
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 2,
+        "speaker": "Marsha",
+        "line": "He's out banging other women over the head with a club, while she sits at home trying to get the mastodon smell out of the carpet!",
+        "gold_label": "other",
+        "pred_label": "other",
+        "probs": [
+            5.03174087498337e-05,
+            0.0007878541364334524,
+            0.00022148403513710946,
+            0.0002118215779773891,
+            0.9986887574195862,
+            3.9813839975977316e-05
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Phoebe",
+        "line": "I-I like pizza!",
+        "gold_label": "other",
+        "pred_label": "none",
+        "probs": [
+            0.00029527719016186893,
+            0.0006858797278255224,
+            0.000514076033141464,
+            0.002024779561907053,
+            0.2946259677410126,
+            0.7018540501594543
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 1,
+        "speaker": "Chandler",
+        "line": "Oh come on! He said he was going to do my inseam, and he ran his hand up my leg, and then, there was definite...",
+        "gold_label": "other",
+        "pred_label": "other",
+        "probs": [
+            0.03660951182246208,
+            0.0003827498003374785,
+            0.008846744894981384,
+            0.0060539026744663715,
+            0.9472905397415161,
+            0.0008165542967617512
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 2,
+        "speaker": "Ross",
+        "line": "I.....got.....dressed. Really, really quickly. Okay, okay. (Rachel starts to follow Monica into her room, but Ross stops her and sends her back to her room.) There we go, there we go.",
+        "gold_label": "other",
+        "pred_label": "none",
+        "probs": [
+            7.793144322931767e-05,
+            4.241482020006515e-05,
+            0.0007574091432616115,
+            0.000253891630563885,
+            0.0023455836344510317,
+            0.9965227842330933
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 2,
+        "speaker": "Ross",
+        "line": "Okay, Mon, I really don't think this is the... Okay, you're dialing, you are dialing.",
+        "gold_label": "teasing/banter",
+        "pred_label": "none",
+        "probs": [
+            0.00027242035139352083,
+            0.00012796022929251194,
+            0.0016415220452472568,
+            0.001265808823518455,
+            0.08760233968496323,
+            0.9090899229049683
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 2,
+        "speaker": "Joey",
+        "line": "Pretty nice?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            6.525887874886394e-05,
+            0.0006797292153351009,
+            0.00010486782412044704,
+            0.00018153851851820946,
+            9.472726378589869e-05,
+            0.9988738894462585
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Joey",
+        "line": "(The door buzzer sounds and Chandler gets it.)",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            5.934438740951009e-05,
+            9.463944297749549e-05,
+            6.965050852159038e-05,
+            7.224674482131377e-05,
+            2.1733010726165958e-05,
+            0.9996824264526367
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Ross",
+        "line": "(getting angry) Umm-hmm.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            8.68186034495011e-05,
+            4.155293936491944e-05,
+            0.00012483104364946485,
+            8.352162694791332e-05,
+            6.684872641926631e-05,
+            0.9995964169502258
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Frannie",
+        "line": "You had sex, didn't you?",
+        "gold_label": "teasing/banter",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.0030433160718530416,
+            0.9201964139938354,
+            0.0011878253426402807,
+            0.0014967701863497496,
+            0.07403599470853806,
+            3.957125954912044e-05
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 2,
+        "speaker": "Chandler",
+        "line": "Now, Monica, you know that's not how you look for an engagement ring in a lasagne...",
+        "gold_label": "sarcasm/irony",
+        "pred_label": "none",
+        "probs": [
+            6.581773777725175e-05,
+            0.0001151791075244546,
+            0.0002974736562464386,
+            0.0001035068416967988,
+            0.00010155751806451008,
+            0.9993164539337158
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 1,
+        "speaker": "Joey",
+        "line": "I'm sorry man, I tired, I really did.",
+        "gold_label": "self-deprecating",
+        "pred_label": "none",
+        "probs": [
+            0.0013825736241415143,
+            0.00030800484819337726,
+            0.00013223974383436143,
+            0.0009881193982437253,
+            0.0012901974841952324,
+            0.9958989024162292
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 1,
+        "speaker": "Rachel",
+        "line": "Well, first of all, Paulo and I are not back together. It was just a stupid thing I did, and if I could go back in time and do it again, well, I wouldn't. Um, second of all (Ross is laughing), what?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            9.246321860700846e-05,
+            2.6319316020817496e-05,
+            0.00020613348169717938,
+            0.00011277412704657763,
+            3.289029700681567e-05,
+            0.9995294809341431
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 2,
+        "speaker": "All",
+        "line": "You think?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            3.162791836075485e-05,
+            4.4054133468307555e-05,
+            3.465993358986452e-05,
+            4.615816942532547e-05,
+            7.243266009027138e-05,
+            0.9997710585594177
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Ross",
+        "line": "What happened?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            5.528260953724384e-05,
+            3.407172334846109e-05,
+            4.64830627606716e-05,
+            5.7406698033446446e-05,
+            2.8182676032884046e-05,
+            0.9997785687446594
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 1,
+        "speaker": "Joey",
+        "line": "This is Janice.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            8.48177878651768e-05,
+            0.00013732498337049037,
+            0.0001324752374785021,
+            0.00019884649373125285,
+            2.009483432630077e-05,
+            0.9994264841079712
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 2,
+        "speaker": "Monica",
+        "line": "Easy Rach, we'll find it. (To all) Won't we!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            7.996326894499362e-05,
+            6.789261533413082e-05,
+            5.674761996488087e-05,
+            0.00018172040290664881,
+            6.5030631958507e-05,
+            0.999548614025116
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Phoebe",
+        "line": "I, umm, shut up!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            4.3343632569303736e-05,
+            3.55257470801007e-05,
+            3.632745210779831e-05,
+            6.789976032450795e-05,
+            5.355911343940534e-05,
+            0.9997633099555969
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 1,
+        "speaker": "Monica",
+        "line": "Why not?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            4.499874194152653e-05,
+            5.034600690123625e-05,
+            7.451706187566742e-05,
+            7.020072371233255e-05,
+            4.1392289858777076e-05,
+            0.9997186064720154
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 2,
+        "speaker": "Monica",
+        "line": "Isn\u2019t he an architect now?",
+        "gold_label": "other",
+        "pred_label": "none",
+        "probs": [
+            0.00036873455974273384,
+            0.003161631990224123,
+            0.0013246977468952537,
+            0.00048319390043616295,
+            0.0009605903178453445,
+            0.9937011003494263
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 1,
+        "speaker": "Mr. Geller",
+        "line": "No.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.00013287138426676393,
+            5.542845246964134e-05,
+            0.000108868203824386,
+            9.689423313830048e-05,
+            2.1387044398579746e-05,
+            0.9995846152305603
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 2,
+        "speaker": "Monica",
+        "line": "Here, I got it. I'll will play my message for you guys, and you can tell me if it's breezy enough.",
+        "gold_label": "other",
+        "pred_label": "other",
+        "probs": [
+            9.333613706985489e-05,
+            0.001145025948062539,
+            0.0003608291444834322,
+            0.0014818061608821154,
+            0.9962546825408936,
+            0.0006643398082815111
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Ross",
+        "line": "What the hell happened on that beach?!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            7.807185465935618e-05,
+            7.419315807055682e-05,
+            5.2661682275356725e-05,
+            5.797631820314564e-05,
+            4.1176699596690014e-05,
+            0.999695897102356
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Phoebe Sr.",
+        "line": "Sorry. But just one last thing. Y'know you came looking for family. I\u2019m family, I\u2019m it. Now, now I\u2019m done. (starts to leave)",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.0005354825407266617,
+            5.3851865231990814e-05,
+            0.0008573078084737062,
+            0.0010970960138365626,
+            0.08654844760894775,
+            0.9109078645706177
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 1,
+        "speaker": "Ross",
+        "line": "(They go into the bedroom leaving Joey and Rachel alone.)",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            4.786542194779031e-05,
+            6.484021287178621e-05,
+            7.464593363692984e-05,
+            9.109954407904297e-05,
+            1.755091579980217e-05,
+            0.9997040629386902
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 2,
+        "speaker": "Monica",
+        "line": "Oh my God! You still have the Chipper!",
+        "gold_label": "other",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.00024705720716156065,
+            0.7654243111610413,
+            0.0024313675239682198,
+            0.01239638589322567,
+            0.21889911592006683,
+            0.0006017385167069733
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 1,
+        "speaker": "Monica",
+        "line": "Uh, huh. (to Ross) Or maybe to a galaxy far, far away. (Rachel, Monica, and Phoebe leave)",
+        "gold_label": "other",
+        "pred_label": "none",
+        "probs": [
+            0.0002372871240368113,
+            0.0001845236256485805,
+            0.0003511774411890656,
+            0.0001920092909131199,
+            0.0003430715296417475,
+            0.9986918568611145
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Monica",
+        "line": "(interrupting) All right!! All right. (walks slowly into the living room) I got stung. Stung bad. I couldn\u2019t stand. I-I couldn\u2019t walk.",
+        "gold_label": "none",
+        "pred_label": "sarcasm/irony",
+        "probs": [
+            0.4873608648777008,
+            0.00040848151547834277,
+            0.00677064061164856,
+            0.006565425079315901,
+            0.4553922116756439,
+            0.04350239038467407
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 2,
+        "speaker": "Monica",
+        "line": "You had a salad.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.00012436896213330328,
+            0.03056444227695465,
+            0.0005839091027155519,
+            0.003006778657436371,
+            0.22674329578876495,
+            0.7389772534370422
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 2,
+        "speaker": "Carol",
+        "line": "Sorry. You look good too.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            6.174302689032629e-05,
+            0.00013149077130947262,
+            6.224313256097957e-05,
+            8.992986113298684e-05,
+            1.67838061315706e-05,
+            0.9996378421783447
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Joey",
+        "line": "I can't believe what I'm hearing here.",
+        "gold_label": "none",
+        "pred_label": "other",
+        "probs": [
+            0.0002609037037473172,
+            0.0005189835210330784,
+            0.0005641994066536427,
+            0.0006218069465830922,
+            0.9951772689819336,
+            0.002856861799955368
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 1,
+        "speaker": "Ross",
+        "line": "(calls Julie back) Hi?\u00a0 Sorry, we got disconnected... (Walks away.)",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            3.8129015592858195e-05,
+            3.892292806995101e-05,
+            0.00018988552619703114,
+            9.412752842763439e-05,
+            9.780082473298535e-05,
+            0.999541163444519
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 1,
+        "speaker": "Rachel",
+        "line": "Well, I sorta did a stupid thing last night.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            6.967846275074407e-05,
+            7.431684934999794e-05,
+            0.00015174421423580498,
+            6.312195910140872e-05,
+            5.0344649935141206e-05,
+            0.9995906949043274
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 2,
+        "speaker": "Chip",
+        "line": "[Scene: Chandler and Joey's, Rachel, Phoebe, and Julio are consoling Joey and Chandler.]",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            8.756724128033966e-05,
+            5.233758201939054e-05,
+            0.00011493725469335914,
+            0.00011598462879192084,
+            2.1239671696093865e-05,
+            0.9996079802513123
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 2,
+        "speaker": "Chandler",
+        "line": "All right, Ross, I just have to do one thing, really quickly, it's not a big deal. (yells at Joey) GET UP!!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.00013586017303168774,
+            3.028136234206613e-05,
+            8.163104939740151e-05,
+            0.00010748911154223606,
+            4.747074126498774e-05,
+            0.9995972514152527
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 2,
+        "speaker": "Chandler",
+        "line": "(Chandler, Joey, and Phoebe start to pick through the lasagne as there's a knock on the door which Monica answers.)",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            7.432789425365627e-05,
+            0.00015884403546806425,
+            9.895297989714891e-05,
+            9.987413068301976e-05,
+            1.5730645827716216e-05,
+            0.999552309513092
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 2,
+        "speaker": "Joey",
+        "line": "That\u2019s so sweet. (pause) I\u2019m gonna get some coffee. (gets up and leaves)",
+        "gold_label": "other",
+        "pred_label": "none",
+        "probs": [
+            4.814895510207862e-05,
+            2.167934871977195e-05,
+            5.193874676479027e-05,
+            9.04985936358571e-05,
+            0.0005326016689650714,
+            0.9992551207542419
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 1,
+        "speaker": "Chandler",
+        "line": "No way!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.00014339384506456554,
+            4.088240893906914e-05,
+            5.4886895668460056e-05,
+            8.500538388034329e-05,
+            4.38139759353362e-05,
+            0.9996320009231567
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Ross",
+        "line": "(surprised) Hi!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            9.463042806601152e-05,
+            0.00010166721767745912,
+            7.517726044170558e-05,
+            9.957897418644279e-05,
+            1.11438903331873e-05,
+            0.9996176958084106
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 1,
+        "speaker": "Joey",
+        "line": "No man, that's huge! Now, I know I can stand to be around her, which means I get to hang out with you, which is kinda the whole point, anyway.",
+        "gold_label": "none",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.2129521667957306,
+            0.3884829580783844,
+            0.21319879591464996,
+            0.012779174372553825,
+            0.17167483270168304,
+            0.0009120290633291006
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 1,
+        "speaker": "Joey",
+        "line": "Frankie? What're you talking about?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            4.655207885662094e-05,
+            0.00010735560499597341,
+            6.506071076728404e-05,
+            9.777701052371413e-05,
+            1.4688675037177745e-05,
+            0.9996685981750488
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Monica",
+        "line": "That's right. [Scene: Monica's Apartment, Rachel is talking on the phone and pacing.]",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            5.357108966563828e-05,
+            5.58733481739182e-05,
+            0.00024532817769795656,
+            0.00011209247168153524,
+            3.43471510859672e-05,
+            0.999498724937439
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 2,
+        "speaker": "Ross",
+        "line": "Hi.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            8.565614552935585e-05,
+            6.776100781280547e-05,
+            6.377302634064108e-05,
+            9.257601777790114e-05,
+            1.3486691386788152e-05,
+            0.9996767044067383
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Rachel",
+        "line": "Oh, oh, and hey-hey-hey, those little spelling tips will come in handy when you\u2019re at home on Saturday nights playing Scrabble with Monica!!",
+        "gold_label": "sarcasm/irony",
+        "pred_label": "none",
+        "probs": [
+            0.00011451513273641467,
+            0.0784967914223671,
+            0.004516142420470715,
+            0.002942105755209923,
+            0.018752137199044228,
+            0.8951783776283264
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 1,
+        "speaker": "Chandler",
+        "line": "Okay.\u00a0 You have to stop the Q-tip when there's resistance!",
+        "gold_label": "teasing/banter",
+        "pred_label": "other",
+        "probs": [
+            0.0016354365507140756,
+            0.00019437167793512344,
+            0.0009990455582737923,
+            0.0016936787869781256,
+            0.5715605020523071,
+            0.42391690611839294
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 1,
+        "speaker": "Frankie",
+        "line": "[Scene: Monica and Rachel's, Monica is recovering from her haircut, Phoebe is playing her doctor and is coming in from the bedroom.]",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            6.487408245448023e-05,
+            6.344994471874088e-05,
+            0.0001820672769099474,
+            0.00011825128603959456,
+            2.800810216285754e-05,
+            0.9995434880256653
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 1,
+        "speaker": "Chandler",
+        "line": "I can not believe that I am going out with someone that is getting divorced. I'm such a grown up.",
+        "gold_label": "self-deprecating",
+        "pred_label": "self-deprecating",
+        "probs": [
+            0.1623094379901886,
+            0.021161453798413277,
+            0.5654081702232361,
+            0.010148609057068825,
+            0.0009967481018975377,
+            0.23997552692890167
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Joey",
+        "line": "Phoebe, Ross, Chandler, and Push her down the stairs! Push her down the stairs! Push her down the stairs!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            3.876349001075141e-05,
+            0.0015290847513824701,
+            0.00011609261855483055,
+            0.0002315920137334615,
+            0.0016535925678908825,
+            0.9964307546615601
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 2,
+        "speaker": "Ross",
+        "line": "Marsha, these are cave people. Okay? They have issues like 'Gee, that glacier's getting kinda close.' See?",
+        "gold_label": "other",
+        "pred_label": "other",
+        "probs": [
+            2.501244489394594e-05,
+            0.0003635818720795214,
+            0.00037475203862413764,
+            0.0004853862337768078,
+            0.9977128505706787,
+            0.0010384444613009691
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 2,
+        "speaker": "Monica",
+        "line": "Wow! A lipper from Chipper.",
+        "gold_label": "other",
+        "pred_label": "other",
+        "probs": [
+            0.00047944558900780976,
+            0.1546936333179474,
+            0.001559424097649753,
+            0.012616442516446114,
+            0.8211998343467712,
+            0.009451131336390972
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 2,
+        "speaker": "Julie",
+        "line": "Oh, you're busy, that's ok, I'll get it. Anybody else want one?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            4.235325468471274e-05,
+            5.253428389551118e-05,
+            6.3990184571594e-05,
+            9.226387192029506e-05,
+            2.883812521758955e-05,
+            0.99972003698349
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 2,
+        "speaker": "Joey",
+        "line": "(The guys takes a hockey stick and slips it through the handles then proceeds to take the stereo and Chandler\u2019s computer and walk out.)",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            4.549548611976206e-05,
+            5.567077823798172e-05,
+            6.0400616348488256e-05,
+            6.295962521107867e-05,
+            5.044148929300718e-05,
+            0.9997250437736511
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Monica",
+        "line": "What?! What is it?!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            6.424706953112036e-05,
+            4.5022115955362096e-05,
+            6.56039483146742e-05,
+            7.401869515888393e-05,
+            2.6218651328235865e-05,
+            0.999724805355072
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Joey",
+        "line": "(Ross gestures his consent.)",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            7.390462997136638e-05,
+            2.6595011149765924e-05,
+            4.2669274989748374e-05,
+            6.531926192110404e-05,
+            3.06205365632195e-05,
+            0.9997609257698059
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 2,
+        "speaker": "Chandler",
+        "line": "Hey, mister tux!",
+        "gold_label": "teasing/banter",
+        "pred_label": "none",
+        "probs": [
+            5.096011227578856e-05,
+            0.00023666796914767474,
+            3.8061767554609105e-05,
+            0.00011490063479868695,
+            4.790351522387937e-05,
+            0.9995115995407104
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Phoebe Sr.",
+        "line": "So I guess you\u2019d like to know how it all happened.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            9.525743371341377e-05,
+            9.500784653937444e-05,
+            6.206634861882776e-05,
+            6.0431390011217445e-05,
+            5.263535786070861e-05,
+            0.9996346235275269
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Ross",
+        "line": "It does. It really and truly does.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.0014287704834714532,
+            7.634245412191376e-05,
+            0.00012689769209828228,
+            0.00022971193538978696,
+            0.0012980414321646094,
+            0.996840238571167
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Ross",
+        "line": "What happened? Joey?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            5.716171654057689e-05,
+            7.378562440862879e-05,
+            4.671894930652343e-05,
+            0.00011818761413451284,
+            1.648771285545081e-05,
+            0.999687671661377
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Monica",
+        "line": "(stopping him) No! Joey, we swore we\u2019d never tell!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.28091686964035034,
+            0.003714666934683919,
+            0.0015965892234817147,
+            0.0036901484709233046,
+            0.003085417440161109,
+            0.7069963216781616
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 1,
+        "speaker": "Chandler",
+        "line": "Hey, Rach, can I get...",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            5.270852489047684e-05,
+            3.0637631425634027e-05,
+            5.1826416893163696e-05,
+            0.00010272323561366647,
+            3.3452746720286086e-05,
+            0.9997286200523376
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Joey",
+        "line": "Shut up!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            7.953688327688724e-05,
+            4.4758402509614825e-05,
+            3.0469909688690677e-05,
+            8.041697583394125e-05,
+            5.131013676873408e-05,
+            0.9997133612632751
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Chandler",
+        "line": "All finished!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.00016139457875397056,
+            4.1459439671598375e-05,
+            3.762668711715378e-05,
+            8.717476885067299e-05,
+            9.78704119916074e-05,
+            0.9995743632316589
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 2,
+        "speaker": "Joey",
+        "line": "Okay. (they don't move)",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            5.6848974054446444e-05,
+            2.5421210011700168e-05,
+            3.5510780435288325e-05,
+            5.7241217291448265e-05,
+            0.00018947887292597443,
+            0.9996355772018433
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 2,
+        "speaker": "Joey",
+        "line": "All right they got water, orange juice, and what looks like cider. (takes a glass from the fridge.)",
+        "gold_label": "none",
+        "pred_label": "other",
+        "probs": [
+            0.00024028202460613102,
+            0.0007641807314939797,
+            0.00019500708731357008,
+            0.0006919422303326428,
+            0.997654914855957,
+            0.0004537093627732247
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 2,
+        "speaker": "Rachel",
+        "line": "(entering from bathroom) Hey-hey! Oh, look at you, all sexy.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.0007162534166127443,
+            0.16094769537448883,
+            0.0016753795789554715,
+            0.0021450186613947153,
+            0.0006366099114529788,
+            0.8338791131973267
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 1,
+        "speaker": "Monica",
+        "line": "Oh my God!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            8.627542410977185e-05,
+            6.564445357071236e-05,
+            5.2574545406969264e-05,
+            9.44328639889136e-05,
+            5.229696034803055e-05,
+            0.9996488094329834
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Ross",
+        "line": "Okay. (He leans in to kiss her again, but she leans back preventing him from making contact.) Wow, it\u2019s-it\u2019s 5:30 in the morning. (Rachel laughs) So, I\u2019d better get cracking on this baby.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.00011830400762846693,
+            0.00010624381684465334,
+            0.0005246035289019346,
+            0.0006148081738501787,
+            0.03312200680375099,
+            0.965514063835144
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 2,
+        "speaker": "Chandler",
+        "line": "Oh-no, he\u2019s right.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.0007539726211689413,
+            0.0001406577357556671,
+            0.0003576127637643367,
+            0.00019149473519064486,
+            2.9803022698615678e-05,
+            0.9985263347625732
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Chandler",
+        "line": "Oh my God! If you say that one more time, I\u2019m gonna break up with you!",
+        "gold_label": "teasing/banter",
+        "pred_label": "none",
+        "probs": [
+            0.00011074458598159254,
+            7.501841173507273e-05,
+            6.069419760024175e-05,
+            8.332019933732226e-05,
+            2.977124495373573e-05,
+            0.9996404647827148
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Customer",
+        "line": "(To Rachel) Ahh, miss? \u00a0 More coffee?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            4.666148379328661e-05,
+            7.281705620698631e-05,
+            7.366345380432904e-05,
+            7.636527880094945e-05,
+            2.039070568571333e-05,
+            0.9997100234031677
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Phoebe",
+        "line": "Okay, well umm, I know that we haven\u2019t talked in a long time, but umm okay, our Mom is not our birth Mom. This-this other lady is our birth Mom.",
+        "gold_label": "none",
+        "pred_label": "sarcasm/irony",
+        "probs": [
+            0.8663601279258728,
+            0.0013260503765195608,
+            0.051486238837242126,
+            0.010735509917140007,
+            0.05922172591090202,
+            0.010870326310396194
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 1,
+        "speaker": "Joey",
+        "line": "What up?!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            7.183553680079058e-05,
+            4.381609323900193e-05,
+            6.205551471794024e-05,
+            6.655242759734392e-05,
+            2.577454324637074e-05,
+            0.9997299313545227
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Joey",
+        "line": "Hey, Paul!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            7.594050839543343e-05,
+            9.117207810049877e-05,
+            4.768834332935512e-05,
+            0.0001017996619339101,
+            1.222293394675944e-05,
+            0.999671220779419
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 1,
+        "speaker": "Chandler",
+        "line": "Well, maybe it was God, doing me.",
+        "gold_label": "sarcasm/irony",
+        "pred_label": "sarcasm/irony",
+        "probs": [
+            0.7667644023895264,
+            0.0057329717092216015,
+            0.005751500371843576,
+            0.009779690764844418,
+            0.014659689739346504,
+            0.19731171429157257
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Ross",
+        "line": "I didn\u2019t know what I was taking full responsibility for! Okay?! I didn\u2019t finish the whole letter!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.011089131236076355,
+            6.822208524681628e-05,
+            0.0009224239620380104,
+            0.0005672154948115349,
+            8.867485303198919e-05,
+            0.9872641563415527
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Monica",
+        "line": "Is it me? Is it like I have some sort of beacon that only dogs and men with severe emotional problems can hear?",
+        "gold_label": "self-deprecating",
+        "pred_label": "other",
+        "probs": [
+            0.0027528267819434404,
+            0.00017184119496960193,
+            0.00038872886216267943,
+            0.00032950256718322635,
+            0.99574214220047,
+            0.0006149572436697781
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Ross",
+        "line": "(scornful) Grab a spoon. Do you know how long it's been since I've grabbed a spoon? Do the words 'Billy, don't be a hero' mean anything to you?",
+        "gold_label": "sarcasm/irony",
+        "pred_label": "other",
+        "probs": [
+            0.039451416581869125,
+            0.006648809649050236,
+            0.0012400986161082983,
+            0.0032377808820456266,
+            0.9484037160873413,
+            0.001018123934045434
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 2,
+        "speaker": "Monica",
+        "line": "What if it's new? I mean, we agreed not to talk again, unless we had something really important to say. Shouldn't I call him back?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            4.329109287937172e-05,
+            5.282645361148752e-05,
+            0.00017837721679825336,
+            7.952743180794641e-05,
+            3.809012923738919e-05,
+            0.9996079802513123
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Rachel",
+        "line": "Oh wow. Are you in trouble.",
+        "gold_label": "other",
+        "pred_label": "none",
+        "probs": [
+            6.395784293999895e-05,
+            0.00017466275312472135,
+            7.444762013619766e-05,
+            0.00010564977128524333,
+            1.4802352779952344e-05,
+            0.999566376209259
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 2,
+        "speaker": "Monica",
+        "line": "(puts down the lasagne) I just... can't do it.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.00015425698074977845,
+            2.8059404939995147e-05,
+            0.00012192588474135846,
+            0.00014116874081082642,
+            0.00017598195699974895,
+            0.9993785619735718
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 2,
+        "speaker": "Phoebe",
+        "line": "No, look, don't touch that!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            0.0001673384540481493,
+            0.0001288845087401569,
+            8.025427086977288e-05,
+            0.000267248775344342,
+            0.003613302716985345,
+            0.9957429766654968
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 2,
+        "speaker": "Phoebe",
+        "line": "No Dr. Skeptismo! I\u2019m sure. First of all, okay, there\u2019s the feeling. (Chandler shrugs) Okay, and for another, how about the fact that she went into my guitar case which is lined with orange felt. (Rachel nods her head in unsure agreement) My Mother\u2019s favourite fish is Orange Roughy... (Joey thinks he understands, but then nods that he has no clue.) Cats....like....fish! (Ross and Rachel are totally lost) (to the cat) Hi, Mommy. (Rachel covers her mouth, in an \u201cOh my God.\u201d gesture) Oh, I haven\u2019t seen this smile in 17 years!",
+        "gold_label": "other",
+        "pred_label": "other",
+        "probs": [
+            9.43625855143182e-05,
+            0.00010260551061946899,
+            0.002259969711303711,
+            0.0005624868208542466,
+            0.9947846531867981,
+            0.002195917535573244
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Joey",
+        "line": "(jumping up in a hole that he is digging, he is shoulder deep) Hey, you guys! Take a look at this! (Chandler and Monica jump up and go over to the hole.) Check this baby out, dug me a hole!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            3.450285657891072e-05,
+            4.620326581061818e-05,
+            5.4847281717229635e-05,
+            0.00014526424638461322,
+            0.0008200001902878284,
+            0.9988991022109985
+        ]
+    },
+    {
+        "season": 4,
+        "episode": 1,
+        "speaker": "Ross",
+        "line": "Awww.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            9.317095828009769e-05,
+            4.147634535911493e-05,
+            0.00013187604781705886,
+            0.00020538890385068953,
+            0.000556481652893126,
+            0.9989715814590454
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 2,
+        "speaker": "Carol",
+        "line": "As much as he needs.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            8.867923315847293e-05,
+            4.822050323127769e-05,
+            4.290821016184054e-05,
+            0.00011326088133500889,
+            0.0004126855346839875,
+            0.9992941617965698
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 1,
+        "speaker": "Chandler",
+        "line": "Ooh, that girl that I hate, eww, drives me crazy, eww, eww, oh!",
+        "gold_label": "none",
+        "pred_label": "other",
+        "probs": [
+            0.0032237316481769085,
+            0.03029070794582367,
+            0.0055790613405406475,
+            0.013837502337992191,
+            0.8471487760543823,
+            0.09992021322250366
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 2,
+        "speaker": "Monica",
+        "line": "I called him.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            4.328347495174967e-05,
+            0.00013076188042759895,
+            4.460244963411242e-05,
+            9.454412793274969e-05,
+            0.00012420695566106588,
+            0.999562680721283
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Rachel",
+        "line": "(walks up with a pot of coffee) Would anybody like more coffee?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            2.4819373720674776e-05,
+            0.00011676247959258035,
+            4.4589745812118053e-05,
+            6.678830686723813e-05,
+            0.00030604712083004415,
+            0.9994409680366516
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 2,
+        "speaker": "Monica",
+        "line": "That's because as far as my parents are concerned, Ross can do no wrong. Y'see, he's the Prince. Apparently they had some big ceremony before I was born.",
+        "gold_label": "other",
+        "pred_label": "none",
+        "probs": [
+            0.03151584416627884,
+            0.0004900079220533371,
+            0.019351420924067497,
+            0.0044985925778746605,
+            0.05075399950146675,
+            0.8933901190757751
+        ]
+    },
+    {
+        "season": 2,
+        "episode": 1,
+        "speaker": "Ross",
+        "line": "What?",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            4.562225512927398e-05,
+            4.098032513866201e-05,
+            5.517882527783513e-05,
+            5.664654963766225e-05,
+            3.3916356187546626e-05,
+            0.9997677206993103
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 2,
+        "speaker": "Joey",
+        "line": "Yeah, sorry, the swallowing slowed me down.",
+        "gold_label": "other",
+        "pred_label": "none",
+        "probs": [
+            6.76068157190457e-05,
+            0.00018596510926727206,
+            7.599940727232024e-05,
+            0.00016157623031176627,
+            0.0005410054000094533,
+            0.9989677667617798
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Phoebe",
+        "line": "Oh no, don't hate, you don't want to put that out into the universe.",
+        "gold_label": "other",
+        "pred_label": "sarcasm/irony",
+        "probs": [
+            0.997977077960968,
+            0.0010899362387135625,
+            0.0004355977871455252,
+            0.00027939272695221007,
+            0.00014627639029640704,
+            7.176664075814188e-05
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Rachel",
+        "line": "Hi, sure!",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            7.724206807324663e-05,
+            9.176354069495574e-05,
+            6.844430026831105e-05,
+            0.00014112652570474893,
+            1.8563165212981403e-05,
+            0.9996029734611511
+        ]
+    },
+    {
+        "season": 3,
+        "episode": 1,
+        "speaker": "Ross",
+        "line": "You need to get some sleep.",
+        "gold_label": "none",
+        "pred_label": "none",
+        "probs": [
+            3.9560134609928355e-05,
+            8.097101817838848e-05,
+            3.351103805471212e-05,
+            0.0001162624976132065,
+            0.00016537508054170758,
+            0.9995642304420471
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Chandler",
+        "line": "That's right.",
+        "gold_label": "none",
+        "pred_label": "sarcasm/irony",
+        "probs": [
+            0.9319424629211426,
+            0.0006814202642999589,
+            0.0011666718637570739,
+            0.001059221918694675,
+            0.0014725170331075788,
+            0.0636778399348259
+        ]
+    },
+    {
+        "season": 1,
+        "episode": 1,
+        "speaker": "Chandler",
+        "line": "And yet you're surprisingly upbeat.",
+        "gold_label": "sarcasm/irony",
+        "pred_label": "teasing/banter",
+        "probs": [
+            0.0007630966138094664,
+            0.9943236112594604,
+            0.0012630679411813617,
+            0.0007214363431558013,
+            0.001079874113202095,
+            0.0018489864887669683
+        ]
+    }
+]

@@ -8,8 +8,7 @@ Files:
 
 - `Humor_Mechanism_in_Friends/data/corpus/friends_corpus.json` (full corpus)
 - `Humor_Mechanism_in_Friends/data/annotations/friend_annotated.json` (human-labeled data)
-
-I removed annotated examples from the full corpus.
+We removed annotated examples from the full corpus.
 
 ### Step 2: Randomly sample 400 examples
 
