@@ -12793,17 +12793,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 8,
-    "episode": 13,
-    "title": "Chandler Takes A Bath",
-    "speaker": "Rachel",
-    "line": "But you have it right there in that file? You could tell us whether",
-    "prev_speaker": "Ross",
-    "next_speaker": "Long",
-    "annotation_tag": "other",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 3,
     "episode": 25,
     "title": "At The Beach",
@@ -12812,17 +12801,6 @@
     "prev_speaker": "Monica",
     "next_speaker": "Joey",
     "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 3,
-    "episode": 18,
-    "title": "The Hypnosis Tape",
-    "speaker": "Frank",
-    "line": "Okay, cool, all right, she just ah, parking the truck. (to Joey) I’m gonna, I’m gonna get my ah, my fianc�e man!",
-    "prev_speaker": "Phoebe",
-    "next_speaker": "Chandler",
-    "annotation_tag": "other",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
@@ -12922,17 +12900,6 @@
     "prev_speaker": "Susan",
     "next_speaker": "Ross",
     "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 7,
-    "episode": 3,
-    "title": "Phoebe's Cookies",
-    "speaker": "Rachel",
-    "line": "Don’t just say yes! This isn’t a game, Joey you can really get hurt out here. Okay, so do you want to pay attention or do you want to die?!",
-    "prev_speaker": "Joey",
-    "next_speaker": "Joey",
-    "annotation_tag": "sarcasm/irony",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
@@ -13079,39 +13046,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 8,
-    "episode": 3,
-    "title": "Rachel Tells...",
-    "speaker": "Ross",
-    "line": "Come on! Come on! Here, okay-okay, you see this? (Points) This tiny thing that looks like a peanut?",
-    "prev_speaker": "Rachel",
-    "next_speaker": "Rachel",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 6,
-    "episode": 18,
-    "title": "Ross Dates A Student",
-    "speaker": "Joey",
-    "line": "No that’s not what I was going to say at all. No, what I was going to say is when you’re 90 you’ll still have the memory of what it was like to be with a 20-year-old.",
-    "prev_speaker": "Ross",
-    "next_speaker": "Joey",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 5,
-    "episode": 12,
-    "title": "Chandler's Work Laugh",
-    "speaker": "Joey",
-    "line": "And the duck gets the Nutter-Butter!",
-    "prev_speaker": "Phoebe",
-    "next_speaker": "Phoebe",
-    "annotation_tag": "teasing/banter",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 3,
     "episode": 12,
     "title": "All The Jealousy",
@@ -13134,17 +13068,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 7,
-    "episode": 3,
-    "title": "Phoebe's Cookies",
-    "speaker": "Phoebe",
-    "line": "You mean the one that my grandmother made me swear on her deathbed that I would never let out of our family?",
-    "prev_speaker": "Monica",
-    "next_speaker": "Chandler",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 3,
     "episode": 25,
     "title": "At The Beach",
@@ -13157,45 +13080,12 @@
   },
   {
     "season": 9,
-    "episode": 6,
-    "title": "The Male Nanny",
-    "speaker": "Sandy",
-    "line": "I realise how it's... a bit unorthodox for some people,    but I really believe, the most satisfying thing you can do with your life, is    take care of a child.",
-    "prev_speaker": "Ross",
-    "next_speaker": "Ross",
-    "annotation_tag": "sarcasm/irony",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 9,
     "episode": 20,
     "title": "The Soap Opera Party",
     "speaker": "Jane",
     "line": "(from the answering machine) Hi Joey it's Jane Rogers, can't wait for your party tonight. Listen, I forgot your address, can you give me a call? Thanks, bye.",
     "prev_speaker": "Jane",
     "next_speaker": "Joey",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 1,
-    "episode": 3,
-    "title": "The Thumb",
-    "speaker": "Joey",
-    "line": "Even nicer when everyone gets to wear their underwear..",
-    "prev_speaker": "Monica",
-    "next_speaker": "Rachel",
-    "annotation_tag": "other",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 8,
-    "episode": 17,
-    "title": "The Tea Leaves",
-    "speaker": "Rachel",
-    "line": "It’s all gonna be okay. They’re just so happy that I’m not suing them that they gave me one extra month paid maternity leave. So long as I understand that the money should not construed as a down payment on this or any other child I should bear.",
-    "prev_speaker": "Joey",
-    "next_speaker": "Chandler",
     "annotation_tag": "none",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
@@ -13321,17 +13211,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 2,
-    "episode": 4,
-    "title": "Phoebe's Husband",
-    "speaker": "Ross",
-    "line": "You'd wait?",
-    "prev_speaker": "Rachel",
-    "next_speaker": "Rachel",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 1,
     "episode": 24,
     "title": "Rachel Finds Out",
@@ -13376,17 +13255,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 9,
-    "episode": 15,
-    "title": "The Mugging",
-    "speaker": "Monica",
-    "line": "(sighs) He was so good in that movie of MacBeth.",
-    "prev_speaker": "Joey",
-    "next_speaker": "Rachel",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 4,
     "episode": 18,
     "title": "Rachel's New Dress",
@@ -13398,17 +13266,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 7,
-    "episode": 6,
-    "title": "The Nap Partners",
-    "speaker": "Ross",
-    "line": "Wow, this cologne really is every bit as good as Georgio .",
-    "prev_speaker": "Phoebe",
-    "next_speaker": "Joey",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 3,
     "episode": 22,
     "title": "The Screamer",
@@ -13416,17 +13273,6 @@
     "line": "(entering from her bedroom) Pheebs, you’ve been up for 24 hours! Go to sleep, honey. Th-this isn’t healthy.",
     "prev_speaker": "Hold Voice",
     "next_speaker": "Phoebe",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 9,
-    "episode": 5,
-    "title": "Phoebe's Birthday Dinner",
-    "speaker": "Rachel",
-    "line": "Y�guys ever heard the story about when Rosses mom went to the  beauty salon?",
-    "prev_speaker": "Ross",
-    "next_speaker": "Chandler",
     "annotation_tag": "none",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
@@ -13453,28 +13299,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 5,
-    "episode": 21,
-    "title": "The Ball",
-    "speaker": "Gary",
-    "line": "'Cause uh, this is today's Post (produces one from the other chair) and uh, these are the listings I found. (Points) Brooklyn Heights, two bedroom. (Points) Brooklyn Heights, one bedroom. (Points) Brooklyn Heights, (points) Brooklyn Heights, (points) Brooklyn Heights!",
-    "prev_speaker": "Phoebe",
-    "next_speaker": "Phoebe",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 6,
-    "episode": "15-16",
-    "title": "That Could Have Been, Part I & II",
-    "speaker": "Dr. Wesley",
-    "line": "(with evil dripping off his tongue) Remoray!",
-    "prev_speaker": "Dr. Drake Remoray",
-    "next_speaker": "Dr. Drake Remoray",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 2,
     "episode": 10,
     "title": "Russ",
@@ -13482,17 +13306,6 @@
     "line": "Yeah, she's totally good looking. I mean, if I met her in a bar, or something,",
     "prev_speaker": "Chandler",
     "next_speaker": "Chandler",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 10,
-    "episode": "17-18",
-    "title": "The Last One, Part I & II",
-    "speaker": "Monica",
-    "line": "Son of a gun, it is!",
-    "prev_speaker": "Erica",
-    "next_speaker": "Erica",
     "annotation_tag": "none",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
@@ -13593,17 +13406,6 @@
     "prev_speaker": "Chandler",
     "next_speaker": "Chandler",
     "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 9,
-    "episode": 18,
-    "title": "The Lottery",
-    "speaker": "Ross",
-    "line": "Than I want mine, too (takes the bowl from Joey)! And if I win I'm gonna put it all into a very low-yield bond.",
-    "prev_speaker": "Joey",
-    "next_speaker": "Phoebe",
-    "annotation_tag": "other",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
@@ -13728,17 +13530,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 9,
-    "episode": 17,
-    "title": "The Memorial Service",
-    "speaker": "Joey",
-    "line": "(still very puzzled) Oh, yeah... of course... yeah... it's a stuffed animal... you know... it's for kids... not for adults... I know that!",
-    "prev_speaker": "Rachel",
-    "next_speaker": "Rachel",
-    "annotation_tag": "other",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 3,
     "episode": 15,
     "title": "Ross And Rachel Take A Break",
@@ -13805,17 +13596,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 7,
-    "episode": 14,
-    "title": "They All Turn Thirty",
-    "speaker": "Monica",
-    "line": "Well, doing nothing on your thirtieth is better than doing something stupid, like Ross.",
-    "prev_speaker": "Rachel",
-    "next_speaker": "Ross",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 9,
     "episode": 12,
     "title": "Phoebe's Rats",
@@ -13868,17 +13648,6 @@
     "prev_speaker": "Rachel",
     "next_speaker": "Ross",
     "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 3,
-    "episode": 9,
-    "title": "The Football",
-    "speaker": "Monica",
-    "line": "All right, we still have a minute and a half to go, and we’re down by two points. Two points.... (she gets interrupted by the guys, who are doing a slow-motion high five.) Phoebe you do a button-hook again. Rachel, you go long.",
-    "prev_speaker": "Phoebe",
-    "next_speaker": "Rachel",
-    "annotation_tag": "other",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
@@ -13960,17 +13729,6 @@
   },
   {
     "season": 7,
-    "episode": 7,
-    "title": "Ross's Library Book",
-    "speaker": "Ross",
-    "line": "I find Marion’s views far to progressionist.",
-    "prev_speaker": "Woman",
-    "next_speaker": "Woman",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 7,
     "episode": 13,
     "title": "Rosita Dies",
     "speaker": "Joey",
@@ -14025,17 +13783,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 2,
-    "episode": 20,
-    "title": "uld Yeller Dies",
-    "speaker": "Monica",
-    "line": "Yeah, well they suck too.",
-    "prev_speaker": "Richard",
-    "next_speaker": "Ross",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 5,
     "episode": 22,
     "title": "Joey's Big Break",
@@ -14080,17 +13827,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 7,
-    "episode": 15,
-    "title": "Joey's New Brain",
-    "speaker": "Monica",
-    "line": "She’s my favorite character on DOOL.",
-    "prev_speaker": "Monica",
-    "next_speaker": "Joey",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 8,
     "episode": 1,
     "title": "\"I Do\"",
@@ -14098,17 +13834,6 @@
     "line": "(To Monica) Okay, I know I’m not supposed to know, but I do. And I’m so excited for you!",
     "prev_speaker": "Monica",
     "next_speaker": "Joey",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 6,
-    "episode": 20,
-    "title": "Mac And C.H.E.E.S.E.",
-    "speaker": "Chandler",
-    "line": "Do you think he’ll ever forgive me?",
-    "prev_speaker": "Monica",
-    "next_speaker": "Rachel",
     "annotation_tag": "none",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
@@ -14135,39 +13860,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 4,
-    "episode": 14,
-    "title": "Joey's Dirty Day",
-    "speaker": "Joey",
-    "line": "(going over and picking up the rod) That’s all right. Hey you guys, you know what’s going to be great about the fishing trip this year? When my dad gets me out in the middle of the lake and gives me that, \"Joey, what are you doing with your life?\" stuff. I can say, \"Well, I’m doing a movie with Charlton Heston dad. What are you doing with your life?\"",
-    "prev_speaker": "Ross",
-    "next_speaker": "All",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 9,
-    "episode": 14,
-    "title": "The Blind Dates",
-    "speaker": "Joey",
-    "line": "Ooh, that's a great plan!",
-    "prev_speaker": "Phoebe",
-    "next_speaker": "Phoebe",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 8,
-    "episode": 20,
-    "title": "The Baby Shower",
-    "speaker": "Chandler",
-    "line": "This game is kinda fun.",
-    "prev_speaker": "Ross",
-    "next_speaker": "Ross",
-    "annotation_tag": "other",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 8,
     "episode": 22,
     "title": "Rachel Is Late",
@@ -14176,17 +13868,6 @@
     "prev_speaker": "Joey",
     "next_speaker": "Chandler",
     "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 1,
-    "episode": 16,
-    "title": "The Two Parts, Part I",
-    "speaker": "Phoebe",
-    "line": "Morly Safer.",
-    "prev_speaker": "Joey",
-    "next_speaker": "Joey",
-    "annotation_tag": "teasing/banter",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
@@ -14223,17 +13904,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 9,
-    "episode": 5,
-    "title": "Phoebe's Birthday Dinner",
-    "speaker": "Rachel",
-    "line": "You need to learn some new slang.",
-    "prev_speaker": "Ross",
-    "next_speaker": "Ross",
-    "annotation_tag": "other",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 4,
     "episode": 12,
     "title": "The Embryos",
@@ -14267,17 +13937,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 1,
-    "episode": 18,
-    "title": "All The Poker",
-    "speaker": "Rachel",
-    "line": "Oh wait, I have the ten of spades! Here! (gives it to Phoebe)",
-    "prev_speaker": "Ross",
-    "next_speaker": "Rachel",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 3,
     "episode": 10,
     "title": "Rachel Quits",
@@ -14285,17 +13944,6 @@
     "line": "Huh. Well, good luck to Dad. Say, how many more boxes would you have to sell in order to win?",
     "prev_speaker": "Sarah",
     "next_speaker": "Sarah",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 10,
-    "episode": 5,
-    "title": "Rachel's Sister Babysits",
-    "speaker": "Mike",
-    "line": "I FEEL THE SAME WAY!",
-    "prev_speaker": "Phoebe",
-    "next_speaker": "Phoebe",
     "annotation_tag": "none",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
@@ -14542,17 +14190,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 7,
-    "episode": 1,
-    "title": "Monica's Thunder",
-    "speaker": "Ross",
-    "line": "Oh, I see, so everybody wins.",
-    "prev_speaker": "Rachel",
-    "next_speaker": "Ross",
-    "annotation_tag": "sarcasm/irony",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 5,
     "episode": 14,
     "title": "Everybody Finds Out",
@@ -14608,17 +14245,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 3,
-    "episode": 12,
-    "title": "All The Jealousy",
-    "speaker": "Rachel",
-    "line": "Oh!! I love this job! (her phone rings) Wow! My first call.",
-    "prev_speaker": "Mark",
-    "next_speaker": "Mark",
-    "annotation_tag": "sarcasm/irony",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 2,
     "episode": 14,
     "title": "The Prom Video",
@@ -14663,17 +14289,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 8,
-    "episode": 17,
-    "title": "The Tea Leaves",
-    "speaker": "Monica",
-    "line": "We were playing a game.",
-    "prev_speaker": "Rachel",
-    "next_speaker": "Rachel",
-    "annotation_tag": "other",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 1,
     "episode": 13,
     "title": "The Boobies",
@@ -14697,45 +14312,12 @@
   },
   {
     "season": 2,
-    "episode": 6,
-    "title": "The Baby On The Bus",
-    "speaker": "Rachel",
-    "line": "Yeah. Who's workin' for you babe?",
-    "prev_speaker": "Phoebe",
-    "next_speaker": "Phoebe",
-    "annotation_tag": "teasing/banter",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 2,
     "episode": 18,
     "title": "Dr. Ramoray Dies",
     "speaker": "Chandler",
     "line": "Hi.",
     "prev_speaker": "Tilly",
     "next_speaker": "Tilly",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 7,
-    "episode": 12,
-    "title": "They're Up All Night",
-    "speaker": "Chandler",
-    "line": "Sorry, I just…can’t sleep. Ooh! (Turns on the light and Monica groans.) Where is that book that you are reading with the two women who were ice-skating and wearing, wearing those hats with the flowers on it? Because every time I look at that cover I’m like…(Fake snores.)",
-    "prev_speaker": "Monica",
-    "next_speaker": "Monica",
-    "annotation_tag": "other",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 2,
-    "episode": 20,
-    "title": "uld Yeller Dies",
-    "speaker": "Phoebe",
-    "line": "He doesn't have rabies, he has babies.",
-    "prev_speaker": "Monica",
-    "next_speaker": "Richard",
     "annotation_tag": "none",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
@@ -14796,17 +14378,6 @@
   },
   {
     "season": 5,
-    "episode": 4,
-    "title": "Phoebe Hates PBS",
-    "speaker": "Rachel",
-    "line": "I don’t care! I wanna meet this guy who's the best sex she ever had!",
-    "prev_speaker": "Chandler",
-    "next_speaker": "Rachel",
-    "annotation_tag": "sarcasm/irony",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 5,
     "episode": 3,
     "title": "Hundredth",
     "speaker": "Monica",
@@ -14814,17 +14385,6 @@
     "prev_speaker": "Phoebe",
     "next_speaker": "Joey",
     "annotation_tag": "teasing/banter",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 7,
-    "episode": 4,
-    "title": "Rachel's Assistant",
-    "speaker": "Joey",
-    "line": "Why would they do that?! It was a good show right?!",
-    "prev_speaker": "Rachel",
-    "next_speaker": "Joey",
-    "annotation_tag": "sarcasm/irony",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
@@ -14836,17 +14396,6 @@
     "prev_speaker": "Chandler",
     "next_speaker": "Chandler",
     "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 6,
-    "episode": 14,
-    "title": "Chandler Can't Cry",
-    "speaker": "Joey",
-    "line": "(to the fan) So, you saw me on Days Of Our Lives huh? Want me to, want me to do a little Dr. Drake Remoray for ya?",
-    "prev_speaker": "Phoebe",
-    "next_speaker": "The Fan",
-    "annotation_tag": "teasing/banter",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
@@ -14938,28 +14487,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 2,
-    "episode": 7,
-    "title": "Ross Finds Out",
-    "speaker": "Rachel",
-    "line": "And ya know what, now I've got closure.",
-    "prev_speaker": "Rachel",
-    "next_speaker": "Ross",
-    "annotation_tag": "other",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 7,
-    "episode": 23,
-    "title": "Chandler And Monica's Wedding",
-    "speaker": "Joey",
-    "line": "I would sooner die in this hellhole then see her back with you!",
-    "prev_speaker": "Monica",
-    "next_speaker": "Richard",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 9,
     "episode": "23-24",
     "title": "In Barbados",
@@ -14978,28 +14505,6 @@
     "line": "It’s uh, right through there. (Points.)",
     "prev_speaker": "Rachel",
     "next_speaker": "Rachel",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 8,
-    "episode": 15,
-    "title": "The Birthing Video",
-    "speaker": "Chandler",
-    "line": "Oh, I know!",
-    "prev_speaker": "Monica",
-    "next_speaker": "Monica",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 3,
-    "episode": 23,
-    "title": "Ross's Thing",
-    "speaker": "Vince",
-    "line": "(dead serious) Fire safety is not a joke, son.",
-    "prev_speaker": "Chandler",
-    "next_speaker": "Chandler",
     "annotation_tag": "none",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
@@ -15037,17 +14542,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 2,
-    "episode": 6,
-    "title": "The Baby On The Bus",
-    "speaker": "Phoebe",
-    "line": "Yeah, much better. And you know what, don't feel bad, because it's a hard song.",
-    "prev_speaker": "Stephanie",
-    "next_speaker": "Stephanie",
-    "annotation_tag": "teasing/banter",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 4,
     "episode": 6,
     "title": "The Dirty Girl",
@@ -15056,28 +14550,6 @@
     "prev_speaker": "Mrs. Burkart",
     "next_speaker": "Mrs. Burkart",
     "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 5,
-    "episode": 16,
-    "title": "The Cop",
-    "speaker": "Ross",
-    "line": "Not only did we go out, we did it 298 times!",
-    "prev_speaker": "Rachel",
-    "next_speaker": "Rachel",
-    "annotation_tag": "sarcasm/irony",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 2,
-    "episode": 19,
-    "title": "Eddie Won't Go",
-    "speaker": "Joey",
-    "line": "All the way to the airport huh? You know that's over 30 miles, that's gonna cost",
-    "prev_speaker": "Eddie",
-    "next_speaker": "Casting Guy",
-    "annotation_tag": "other",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
@@ -15114,17 +14586,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 8,
-    "episode": 8,
-    "title": "The Stripper",
-    "speaker": "Mona",
-    "line": "Oh wow! So, you’re more than just dinosaurs.",
-    "prev_speaker": "Ross",
-    "next_speaker": "Ross",
-    "annotation_tag": "other",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 9,
     "episode": 21,
     "title": "The Fertility Test",
@@ -15132,17 +14593,6 @@
     "line": "Come on! you... (reaches out to touch the imaginary painting again)",
     "prev_speaker": "Ross",
     "next_speaker": "Ross",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 8,
-    "episode": 7,
-    "title": "The Stain",
-    "speaker": "Rachel",
-    "line": "Thank you. (They hug.) Oh Joey and look at this crib! It’s so cute!",
-    "prev_speaker": "Joey",
-    "next_speaker": "Joey",
     "annotation_tag": "none",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
@@ -15231,17 +14681,6 @@
     "line": "Why, it's dinner for six. 5 steaks, and an eggplant for Phoebe.",
     "prev_speaker": "Phoebe",
     "next_speaker": "Ross",
-    "annotation_tag": "other",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 9,
-    "episode": 20,
-    "title": "The Soap Opera Party",
-    "speaker": "Rachel",
-    "line": "Yeah, and he does it every year! That's why he's sending you to that play! That's why he sent us to that medieval restaurant and to that button factory!",
-    "prev_speaker": "Phoebe",
-    "next_speaker": "Phoebe",
     "annotation_tag": "other",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
@@ -15345,17 +14784,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 2,
-    "episode": 20,
-    "title": "uld Yeller Dies",
-    "speaker": "Ross",
-    "line": "Well just hold him like you'd hold a football.",
-    "prev_speaker": "Rachel",
-    "next_speaker": "Rachel",
-    "annotation_tag": "teasing/banter",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 6,
     "episode": "15-16",
     "title": "That Could Have Been, Part I & II",
@@ -15397,17 +14825,6 @@
     "prev_speaker": "Joey",
     "next_speaker": "Joey",
     "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 6,
-    "episode": 14,
-    "title": "Chandler Can't Cry",
-    "speaker": "Rachel",
-    "line": "Oh, it’s a tattoo! That’s weird, Phoebe doesn’t… Wait that’s Ursula! That’s not Phoebe that is Ursula!",
-    "prev_speaker": "Joey",
-    "next_speaker": "Rachel",
-    "annotation_tag": "other",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
@@ -15455,28 +14872,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 6,
-    "episode": 4,
-    "title": "Joey Loses His Insurance",
-    "speaker": "Ross",
-    "line": "I knew all I had to do was let the material speak for itself. Everyone’s all, \"Ross you have to be funny and sexy.\" Well, I proved them wrong! And now, I’m gonna pass the news onto Joey and Chandler.",
-    "prev_speaker": "Rachel",
-    "next_speaker": "Monica",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 1,
-    "episode": 7,
-    "title": "The Blackout",
-    "speaker": "Chandler",
-    "line": "She's right, it's Jill. Jill Goodacre. Oh my God. I am trapped in an ATM vestibule with Jill Goodacre! (pause) Is it a vestibule? Maybe it's an atrium. Oh, yeah, that is the part to focus on, you idiot!",
-    "prev_speaker": "Jill",
-    "next_speaker": "Jill",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 2,
     "episode": 7,
     "title": "Ross Finds Out",
@@ -15506,17 +14901,6 @@
     "line": "Hey!",
     "prev_speaker": "Ross",
     "next_speaker": "Ross",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 9,
-    "episode": 22,
-    "title": "The Donor",
-    "speaker": "Ross",
-    "line": "Oh, that's not what you want...",
-    "prev_speaker": "Ross",
-    "next_speaker": "Shop assistant",
     "annotation_tag": "none",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
@@ -15594,28 +14978,6 @@
     "line": "Hi! Ok, you're ready to go pick up Phoebe and go shopping?",
     "prev_speaker": "Chandler",
     "next_speaker": "Charlie",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 6,
-    "episode": 23,
-    "title": "The Ring",
-    "speaker": "Chandler",
-    "line": "Oh well, we don’t because we got…the…other pl-place.",
-    "prev_speaker": "Ross",
-    "next_speaker": "Chandler",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 10,
-    "episode": 12,
-    "title": "Phoebe's Wedding",
-    "speaker": "Monica",
-    "line": "Ok. Hold on. (her mobile phone rings) Geller here! No! I said it has to be there by 4 o'clock. Goodbye. (she hangs up) Oh, how hard it is to make an ice sculpture?",
-    "prev_speaker": "Phoebe",
-    "next_speaker": "Phoebe",
     "annotation_tag": "none",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
@@ -15829,28 +15191,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 9,
-    "episode": 20,
-    "title": "The Soap Opera Party",
-    "speaker": "Ross",
-    "line": "Yeah, maybe. I do have my whole career in front of me. I mean, I can still win a Nobel prize. Although the last two papers I've written were widely discredited.",
-    "prev_speaker": "Phoebe",
-    "next_speaker": "Phoebe",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 7,
-    "episode": 7,
-    "title": "Ross's Library Book",
-    "speaker": "Monica",
-    "line": "(to the lobster) Lucky bastard! (Throws the lobster in and turns around to face the planet’s most annoying woman, next to Dr. Laura and Kathy Lee Gifford of course. She’s the most annoying female TV character however.) Janice.",
-    "prev_speaker": "Monica",
-    "next_speaker": "Janice",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 5,
     "episode": 13,
     "title": "Joey's Bag",
@@ -15881,17 +15221,6 @@
     "prev_speaker": "Monica",
     "next_speaker": "Monica",
     "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 10,
-    "episode": 8,
-    "title": "The Late Thanksgiving",
-    "speaker": "Joey",
-    "line": "Wait a second, wait a second, where have I seen that cowgirl outfit before...",
-    "prev_speaker": "Phoebe",
-    "next_speaker": "Ross",
-    "annotation_tag": "other",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
@@ -15939,39 +15268,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 3,
-    "episode": 7,
-    "title": "The Race Car Bed",
-    "speaker": "Ross",
-    "line": "I know that!",
-    "prev_speaker": "Dr. Green",
-    "next_speaker": "Dr. Green",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 8,
-    "episode": 6,
-    "title": "The Halloween Party",
-    "speaker": "Joey",
-    "line": "But between you and Phoebe, I’d have to give the edge to Phoebe.",
-    "prev_speaker": "Monica",
-    "next_speaker": "Monica",
-    "annotation_tag": "teasing/banter",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 4,
-    "episode": 11,
-    "title": "Phoebe's Uterus",
-    "speaker": "Chandler",
-    "line": "So what job did you get Joe?",
-    "prev_speaker": "Monica",
-    "next_speaker": "Joey",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 5,
     "episode": 7,
     "title": "Ross Moves In",
@@ -15980,17 +15276,6 @@
     "prev_speaker": "Larry",
     "next_speaker": "Larry",
     "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 7,
-    "episode": 22,
-    "title": "Chandler's Dad",
-    "speaker": "Rachel",
-    "line": "Take the top down did ya?",
-    "prev_speaker": "Ross",
-    "next_speaker": "Ross",
-    "annotation_tag": "other",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
@@ -16013,17 +15298,6 @@
     "prev_speaker": "The Saleswoman",
     "next_speaker": "The Saleswoman",
     "annotation_tag": "other",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 10,
-    "episode": 2,
-    "title": "Ross Is Fine",
-    "speaker": "Phoebe",
-    "line": "Oh, god, the last time I babysat them, they did the funniest   thing..",
-    "prev_speaker": "Frank Jr.",
-    "next_speaker": "Frank Jr.",
-    "annotation_tag": "none",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
@@ -16090,17 +15364,6 @@
     "prev_speaker": "Rachel",
     "next_speaker": "Ross",
     "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 4,
-    "episode": 17,
-    "title": "The Free Porn",
-    "speaker": "Monica",
-    "line": "(interrupting him) No-no-no, don’t-don’t do the accent. You’ve got to see her again.",
-    "prev_speaker": "Ross",
-    "next_speaker": "Ross",
-    "annotation_tag": "other",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
@@ -16258,17 +15521,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 1,
-    "episode": 10,
-    "title": "The Monkey",
-    "speaker": "Joey",
-    "line": "I dunno. Some fat guy's sleeping with the store manager. He's not even jolly, it's all political.",
-    "prev_speaker": "Ross",
-    "next_speaker": "Monica",
-    "annotation_tag": "other",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 9,
     "episode": 18,
     "title": "The Lottery",
@@ -16308,17 +15560,6 @@
     "speaker": "Phoebe",
     "line": "(Rachel sits on the window seat, and knocks against it)",
     "prev_speaker": "Phoebe",
-    "next_speaker": "Rachel",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 3,
-    "episode": 16,
-    "title": "The Morning After",
-    "speaker": "Joey",
-    "line": "Don’t answer that.",
-    "prev_speaker": "Rachel",
     "next_speaker": "Rachel",
     "annotation_tag": "none",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
@@ -16434,28 +15675,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 6,
-    "episode": 24,
-    "title": "The Proposal, Part I & II",
-    "speaker": "Chandler",
-    "line": "Oh, just hanging out, talkin’ about uh, websites. (Joey laughs.) Yeah, we saw this really interesting website about marriage and how totally unnecessary it is and how its just a way for the government to keep tabs on you.",
-    "prev_speaker": "Monica",
-    "next_speaker": "Joey",
-    "annotation_tag": "sarcasm/irony",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 5,
-    "episode": 23,
-    "title": "In Vegas",
-    "speaker": "Monica",
-    "line": "Okay. (Rolls the dice)",
-    "prev_speaker": "Chandler",
-    "next_speaker": "The Croupier",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 3,
     "episode": 17,
     "title": "The Ski Trip",
@@ -16511,17 +15730,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 3,
-    "episode": 5,
-    "title": "Frank Jr.",
-    "speaker": "Joey",
-    "line": "Well, you should’ve told me that before, I’m not a mind reader. Hey, we’re out of beer. I’m going to Monica’s.",
-    "prev_speaker": "Chandler",
-    "next_speaker": "Chandler",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 1,
     "episode": 24,
     "title": "Rachel Finds Out",
@@ -16552,17 +15760,6 @@
     "prev_speaker": "Ross",
     "next_speaker": "Ross",
     "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 5,
-    "episode": 15,
-    "title": "The Girl Who Hits Joey",
-    "speaker": "Ross",
-    "line": "It doesn't matter! It's my principles! We're talking about my principles!",
-    "prev_speaker": "Rachel",
-    "next_speaker": "Rachel",
-    "annotation_tag": "sarcasm/irony",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
@@ -16706,17 +15903,6 @@
     "prev_speaker": "Chandler",
     "next_speaker": "Ross",
     "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 8,
-    "episode": 9,
-    "title": "The Rumor",
-    "speaker": "Phoebe",
-    "line": "Joey! Those are my maternity pants!",
-    "prev_speaker": "Joey",
-    "next_speaker": "Joey",
-    "annotation_tag": "other",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
@@ -16874,17 +16060,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 3,
-    "episode": 19,
-    "title": "The Tiny T-Shirt",
-    "speaker": "Phoebe",
-    "line": "Y'know what, you should like, you should buy a state and then just name it after yourself.",
-    "prev_speaker": "Chandler",
-    "next_speaker": "Pete",
-    "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 9,
     "episode": 21,
     "title": "The Fertility Test",
@@ -16984,17 +16159,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 1,
-    "episode": 14,
-    "title": "The Candy Hearts",
-    "speaker": "Kristin",
-    "line": "Well, um, for the past few years I've been working..(Ross is watching Carol and Susan, not listening to Kristin. Susan gets up, and has to go. Carol is left stranded)...which is funny because, that wasn't even my major.",
-    "prev_speaker": "Ross",
-    "next_speaker": "Carol",
-    "annotation_tag": "self-deprecating",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 7,
     "episode": 17,
     "title": "The Cheap Wedding Dress",
@@ -17014,17 +16178,6 @@
     "prev_speaker": "Chandler",
     "next_speaker": "Chandler",
     "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 9,
-    "episode": 12,
-    "title": "Phoebe's Rats",
-    "speaker": "Rachel",
-    "line": "Why did you invite him?? I can't stand that guy!",
-    "prev_speaker": "Gavin",
-    "next_speaker": "Monica",
-    "annotation_tag": "sarcasm/irony",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
@@ -17050,17 +16203,6 @@
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
-    "season": 1,
-    "episode": 24,
-    "title": "Rachel Finds Out",
-    "speaker": "Chandler",
-    "line": "No it's not. It's small. It's tiny. It's petite. It's wee.",
-    "prev_speaker": "Phoebe",
-    "next_speaker": "Phoebe",
-    "annotation_tag": "other",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
     "season": 10,
     "episode": 7,
     "title": "The Home Study",
@@ -17069,17 +16211,6 @@
     "prev_speaker": "Rachel",
     "next_speaker": "Rachel",
     "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 8,
-    "episode": 16,
-    "title": "Joey Tells Rachel",
-    "speaker": "Chandler",
-    "line": "I believe in tall, handsome strangers who hit on my wife!",
-    "prev_speaker": "Phoebe",
-    "next_speaker": "Phoebe",
-    "annotation_tag": "sarcasm/irony",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
@@ -17102,17 +16233,6 @@
     "prev_speaker": "Ross",
     "next_speaker": "Ross",
     "annotation_tag": "none",
-    "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
-  },
-  {
-    "season": 2,
-    "episode": 21,
-    "title": "The Bullies",
-    "speaker": "Monica",
-    "line": "MEG was good for me but I dumped her. Ya know, my motto is",
-    "prev_speaker": "Rachel",
-    "next_speaker": "Joey",
-    "annotation_tag": "other",
     "annotation_note": "pseudo-labeled by DistilBERT+POS bootstrap model"
   },
   {
